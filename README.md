@@ -88,6 +88,14 @@ uvicorn app.main:app --host 0.0.0.0 --port 4000
 
 Swagger docs are at http://localhost:4000/docs, and there's a simple health check at `/health`.
 
+### Deploying on Render
+
+There's a `render.yaml` in the repo, so in Render you can go to **New → Blueprint**,
+pick this repo, and paste your `GROQ_API_KEY` when it asks. It installs from
+`requirements.txt`, runs uvicorn on Render's `$PORT`, and uses `/health` as the
+health check. On the free plan the service sleeps after about 15 minutes of no
+traffic, so the first request after that takes up to a minute while it wakes up.
+
 ### Using a different LLM provider
 
 All four providers are implemented. Set the provider, the model and that provider's key:
