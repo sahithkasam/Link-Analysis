@@ -1,0 +1,327 @@
+{
+  "run_at": "2026-11-25T15:54:37.203035+00:00",
+  "method": "One attempt per model per site; no retries or fallback. First-attempt schema success counts all attempted sites, including provider/fetch failures. Latency and cost summarize returned completions only; schema validity is not factual accuracy.",
+  "models": [
+    {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "pricing_checked": "2026-11-25",
+      "input_usd_per_million": 0.15,
+      "output_usd_per_million": 0.6,
+      "status": "measured",
+      "runs": [
+        {
+          "website": "https://stripe.com",
+          "schema_valid": false,
+          "error": "HTTPStatusError"
+        },
+        {
+          "website": "https://www.brooklinen.com",
+          "schema_valid": false,
+          "error": "HTTPStatusError"
+        },
+        {
+          "website": "https://www.pimlicoplumbers.com",
+          "schema_valid": true,
+          "latency_ms": 5311,
+          "input_tokens": 4301,
+          "output_tokens": 2133,
+          "cost_usd": 0.00192495,
+          "output": {
+            "brand": {
+              "name": "Pimlico Plumbers",
+              "category": "Property Maintenance Services",
+              "summary": "Pimlico Plumbers provides comprehensive plumbing, heating, electrical and building services across London. They emphasize 24/7 availability with a 1‑hour emergency response time."
+            },
+            "analysis": {
+              "competitor_analysis": {
+                "brand_overview": "Pimlico Plumbers positions itself as London’s trusted, all‑trade property maintenance provider with over 45 years of experience and 230+ engineers covering all 32 boroughs.",
+                "category": "Home and Commercial Maintenance",
+                "main_products_services": [
+                  "Emergency Plumbing",
+                  "Emergency Heating",
+                  "Emergency Boiler Repair",
+                  "Electrical Services",
+                  "Handyman Services"
+                ],
+                "competitors": [
+                  {
+                    "name": "British Gas",
+                    "website": "https://www.britishgas.co.uk",
+                    "strengths": [
+                      "National brand recognition",
+                      "Extensive gas safety certifications"
+                    ],
+                    "gaps": [
+                      "Limited focus on non‑gas trades",
+                      "Longer response times for emergencies"
+                    ],
+                    "source": "ai_suggestion",
+                    "source_url": null,
+                    "confidence": "low"
+                  },
+                  {
+                    "name": "Dyno-Rod",
+                    "website": "https://www.dyno-rod.co.uk",
+                    "strengths": [
+                      "Specialist in drainage and plumbing emergencies",
+                      "Strong online booking platform"
+                    ],
+                    "gaps": [
+                      "Primarily plumbing, less coverage of heating/electrical",
+                      "May have higher price points"
+                    ],
+                    "source": "ai_suggestion",
+                    "source_url": null,
+                    "confidence": "low"
+                  },
+                  {
+                    "name": "Rogers Heating & Plumbing",
+                    "website": "https://www.rogersheatingandplumbing.co.uk",
+                    "strengths": [
+                      "Focus on London market",
+                      "Positive local reviews"
+                    ],
+                    "gaps": [
+                      "Smaller engineer fleet",
+                      "Limited service breadth compared to Pimlico"
+                    ],
+                    "source": "ai_suggestion",
+                    "source_url": null,
+                    "confidence": "low"
+                  }
+                ],
+                "strengths": [
+                  "24/7 emergency response with 1‑hour target time",
+                  "Coverage of all 32 London boroughs",
+                  "Over 45 years of industry experience",
+                  "230+ DBS‑checked engineers",
+                  "High first‑time fix rate (85%) and strong customer recommendation (9/10)"
+                ],
+                "opportunities": [
+                  "Expand targeted content for specific boroughs to capture local SEO",
+                  "Develop subscription maintenance plans for landlords",
+                  "Leverage video testimonials to reinforce trust",
+                  "Introduce smart‑home integration services",
+                  "Create bilingual service pages for non‑English speaking residents"
+                ],
+                "verification_note": "Competitor entries are AI‑suggested and should be verified against actual market data."
+              },
+              "top_search_queries": [
+                {
+                  "query": "emergency plumber london 1 hour response",
+                  "platform": "Google",
+                  "search_intent": "transactional",
+                  "business_relevance": "high",
+                  "target_audience": "homeowners"
+                },
+                {
+                  "query": "24/7 heating repair london",
+                  "platform": "Google",
+                  "search_intent": "transactional",
+                  "business_relevance": "high",
+                  "target_audience": "homeowners"
+                },
+                {
+                  "query": "boiler emergency service london",
+                  "platform": "Google",
+                  "search_intent": "transactional",
+                  "business_relevance": "high",
+                  "target_audience": "landlords"
+                },
+                {
+                  "query": "licensed electrician near me london",
+                  "platform": "Google",
+                  "search_intent": "informational",
+                  "business_relevance": "medium",
+                  "target_audience": "homeowners"
+                },
+                {
+                  "query": "handyman services london boroughs",
+                  "platform": "Google",
+                  "search_intent": "commercial",
+                  "business_relevance": "medium",
+                  "target_audience": "small business owners"
+                }
+              ],
+              "search_volume_note": "No keyword data API was used; search volumes are not reported.",
+              "seo_improvements": {
+                "primary_keywords": [
+                  "emergency plumber London",
+                  "24 hour plumbing London",
+                  "emergency heating London"
+                ],
+                "secondary_keywords": [
+                  "boiler repair emergency",
+                  "London electrical emergency",
+                  "handyman services London"
+                ],
+                "long_tail_keywords": [
+                  "fast emergency plumber near me London",
+                  "same day boiler repair London boroughs",
+                  "gas safe heating engineer 1 hour response",
+                  "affordable emergency electrical service London",
+                  "handyman for small repairs London"
+                ],
+                "recommended_title": "Pimlico Plumbers Emergency Plumbing London",
+                "meta_description": "24/7 emergency plumbing, heating & electrical services in London with 1‑hour response.",
+                "content_ideas": {
+                  "landing_pages": [
+                    "Emergency Plumbing London",
+                    "Emergency Heating Repair London",
+                    "Emergency Boiler Repair London",
+                    "24/7 Electrical Services London",
+                    "Handyman Services London"
+                  ],
+                  "faqs": [
+                    "What is the typical response time for an emergency call?",
+                    "Are your engineers Gas Safe registered?",
+                    "Do you offer same‑day pricing for emergency work?",
+                    "Can I book an emergency service online?",
+                    "What areas of London do you cover?"
+                  ],
+                  "blog_topics": [
+                    "How to prevent frozen pipes in winter",
+                    "Signs your boiler needs urgent attention",
+                    "What to do during a plumbing emergency before help arrives",
+                    "Understanding NICEIC certification for electricians",
+                    "Top 5 DIY fixes that can wait vs. those that need a pro"
+                  ],
+                  "location_pages": [
+                    "Emergency Plumbing Services – Camden",
+                    "Emergency Heating Engineers – Southwark",
+                    "Boiler Repair – Westminster"
+                  ]
+                }
+              },
+              "top_services": [
+                {
+                  "name": "Emergency Plumbing",
+                  "description": "24/7 plumbing repairs with a 1‑hour response across all London boroughs.",
+                  "target_industry": "Residential & Commercial Property",
+                  "target_customer": "Homeowners and landlords",
+                  "main_benefit": "Rapid leak containment and damage prevention",
+                  "source": "site_content"
+                },
+                {
+                  "name": "Emergency Heating",
+                  "description": "Gas Safe‑registered engineers fix heating failures, boiler issues and hot‑water loss 24/7.",
+                  "target_industry": "Residential & Commercial Property",
+                  "target_customer": "Homeowners and landlords",
+                  "main_benefit": "Restores warmth and hot water quickly",
+                  "source": "site_content"
+                },
+                {
+                  "name": "Emergency Boiler Repair",
+                  "description": "Specialist boiler fault diagnosis and repair within an hour, any day or night.",
+                  "target_industry": "Residential & Commercial Property",
+                  "target_customer": "Homeowners and landlords",
+                  "main_benefit": "Minimises heating downtime and safety risks",
+                  "source": "site_content"
+                },
+                {
+                  "name": "Electrical Services",
+                  "description": "NICEIC‑approved electricians provide emergency and scheduled electrical work.",
+                  "target_industry": "Residential & Commercial Property",
+                  "target_customer": "Homeowners and small businesses",
+                  "main_benefit": "Ensures safe, compliant electrical installations",
+                  "source": "site_content"
+                },
+                {
+                  "name": "Handyman Services",
+                  "description": "General repairs and maintenance tasks across multiple trades.",
+                  "target_industry": "Residential Property",
+                  "target_customer": "Homeowners",
+                  "main_benefit": "Convenient one‑stop solution for small jobs",
+                  "source": "inferred"
+                }
+              ],
+              "target_audience": {
+                "primary_audience": [
+                  "Homeowners with urgent repair needs",
+                  "Landlords managing rental properties"
+                ],
+                "secondary_audience": [
+                  "Small business owners",
+                  "Property management firms"
+                ],
+                "industry_segments": [
+                  "Residential property",
+                  "Commercial property",
+                  "Rental housing"
+                ],
+                "business_types": [
+                  "Residential homeowners",
+                  "Landlord/property managers",
+                  "Small commercial premises"
+                ],
+                "customer_profiles": [
+                  "Busy professionals needing fast repairs",
+                  "Elderly residents requiring reliable service",
+                  "Landlords seeking compliant maintenance"
+                ],
+                "geographic_focus": null,
+                "needs_challenges": [
+                  "Rapid response to leaks or heating loss",
+                  "Trusted, certified engineers",
+                  "Transparent pricing"
+                ],
+                "interests": [
+                  "Home safety",
+                  "Energy efficiency",
+                  "Quick resolution of emergencies"
+                ],
+                "recommended_marketing_segments": [
+                  "Emergency service seekers",
+                  "Eco‑friendly home improvement",
+                  "Landlord compliance services"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "p50_latency_ms": 5311,
+      "schema_validity_rate": 0.3333333333333333,
+      "mean_cost_usd": 0.00192495,
+      "end_to_end_success_rate": 0.3333333333333333
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "pricing_checked": "2026-11-25",
+      "input_usd_per_million": 0.4,
+      "output_usd_per_million": 1.6,
+      "status": "not measured — estimate only",
+      "runs": [],
+      "p50_latency_ms": null,
+      "schema_validity_rate": null,
+      "mean_cost_usd": null
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "pricing_checked": "2026-11-25",
+      "input_usd_per_million": 0.3,
+      "output_usd_per_million": 2.5,
+      "status": "not measured — estimate only",
+      "runs": [],
+      "p50_latency_ms": null,
+      "schema_validity_rate": null,
+      "mean_cost_usd": null
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5",
+      "pricing_checked": "2026-11-25",
+      "input_usd_per_million": 1.0,
+      "output_usd_per_million": 5.0,
+      "status": "not measured — estimate only",
+      "runs": [],
+      "p50_latency_ms": null,
+      "schema_validity_rate": null,
+      "mean_cost_usd": null
+    }
+  ],
+  "report_recomputed_at": "2026-11-25T15:55:27.969659+00:00"
+}

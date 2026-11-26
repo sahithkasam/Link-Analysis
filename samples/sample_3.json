@@ -1,0 +1,276 @@
+{
+  "brand": {
+    "name": "Pimlico Plumbers",
+    "category": "Property Maintenance Services",
+    "summary": "Pimlico Plumbers is London’s long‑standing multi‑trade maintenance provider with over 45 years of experience. It offers 24/7 plumbing, heating, electrical, drainage, carpentry and other specialist services to residential and commercial customers across all 32 London boroughs."
+  },
+  "analysis": {
+    "competitor_analysis": {
+      "brand_overview": "Pimlico Plumbers positions itself as a one‑stop, 24/7 property maintenance company serving the whole of London, emphasizing rapid 1‑hour emergency response and a high first‑time‑fix rate. Its service portfolio spans plumbing, heating, electrics, drains, carpentry, roofing, HVAC, pest control and handyman work for both homes and businesses.",
+      "category": "Property Maintenance / Multi‑Trade Services",
+      "main_products_services": [
+        "Plumbing installation and repair",
+        "Heating and boiler services",
+        "Electrical works (NICEIC‑approved)",
+        "Drainage and blocked drain clearance",
+        "Commercial maintenance (24/7 response)"
+      ],
+      "competitors": [
+        {
+          "name": "British Gas",
+          "website": "https://www.britishgas.co.uk",
+          "main_service": "Heating, boiler repair and installation",
+          "target_market": "Residential and small‑business customers in the UK",
+          "strengths": [
+            "Strong brand recognition",
+            "Nationwide service network",
+            "Financing options for upgrades"
+          ],
+          "gaps": [
+            "Limited range of non‑heating trades",
+            "Longer response times for emergencies"
+          ],
+          "source": "ai_suggestion",
+          "source_url": null,
+          "confidence": "low"
+        },
+        {
+          "name": "Dyno-Rod",
+          "website": "https://www.dyno-rod.co.uk",
+          "main_service": "Drain cleaning and blockage removal",
+          "target_market": "Homeowners and commercial property managers in the UK",
+          "strengths": [
+            "Specialist reputation in drainage",
+            "24/7 emergency service"
+          ],
+          "gaps": [
+            "No full‑service offering for plumbing, heating or electrics",
+            "Primarily focused on drainage only"
+          ],
+          "source": "ai_suggestion",
+          "source_url": null,
+          "confidence": "low"
+        },
+        {
+          "name": "Rogers",
+          "website": "https://www.rogers.co.uk",
+          "main_service": "Plumbing, heating and bathroom installations",
+          "target_market": "Residential customers across the UK",
+          "strengths": [
+            "Extensive dealer network",
+            "Strong marketing and brand presence"
+          ],
+          "gaps": [
+            "Limited 24/7 emergency response compared to Pimlico",
+            "Less emphasis on commercial maintenance contracts"
+          ],
+          "source": "ai_suggestion",
+          "source_url": null,
+          "confidence": "low"
+        }
+      ],
+      "strengths": [
+        "45+ years of market presence in London",
+        "24/7 availability with 1‑hour emergency response",
+        "Broad multi‑trade capability under one brand",
+        "High customer satisfaction (9/10 recommend, 85% first‑time fix)",
+        "Coverage of all 32 London boroughs"
+      ],
+      "opportunities": [
+        "Expand digital self‑service booking and live‑chat tools",
+        "Target niche commercial sectors such as data‑centres or healthcare facilities",
+        "Develop subscription‑based maintenance plans for landlords",
+        "Leverage sustainability messaging around energy‑efficient HVAC upgrades"
+      ],
+      "verification_note": "AI-suggested competitors and comparisons should be verified independently. Search results provide discovery evidence, not verified competitive claims."
+    },
+    "top_search_queries": [
+      {
+        "query": "plumber london 24 hour emergency",
+        "platforms": [
+          "Google"
+        ],
+        "search_intent": "transactional",
+        "business_relevance": "Directly targets Pimlico's 24/7 emergency plumbing service",
+        "target_audience": "Homeowners and landlords in London needing urgent repairs"
+      },
+      {
+        "query": "best heating engineer near me",
+        "platforms": [
+          "Facebook"
+        ],
+        "search_intent": "commercial",
+        "business_relevance": "Leverages local recommendation culture for heating services",
+        "target_audience": "London residents seeking reliable heating repair"
+      },
+      {
+        "query": "#LondonHomeRenovation",
+        "platforms": [
+          "Instagram"
+        ],
+        "search_intent": "informational",
+        "business_relevance": "Showcases multi‑trade capabilities for renovation projects",
+        "target_audience": "DIY enthusiasts and homeowners planning upgrades"
+      },
+      {
+        "query": "commercial property maintenance London",
+        "platforms": [
+          "LinkedIn"
+        ],
+        "search_intent": "commercial",
+        "business_relevance": "Targets facilities managers and B2B decision‑makers",
+        "target_audience": "SME owners and corporate facilities teams"
+      },
+      {
+        "query": "urgent boiler repair now",
+        "platforms": [
+          "X"
+        ],
+        "search_intent": "transactional",
+        "business_relevance": "Captures real‑time demand for boiler emergencies",
+        "target_audience": "London residents experiencing heating failures"
+      }
+    ],
+    "search_volume_note": "Search volumes are not reported because no real keyword-data API was used.",
+    "seo_improvements": {
+      "primary_keywords": [
+        "London plumber",
+        "24/7 heating repair London",
+        "emergency electrical services London"
+      ],
+      "secondary_keywords": [
+        "commercial maintenance London",
+        "drain cleaning London",
+        "landlord services London"
+      ],
+      "long_tail_keywords": [
+        "same day boiler repair in Camden",
+        "NICEIC approved electrician near Westminster",
+        "blocked drain emergency service in Southwark"
+      ],
+      "recommended_title": "Pimlico Plumbers – 24/7 London Plumbing & Heating",
+      "meta_description": "Fast 24/7 plumbing, heating, electrical & drainage services across London. 1‑hour response, 45‑year reputation.",
+      "content_ideas": {
+        "landing_pages": [
+          "Emergency Plumbing London – 1 Hour Response",
+          "Commercial Maintenance Contracts for London Businesses",
+          "Landlord Services – Multi‑Trade Maintenance"
+        ],
+        "faqs": [
+          "What is Pimlico Plumbers' 1‑hour emergency response policy?",
+          "Are your electricians NICEIC certified?",
+          "Do you offer fixed‑price maintenance plans for landlords?"
+        ],
+        "blog_topics": [
+          "How to Prevent Frozen Pipes in London Winters",
+          "Top 5 Signs Your Boiler Needs Servicing",
+          "Benefits of a Single‑Provider Maintenance Contract for Property Managers"
+        ],
+        "location_pages": [
+          "Plumbing Services in Camden",
+          "Heating Repairs in Westminster",
+          "Electrical Contractors in Southwark"
+        ]
+      }
+    },
+    "top_services": [
+      {
+        "name": "Plumbing Repairs & Installations",
+        "description": "Full‑service plumbing including leak repairs, pipe replacements, bathroom installations and emergency blockage clearance.",
+        "target_industry": "Residential & Commercial",
+        "target_customer": "Homeowners, landlords, businesses",
+        "main_benefit": "Rapid 1‑hour emergency response and high first‑time‑fix rate",
+        "source": "site_content"
+      },
+      {
+        "name": "Heating & Boiler Services",
+        "description": "Installation, maintenance and repair of central heating systems and boilers, with Gas Safe engineers available 24/7.",
+        "target_industry": "Residential & Commercial",
+        "target_customer": "Homeowners, property managers, SMEs",
+        "main_benefit": "Ensures continuous heating and hot water, minimizing downtime",
+        "source": "site_content"
+      },
+      {
+        "name": "Electrical Works",
+        "description": "NICEIC‑approved electrical installations, repairs and safety inspections for homes and businesses.",
+        "target_industry": "Residential & Commercial",
+        "target_customer": "Homeowners, landlords, office managers",
+        "main_benefit": "Safe, compliant electrical services with 24/7 availability",
+        "source": "site_content"
+      },
+      {
+        "name": "Drainage & Blocked Drain Clearance",
+        "description": "Clearing blocked drains, toilet overflows and preventative drainage maintenance.",
+        "target_industry": "Residential & Commercial",
+        "target_customer": "Homeowners, property managers, commercial facilities",
+        "main_benefit": "Prevents water damage and health hazards with swift response",
+        "source": "site_content"
+      },
+      {
+        "name": "Commercial Maintenance Contracts",
+        "description": "Ongoing 24/7 maintenance for heating, plumbing, electrical and building services tailored to business needs.",
+        "target_industry": "Commercial",
+        "target_customer": "SMEs, large office complexes, retail premises",
+        "main_benefit": "Minimises operational disruption and ensures regulatory compliance",
+        "source": "site_content"
+      }
+    ],
+    "target_audience": {
+      "primary_audience": [
+        "London homeowners",
+        "Landlords managing multiple properties"
+      ],
+      "secondary_audience": [
+        "Small‑to‑medium enterprises (SMEs) in London",
+        "Facilities managers for larger commercial premises"
+      ],
+      "industry_segments": [
+        "Residential property",
+        "Commercial property",
+        "Landlord/letting agencies"
+      ],
+      "business_types": [
+        "B2C",
+        "B2B"
+      ],
+      "customer_profiles": [
+        "Busy professionals needing fast emergency repairs",
+        "Property investors seeking reliable maintenance partners"
+      ],
+      "geographic_focus": [
+        "London (all 32 boroughs)"
+      ],
+      "needs_challenges": [
+        "24/7 availability",
+        "One‑stop multi‑trade solution",
+        "Transparent pricing"
+      ],
+      "interests": [
+        "Home improvement",
+        "Energy efficiency",
+        "Rapid emergency response"
+      ],
+      "recommended_marketing_segments": [
+        "Local SEO for borough‑specific searches",
+        "LinkedIn outreach to facilities managers",
+        "Facebook community groups for landlords"
+      ]
+    }
+  },
+  "success": true,
+  "website": "https://www.pimlicoplumbers.com",
+  "meta": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "groq",
+    "latency_ms": 5519,
+    "input_tokens": 4361,
+    "output_tokens": 2320,
+    "cached": false,
+    "pages_analyzed": [
+      "https://www.pimlicoplumbers.com",
+      "https://www.pimlicoplumbers.com/about-us/",
+      "https://www.pimlicoplumbers.com/services/",
+      "https://www.pimlicoplumbers.com/commercial/services/"
+    ]
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "checked_date": "2026-11-26",
+  "python": "3.12.10",
+  "tests": {
+    "passed": 72,
+    "network": "mocked",
+    "api_keys_required": false
+  },
+  "ruff_check": "passed",
+  "ruff_format_check": "passed",
+  "uvicorn_command": "uvicorn app.main:app --host 0.0.0.0 --port 4000",
+  "server_start": "passed without warnings or errors",
+  "docs_http_status": 200,
+  "openapi_http_status": 200,
+  "real_extraction": {
+    "python.org": 4,
+    "stripe.com": 4,
+    "pimlicoplumbers.com": 4
+  },
+  "live_api_samples": "Three real Groq success responses: Stripe, Brooklinen, Pimlico; saved JSON error cases also verified.",
+  "real_llm_success_samples": {
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "websites": [
+      {
+        "website": "https://stripe.com",
+        "success": true,
+        "model": "openai/gpt-oss-120b",
+        "latency_ms": 5410,
+        "input_tokens": 4238,
+        "output_tokens": 2194,
+        "query_platforms": [
+          [
+            "Google"
+          ],
+          [
+            "Facebook"
+          ],
+          [
+            "Instagram"
+          ],
+          [
+            "LinkedIn"
+          ],
+          [
+            "X"
+          ]
+        ],
+        "competitors": [
+          {
+            "name": "PayPal",
+            "main_service": "Online payment processing and checkout",
+            "target_market": "SMBs and consumers worldwide"
+          },
+          {
+            "name": "Adyen",
+            "main_service": "Unified commerce payment platform",
+            "target_market": "Enterprise merchants and large retailers"
+          },
+          {
+            "name": "Square",
+            "main_service": "Point‑of‑sale and online payment solutions",
+            "target_market": "SMBs, especially retail and hospitality"
+          }
+        ]
+      },
+      {
+        "website": "https://www.brooklinen.com",
+        "success": true,
+        "model": "openai/gpt-oss-120b",
+        "latency_ms": 7286,
+        "input_tokens": 4596,
+        "output_tokens": 2213,
+        "query_platforms": [
+          [
+            "Google"
+          ],
+          [
+            "Facebook"
+          ],
+          [
+            "Instagram"
+          ],
+          [
+            "LinkedIn"
+          ],
+          [
+            "X"
+          ]
+        ],
+        "competitors": [
+          {
+            "name": "Casper",
+            "main_service": "Mattresses and sleep accessories",
+            "target_market": "Consumers seeking full‑sleep solutions, primarily North America"
+          },
+          {
+            "name": "Parachute Home",
+            "main_service": "Premium sheets, blankets and bath linens",
+            "target_market": "Design‑focused consumers and boutique hotels"
+          },
+          {
+            "name": "Boll & Branch",
+            "main_service": "Organic cotton bedding and bath textiles",
+            "target_market": "Eco‑conscious consumers, primarily U.S. and Canada"
+          }
+        ]
+      },
+      {
+        "website": "https://www.pimlicoplumbers.com",
+        "success": true,
+        "model": "openai/gpt-oss-120b",
+        "latency_ms": 5519,
+        "input_tokens": 4361,
+        "output_tokens": 2320,
+        "query_platforms": [
+          [
+            "Google"
+          ],
+          [
+            "Facebook"
+          ],
+          [
+            "Instagram"
+          ],
+          [
+            "LinkedIn"
+          ],
+          [
+            "X"
+          ]
+        ],
+        "competitors": [
+          {
+            "name": "British Gas",
+            "main_service": "Heating, boiler repair and installation",
+            "target_market": "Residential and small‑business customers in the UK"
+          },
+          {
+            "name": "Dyno-Rod",
+            "main_service": "Drain cleaning and blockage removal",
+            "target_market": "Homeowners and commercial property managers in the UK"
+          },
+          {
+            "name": "Rogers",
+            "main_service": "Plumbing, heating and bathroom installations",
+            "target_market": "Residential customers across the UK"
+          }
+        ]
+      }
+    ],
+    "review": "Site-specific offerings; exactly five queries that together cover Google, Facebook, Instagram, LinkedIn and X; exact counts and SEO limits validated. Competitors are labelled AI suggestions and still require independent verification."
+  },
+  "benchmark_measurements": {
+    "run_at": "2026-11-25T16:35:55.736984+00:00",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "first_attempt_success": "3/3",
+    "raw_schema_validity": "3/3",
+    "retry_or_fallback_used": false,
+    "text_adjustments": 0,
+    "p50_model_latency_ms": 8847,
+    "mean_token_cost_usd": 0.00190895,
+    "other_providers": "Not measured: no keys",
+    "scope": "Three real websites; not a universal accuracy or availability guarantee",
+    "baseline_file": "samples/benchmarks/baseline_before_seo_formatting.json",
+    "note": "Benchmark ran on 2026-11-25, before the per-query platforms list was introduced on 2026-11-26."
+  },
+  "pricing_checked": "2026-11-25; official citations in README",
+  "secret_scan": {
+    "checked_date": "2026-11-26",
+    "scanned_project_files": 51,
+    "findings_outside_ignored_env": [],
+    "http_statuses": {
+      "/health": 200,
+      "/docs": 200,
+      "/openapi.json": 200
+    },
+    "swagger_example_verified": true
+  },
+  "screenshot_review": {
+    "captured_with": "Chrome Swagger UI",
+    "saved_files": [
+      "01-swagger-overview.jpg",
+      "02-success-brand-analysis.jpg",
+      "03-success-cached-metadata.jpg",
+      "04-blocked-localhost.jpg"
+    ],
+    "image_files_copied": true,
+    "success_response": "Actual cached HTTP 200 Server response; brand and analysis visually verified"
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "brand": {
+    "name": "Stripe",
+    "category": "Financial Services / Payments Platform",
+    "summary": "Stripe is a technology company offering a comprehensive suite of payment processing, billing, risk management, and banking APIs for global businesses. The platform includes tools for fraud prevention, card issuing, and emerging crypto‑based services."
+  },
+  "analysis": {
+    "competitor_analysis": {
+      "brand_overview": "Stripe is a technology company offering a comprehensive suite of payment processing, billing, risk management, and banking APIs for global businesses.",
+      "category": "Payment processing and financial infrastructure",
+      "main_products_services": [
+        "Payments processing",
+        "Billing & subscription management",
+        "Fraud prevention (Radar)",
+        "Card issuing",
+        "Banking & crypto services"
+      ],
+      "competitors": [
+        {
+          "name": "PayPal",
+          "website": "https://www.paypal.com",
+          "main_service": "Online payment processing and checkout",
+          "target_market": "SMBs and consumers worldwide",
+          "strengths": [
+            "Wide consumer recognition",
+            "Strong buyer protection",
+            "Integrated PayPal Checkout"
+          ],
+          "gaps": [
+            "Higher transaction fees for cross‑border payments",
+            "Less flexible API for custom financial products"
+          ],
+          "source": "ai_suggestion",
+          "source_url": null,
+          "confidence": "low"
+        },
+        {
+          "name": "Adyen",
+          "website": "https://www.adyen.com",
+          "main_service": "Unified commerce payment platform",
+          "target_market": "Enterprise merchants and large retailers",
+          "strengths": [
+            "Robust global acquiring network",
+            "Advanced risk management",
+            "Unified in‑store and online payments"
+          ],
+          "gaps": [
+            "Higher onboarding complexity for small businesses",
+            "Limited self‑service developer tools compared with Stripe"
+          ],
+          "source": "ai_suggestion",
+          "source_url": null,
+          "confidence": "low"
+        },
+        {
+          "name": "Square",
+          "website": "https://squareup.com",
+          "main_service": "Point‑of‑sale and online payment solutions",
+          "target_market": "SMBs, especially retail and hospitality",
+          "strengths": [
+            "Integrated hardware for in‑person sales",
+            "Simple pricing model",
+            "Strong ecosystem of business tools"
+          ],
+          "gaps": [
+            "Limited international payment methods",
+            "Less extensive API for custom fintech products"
+          ],
+          "source": "ai_suggestion",
+          "source_url": null,
+          "confidence": "low"
+        }
+      ],
+      "strengths": [
+        "Global coverage with 125+ payment methods and 135+ currencies",
+        "AI‑powered optimisation and fraud tools",
+        "Extensible APIs for embedded finance",
+        "Strong brand trust and large enterprise customer base"
+      ],
+      "opportunities": [
+        "Deeper localized support for emerging markets",
+        "Expanded low‑code integration tools for non‑technical users",
+        "More transparent pricing tiers for SMBs"
+      ],
+      "verification_note": "AI-suggested competitors and comparisons should be verified independently. Search results provide discovery evidence, not verified competitive claims."
+    },
+    "top_search_queries": [
+      {
+        "query": "online payment gateway for Indian merchants",
+        "platforms": [
+          "Google"
+        ],
+        "search_intent": "commercial",
+        "business_relevance": "high",
+        "target_audience": "SMBs, e‑commerce owners"
+      },
+      {
+        "query": "best payment processor for startups near me",
+        "platforms": [
+          "Facebook"
+        ],
+        "search_intent": "informational",
+        "business_relevance": "medium",
+        "target_audience": "Founders, local business groups"
+      },
+      {
+        "query": "#checkoutoptimization #payments",
+        "platforms": [
+          "Instagram"
+        ],
+        "search_intent": "informational",
+        "business_relevance": "medium",
+        "target_audience": "Digital marketers, product designers"
+      },
+      {
+        "query": "enterprise payment infrastructure solutions",
+        "platforms": [
+          "LinkedIn"
+        ],
+        "search_intent": "commercial",
+        "business_relevance": "high",
+        "target_audience": "Finance directors, CTOs"
+      },
+      {
+        "query": "real‑time fraud detection API",
+        "platforms": [
+          "X"
+        ],
+        "search_intent": "informational",
+        "business_relevance": "high",
+        "target_audience": "Developers, security engineers"
+      }
+    ],
+    "search_volume_note": "Search volumes are not reported because no real keyword-data API was used.",
+    "seo_improvements": {
+      "primary_keywords": [
+        "Stripe payments",
+        "online checkout",
+        "global payment processing"
+      ],
+      "secondary_keywords": [
+        "subscription billing",
+        "fraud protection",
+        "card issuing",
+        "crypto payments"
+      ],
+      "long_tail_keywords": [
+        "how to integrate Stripe payments in India",
+        "Stripe billing API for SaaS",
+        "AI fraud detection with Stripe Radar",
+        "embedded finance platform Stripe"
+      ],
+      "recommended_title": "Stripe Payments – Global Checkout & Billing",
+      "meta_description": "Accept payments, manage billing, and prevent fraud worldwide with Stripe's flexible financial platform.",
+      "content_ideas": {
+        "landing_pages": [
+          "Payments Solutions for E‑commerce",
+          "Subscription Billing for SaaS",
+          "Fraud Prevention with Radar",
+          "Card Issuing for Platforms",
+          "Crypto & Stablecoin Payments"
+        ],
+        "faqs": [
+          "What payment methods does Stripe support in India?",
+          "How does Stripe Radar reduce fraud?",
+          "Can I issue virtual cards with Stripe?",
+          "What are Stripe’s pricing tiers for high volume merchants?",
+          "How do I integrate Stripe’s crypto payments?"
+        ],
+        "blog_topics": [
+          "Optimising checkout conversion with Stripe Link",
+          "Building a subscription business using Stripe Billing",
+          "Case study: Scaling global payments with Stripe",
+          "Understanding Stripe’s new crypto payment features",
+          "Comparing Stripe Radar to traditional fraud tools"
+        ],
+        "location_pages": [
+          "Stripe Services in India"
+        ]
+      }
+    },
+    "top_services": [
+      {
+        "name": "Payments",
+        "description": "Accept online, in‑person, and mobile payments with 125+ methods and 135+ currencies.",
+        "target_industry": "All industries",
+        "target_customer": "Businesses of any size",
+        "main_benefit": "Global reach and high reliability",
+        "source": "site_content"
+      },
+      {
+        "name": "Billing",
+        "description": "Automate recurring billing, invoicing, and revenue recognition for subscription models.",
+        "target_industry": "SaaS, membership, digital services",
+        "target_customer": "Startups to enterprises",
+        "main_benefit": "Flexible billing cycles and automated revenue management",
+        "source": "site_content"
+      },
+      {
+        "name": "Radar (Fraud Prevention)",
+        "description": "AI‑powered fraud detection that adapts to transaction patterns and reduces chargebacks.",
+        "target_industry": "E‑commerce, marketplaces, fintech",
+        "target_customer": "Merchants seeking low fraud loss",
+        "main_benefit": "Higher approval rates with lower fraud risk",
+        "source": "site_content"
+      },
+      {
+        "name": "Issuing",
+        "description": "Create, manage, and distribute virtual or physical cards for employees, customers, or partners.",
+        "target_industry": "Fintech, platforms, corporate spend",
+        "target_customer": "Businesses needing custom card programs",
+        "main_benefit": "Control over card spend and instant issuance",
+        "source": "site_content"
+      },
+      {
+        "name": "Banking & Crypto",
+        "description": "Access borderless money movement, stablecoin, and crypto payment capabilities.",
+        "target_industry": "Fintech, global marketplaces",
+        "target_customer": "Companies building next‑gen financial products",
+        "main_benefit": "Unified API for traditional and crypto assets",
+        "source": "inferred"
+      }
+    ],
+    "target_audience": {
+      "primary_audience": [
+        "E‑commerce merchants",
+        "SaaS platforms",
+        "Marketplace operators"
+      ],
+      "secondary_audience": [
+        "Enterprise finance teams",
+        "Developers building embedded finance",
+        "Retail chains with omnichannel needs"
+      ],
+      "industry_segments": [
+        "Retail & e‑commerce",
+        "Software as a Service",
+        "Marketplace & platform businesses",
+        "Financial services & fintech"
+      ],
+      "business_types": [
+        "Startups",
+        "SMBs",
+        "Enterprises"
+      ],
+      "customer_profiles": [
+        "Founders seeking scalable payment stack",
+        "Finance directors needing unified reconciliation",
+        "Product teams building custom checkout experiences"
+      ],
+      "geographic_focus": [
+        "India",
+        "Global (125+ payment methods, 135+ currencies)"
+      ],
+      "needs_challenges": [
+        "Reducing cart abandonment",
+        "Managing multi‑currency payouts",
+        "Complying with local regulations",
+        "Scaling payment volume cost‑effectively"
+      ],
+      "interests": [
+        "Fast checkout conversion",
+        "Global expansion",
+        "Fraud reduction",
+        "Embedded financial products"
+      ],
+      "recommended_marketing_segments": [
+        "Tech‑savvy founders",
+        "Growth‑focused finance teams",
+        "Platform developers"
+      ]
+    }
+  },
+  "success": true,
+  "website": "https://stripe.com",
+  "meta": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "groq",
+    "latency_ms": 5410,
+    "input_tokens": 4238,
+    "output_tokens": 2194,
+    "cached": false,
+    "pages_analyzed": [
+      "https://stripe.com/in",
+      "https://stripe.com/in/about",
+      "https://stripe.com/in/products",
+      "https://stripe.com/in/pricing"
+    ]
+  }
+}

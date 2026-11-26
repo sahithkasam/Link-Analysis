@@ -1,0 +1,8 @@
+{
+  "success": false,
+  "website": "http://localhost",
+  "error": {
+    "code": "BLOCKED_URL",
+    "message": "Private or internal destinations are blocked."
+  }
+}

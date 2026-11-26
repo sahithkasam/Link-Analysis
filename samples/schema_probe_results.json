@@ -1,0 +1,21 @@
+{
+  "checked_date": "2026-11-25",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "purpose": "Verify native handling of character bounds before implementing deterministic SEO formatting",
+  "probes": [
+    {
+      "schema": "maxLength 10",
+      "http_status": 400,
+      "provider_error_code": "json_validate_failed",
+      "observed_generated_characters": 170
+    },
+    {
+      "schema": "maxLength 10 with bounded pattern",
+      "http_status": 400,
+      "provider_error_code": "json_validate_failed",
+      "observed_generated_characters": 16
+    }
+  ],
+  "secrets_or_raw_generations_saved": false
+}

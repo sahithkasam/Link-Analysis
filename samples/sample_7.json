@@ -1,0 +1,8 @@
+{
+  "success": false,
+  "website": "https://does-not-exist.invalid",
+  "error": {
+    "code": "SITE_UNREACHABLE",
+    "message": "The website hostname could not be resolved."
+  }
+}

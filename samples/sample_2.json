@@ -1,0 +1,281 @@
+{
+  "brand": {
+    "name": "Brooklinen",
+    "category": "Premium Bedding & Home Textiles",
+    "summary": "Brooklinen sells hotel‑quality sheets, comforters, pillows and towels directly to consumers. The brand emphasizes premium materials, a 365‑day happiness guarantee and free fast shipping."
+  },
+  "analysis": {
+    "competitor_analysis": {
+      "brand_overview": "Brooklinen positions itself as a direct‑to‑consumer luxury bedding brand founded in Brooklyn, offering premium sheets, comforters, pillows, towels and accessories at accessible prices.",
+      "category": "Online bedding and home textile retailer",
+      "main_products_services": [
+        "Sheets",
+        "Comforters",
+        "Pillows",
+        "Bath towels",
+        "E‑gift cards"
+      ],
+      "competitors": [
+        {
+          "name": "Casper",
+          "website": "https://www.casper.com",
+          "main_service": "Mattresses and sleep accessories",
+          "target_market": "Consumers seeking full‑sleep solutions, primarily North America",
+          "strengths": [
+            "Well‑known mattress brand with strong omnichannel distribution",
+            "Extensive sleep‑science marketing"
+          ],
+          "gaps": [
+            "Limited focus on bedding textiles compared with Brooklinen",
+            "Higher price points for comparable sheet sets"
+          ],
+          "source": "ai_suggestion",
+          "source_url": null,
+          "confidence": "low"
+        },
+        {
+          "name": "Parachute Home",
+          "website": "https://www.parachutehome.com",
+          "main_service": "Premium sheets, blankets and bath linens",
+          "target_market": "Design‑focused consumers and boutique hotels",
+          "strengths": [
+            "Emphasis on natural, sustainably sourced fabrics",
+            "Strong aesthetic branding"
+          ],
+          "gaps": [
+            "Smaller product assortment in pillows and accessories",
+            "Less aggressive discounting strategy"
+          ],
+          "source": "ai_suggestion",
+          "source_url": null,
+          "confidence": "low"
+        },
+        {
+          "name": "Boll & Branch",
+          "website": "https://www.bollandbranch.com",
+          "main_service": "Organic cotton bedding and bath textiles",
+          "target_market": "Eco‑conscious consumers, primarily U.S. and Canada",
+          "strengths": [
+            "100% organic certification and fair‑trade sourcing",
+            "Premium positioning with strong sustainability story"
+          ],
+          "gaps": [
+            "Higher price tier may limit price‑sensitive shoppers",
+            "Limited promotional discounts compared with Brooklinen"
+          ],
+          "source": "ai_suggestion",
+          "source_url": null,
+          "confidence": "low"
+        }
+      ],
+      "strengths": [
+        "Strong brand story rooted in Brooklyn origin",
+        "Premium materials with hotel‑quality positioning",
+        "365‑day happiness guarantee and 1‑year product warranty",
+        "Fast, free shipping in the U.S.",
+        "Large volume of 5‑star reviews (175k+)"
+      ],
+      "opportunities": [
+        "Expand physical retail presence beyond pop‑ups",
+        "Introduce more sustainable or organic material lines",
+        "Leverage the e‑gift card offering for corporate gifting programs"
+      ],
+      "verification_note": "AI-suggested competitors and comparisons should be verified independently. Search results provide discovery evidence, not verified competitive claims."
+    },
+    "top_search_queries": [
+      {
+        "query": "best luxury sheets online",
+        "platforms": [
+          "Google"
+        ],
+        "search_intent": "commercial",
+        "business_relevance": "Directly targets Brooklinen's core sheet offering",
+        "target_audience": "Consumers researching premium bedding"
+      },
+      {
+        "query": "Brooklinen gift card for friends",
+        "platforms": [
+          "Facebook"
+        ],
+        "search_intent": "transactional",
+        "business_relevance": "Highlights e‑gift card product",
+        "target_audience": "Gift shoppers and social network users"
+      },
+      {
+        "query": "#bedroommakeover ideas",
+        "platforms": [
+          "Instagram"
+        ],
+        "search_intent": "informational",
+        "business_relevance": "Shows visual inspiration for Brooklinen products",
+        "target_audience": "Design‑focused Instagram users"
+      },
+      {
+        "query": "premium bedding suppliers for boutique hotels",
+        "platforms": [
+          "LinkedIn"
+        ],
+        "search_intent": "commercial",
+        "business_relevance": "Targets B2B partnership potential",
+        "target_audience": "Hospitality procurement professionals"
+      },
+      {
+        "query": "just got my Brooklinen sheets, love them!",
+        "platforms": [
+          "X"
+        ],
+        "search_intent": "informational",
+        "business_relevance": "User‑generated praise amplifies brand trust",
+        "target_audience": "Real‑time social chatter seekers"
+      }
+    ],
+    "search_volume_note": "Search volumes are not reported because no real keyword-data API was used.",
+    "seo_improvements": {
+      "primary_keywords": [
+        "luxury sheets",
+        "premium bedding",
+        "Brooklinen"
+      ],
+      "secondary_keywords": [
+        "comforters",
+        "pillows",
+        "bath towels",
+        "e‑gift card"
+      ],
+      "long_tail_keywords": [
+        "hotel quality sheets online",
+        "soft breathable comforter for winter",
+        "best pillow for side sleepers",
+        "organic cotton bath towels discount",
+        "instant e‑gift card for bedding"
+      ],
+      "recommended_title": "Brooklinen Luxury Sheets & Bedding",
+      "meta_description": "Shop premium sheets, comforters, pillows and towels. Free fast shipping and 365‑day happiness guarantee.",
+      "content_ideas": {
+        "landing_pages": [
+          "Luxury Sheets Collection",
+          "Comforter & Blanket Gallery",
+          "Pillow Types & Sleep Styles",
+          "Bath Towels & Spa Essentials",
+          "E‑Gift Card Purchase"
+        ],
+        "faqs": [
+          "What materials are used in Brooklinen sheets?",
+          "How does the 365‑day happiness guarantee work?",
+          "Are Brooklinen products eligible for FSA/HSA?",
+          "Can I return a pillow after 30 days?",
+          "How is the e‑gift card delivered?"
+        ],
+        "blog_topics": [
+          "How to Choose the Perfect Sheet Set for Your Sleep Style",
+          "Designing a Cozy Bedroom with Brooklinen Textiles",
+          "The Benefits of a 365‑Day Happiness Guarantee",
+          "Gift Ideas: Why an E‑Gift Card is the Perfect Present",
+          "Caring for Your Luxury Bedding to Extend Its Life"
+        ],
+        "location_pages": []
+      }
+    },
+    "top_services": [
+      {
+        "name": "Sheets",
+        "description": "Hotel‑quality sheet sets made from premium cotton and linen blends, available in multiple weaves and colors.",
+        "target_industry": "Consumer home goods",
+        "target_customer": "Sleep‑focused individuals and households",
+        "main_benefit": "Soft, breathable comfort for better sleep",
+        "source": "site_content"
+      },
+      {
+        "name": "Comforters",
+        "description": "Cozy, breathable comforters with down‑alternative fill, designed for year‑round warmth.",
+        "target_industry": "Consumer home goods",
+        "target_customer": "Homeowners seeking premium bedding warmth",
+        "main_benefit": "Luxurious warmth without overheating",
+        "source": "site_content"
+      },
+      {
+        "name": "Pillows",
+        "description": "Supportive pillows with various fill options to match different sleep positions.",
+        "target_industry": "Consumer home goods",
+        "target_customer": "Sleepers needing personalized support",
+        "main_benefit": "Improved spinal alignment and comfort",
+        "source": "site_content"
+      },
+      {
+        "name": "Bath Towels",
+        "description": "Spa‑quality towels crafted from plush, absorbent cotton for a luxurious bathroom experience.",
+        "target_industry": "Consumer home goods",
+        "target_customer": "Homeowners upgrading bathroom textiles",
+        "main_benefit": "Soft, highly absorbent towels for daily use",
+        "source": "site_content"
+      },
+      {
+        "name": "E‑Gift Card",
+        "description": "Instant digital gift card redeemable site‑wide, with no fees or expiration.",
+        "target_industry": "Consumer gifting",
+        "target_customer": "Gift shoppers and corporate buyers",
+        "main_benefit": "Convenient, flexible gifting option",
+        "source": "site_content"
+      }
+    ],
+    "target_audience": {
+      "primary_audience": [
+        "Young professionals",
+        "New homeowners",
+        "Design‑savvy renters"
+      ],
+      "secondary_audience": [
+        "Gift shoppers",
+        "Hospitality businesses",
+        "Corporate wellness programs"
+      ],
+      "industry_segments": [
+        "Consumer home goods",
+        "E‑commerce retail"
+      ],
+      "business_types": [
+        "Direct‑to‑consumer brands",
+        "Online retailers"
+      ],
+      "customer_profiles": [
+        "Sleep‑quality focused consumers",
+        "Style‑oriented shoppers",
+        "Value‑seeking buyers who appreciate premium feel"
+      ],
+      "geographic_focus": [
+        "United States"
+      ],
+      "needs_challenges": [
+        "Desire for high‑quality bedding without luxury markup",
+        "Need for easy returns and guarantees",
+        "Looking for fast, free shipping"
+      ],
+      "interests": [
+        "Interior design",
+        "Sustainable living",
+        "Home comfort"
+      ],
+      "recommended_marketing_segments": [
+        "Social‑media driven lifestyle audiences",
+        "Email‑list growth via discount offers",
+        "Influencer collaborations in home décor"
+      ]
+    }
+  },
+  "success": true,
+  "website": "https://www.brooklinen.com",
+  "meta": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "groq",
+    "latency_ms": 7286,
+    "input_tokens": 4596,
+    "output_tokens": 2213,
+    "cached": false,
+    "pages_analyzed": [
+      "https://www.brooklinen.com",
+      "https://www.brooklinen.com/pages/about",
+      "https://www.brooklinen.com/pages/contact",
+      "https://www.brooklinen.com/products/rise-ai-giftcard"
+    ]
+  }
+}

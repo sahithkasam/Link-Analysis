@@ -1,0 +1,8 @@
+{
+  "success": false,
+  "website": null,
+  "error": {
+    "code": "INVALID_URL",
+    "message": "Provide a valid HTTP(S) website URL without credentials."
+  }
+}

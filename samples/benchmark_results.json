@@ -1,0 +1,846 @@
+{
+  "run_at": "2026-11-25T16:35:55.736984+00:00",
+  "method": "One attempt per model per site; no retries or fallback. Identical runtime prompt and SEO formatter. Raw and final schema validity are reported separately; all failures count in both denominators. Schema validity does not measure factual accuracy.",
+  "models": [
+    {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "pricing_checked": "2026-11-25",
+      "input_usd_per_million": 0.15,
+      "output_usd_per_million": 0.6,
+      "status": "measured",
+      "runs": [
+        {
+          "website": "https://stripe.com",
+          "schema_valid": true,
+          "raw_schema_valid": true,
+          "latency_ms": 4704,
+          "input_tokens": 3969,
+          "output_tokens": 2038,
+          "cost_usd": 0.0018181500000000001,
+          "normalizations": [],
+          "output": {
+            "brand": {
+              "name": "Stripe",
+              "category": "Financial Services / Payments Platform",
+              "summary": "Stripe provides a programmable financial infrastructure that enables businesses to accept payments, manage billing, and move money globally. It serves companies of all sizes, from solo founders to large enterprises."
+            },
+            "analysis": {
+              "competitor_analysis": {
+                "brand_overview": "Stripe positions itself as a comprehensive financial infrastructure platform offering payments, fraud protection, billing, card issuing, banking, data analytics, and embedded finance solutions.",
+                "category": "Payments and Financial Infrastructure",
+                "main_products_services": [
+                  "Payments processing (online, in‑person, agents)",
+                  "Billing and subscription management",
+                  "Fraud prevention (Radar)",
+                  "Card issuing program",
+                  "Banking and crypto services"
+                ],
+                "competitors": [
+                  {
+                    "name": "PayPal",
+                    "website": "https://www.paypal.com",
+                    "strengths": [
+                      "Large consumer wallet network",
+                      "Strong brand recognition",
+                      "Robust buyer protection"
+                    ],
+                    "gaps": [
+                      "Higher transaction fees for some merchants",
+                      "Less flexible developer APIs compared with Stripe"
+                    ],
+                    "source": "ai_suggestion",
+                    "source_url": null,
+                    "confidence": "low"
+                  },
+                  {
+                    "name": "Adyen",
+                    "website": "https://www.adyen.com",
+                    "strengths": [
+                      "Unified commerce across online, in‑store, and mobile",
+                      "Extensive global acquiring network"
+                    ],
+                    "gaps": [
+                      "Complex pricing structure",
+                      "Targeted more at large enterprises"
+                    ],
+                    "source": "ai_suggestion",
+                    "source_url": null,
+                    "confidence": "low"
+                  },
+                  {
+                    "name": "Square",
+                    "website": "https://squareup.com",
+                    "strengths": [
+                      "Integrated POS hardware",
+                      "Simple pricing for SMBs"
+                    ],
+                    "gaps": [
+                      "Limited international payment methods",
+                      "Less extensive developer platform"
+                    ],
+                    "source": "ai_suggestion",
+                    "source_url": null,
+                    "confidence": "low"
+                  }
+                ],
+                "strengths": [
+                  "Global coverage with 125+ payment methods and 135+ currencies",
+                  "AI‑powered optimisation and fraud tools",
+                  "Extensible APIs for embedded finance",
+                  "Transparent pay‑as‑you‑go pricing",
+                  "Strong brand trust with >5 million businesses"
+                ],
+                "opportunities": [
+                  "Expand localized support for emerging markets",
+                  "Develop more industry‑specific solutions (e.g., healthcare, education)",
+                  "Enhance self‑service analytics dashboards"
+                ],
+                "verification_note": "Competitor entries are AI‑suggested hypotheses and should be verified with actual market research."
+              },
+              "top_search_queries": [
+                {
+                  "query": "online payment gateway India",
+                  "platform": "Google",
+                  "search_intent": "commercial",
+                  "business_relevance": "high",
+                  "target_audience": "e‑commerce merchants"
+                },
+                {
+                  "query": "subscription billing platform",
+                  "platform": "Google",
+                  "search_intent": "informational",
+                  "business_relevance": "high",
+                  "target_audience": "SaaS companies"
+                },
+                {
+                  "query": "card issuing API",
+                  "platform": "Google",
+                  "search_intent": "transactional",
+                  "business_relevance": "medium",
+                  "target_audience": "Fintech startups"
+                },
+                {
+                  "query": "payment fraud prevention tool",
+                  "platform": "Google",
+                  "search_intent": "informational",
+                  "business_relevance": "medium",
+                  "target_audience": "enterprise retailers"
+                },
+                {
+                  "query": "crypto payments integration",
+                  "platform": "Google",
+                  "search_intent": "informational",
+                  "business_relevance": "low",
+                  "target_audience": "platform developers"
+                }
+              ],
+              "search_volume_note": "No keyword data API was used; search volumes are not reported.",
+              "seo_improvements": {
+                "primary_keywords": [
+                  "Stripe payments",
+                  "online payment gateway",
+                  "subscription billing"
+                ],
+                "secondary_keywords": [
+                  "card issuing API",
+                  "fraud protection",
+                  "crypto payments"
+                ],
+                "long_tail_keywords": [
+                  "how to integrate Stripe checkout in React",
+                  "Stripe pricing for Indian merchants",
+                  "best practices for Stripe Radar fraud detection"
+                ],
+                "recommended_title": "Stripe Payments Platform",
+                "meta_description": "Accept global payments, manage billing, and launch financial services with Stripe's API‑first platform.",
+                "content_ideas": {
+                  "landing_pages": [
+                    "Payments Solutions for E‑commerce",
+                    "Subscription Billing for SaaS",
+                    "Embedded Finance for Marketplaces"
+                  ],
+                  "faqs": [
+                    "What are Stripe's transaction fees in India?",
+                    "How does Stripe Radar prevent fraud?",
+                    "Can I issue virtual cards with Stripe?",
+                    "What crypto payment options does Stripe support?",
+                    "How does Stripe handle multi‑currency payouts?"
+                  ],
+                  "blog_topics": [
+                    "Optimising checkout conversion with Stripe Link",
+                    "Building a subscription model using Stripe Billing",
+                    "Integrating crypto payments on your platform with Stripe",
+                    "Case study: Scaling global payments with Stripe",
+                    "Reducing fraud losses using AI‑powered Radar"
+                  ],
+                  "location_pages": []
+                }
+              },
+              "top_services": [
+                {
+                  "name": "Payments Processing",
+                  "description": "Accept online, in‑person, and agent payments with 125+ methods and 135+ currencies.",
+                  "target_industry": "All industries",
+                  "target_customer": "Businesses of any size",
+                  "main_benefit": "Global reach and high reliability",
+                  "source": "site_content"
+                },
+                {
+                  "name": "Billing & Subscriptions",
+                  "description": "Automate recurring billing, invoicing, and revenue recognition.",
+                  "target_industry": "SaaS, Memberships",
+                  "target_customer": "Subscription‑based businesses",
+                  "main_benefit": "Simplified recurring revenue management",
+                  "source": "site_content"
+                },
+                {
+                  "name": "Radar Fraud Prevention",
+                  "description": "AI‑driven fraud detection that protects transactions without slowing checkout.",
+                  "target_industry": "Retail, Marketplace",
+                  "target_customer": "Merchants needing fraud control",
+                  "main_benefit": "Reduced chargebacks and fraud loss",
+                  "source": "site_content"
+                },
+                {
+                  "name": "Card Issuing",
+                  "description": "Create, manage, and distribute physical or virtual cards for customers or employees.",
+                  "target_industry": "Fintech, Platforms",
+                  "target_customer": "Businesses launching card programs",
+                  "main_benefit": "New revenue streams via card products",
+                  "source": "site_content"
+                },
+                {
+                  "name": "Stripe Treasury & Crypto",
+                  "description": "Offer banking‑grade accounts, stablecoin, and crypto payment capabilities.",
+                  "target_industry": "Fintech, Marketplace",
+                  "target_customer": "Companies building financial products",
+                  "main_benefit": "Access to borderless money movement",
+                  "source": "site_content"
+                }
+              ],
+              "target_audience": {
+                "primary_audience": [
+                  "E‑commerce merchants",
+                  "SaaS platforms",
+                  "Marketplaces and platforms"
+                ],
+                "secondary_audience": [
+                  "Enterprise retailers",
+                  "Fintech startups",
+                  "Non‑profit organizations"
+                ],
+                "industry_segments": [
+                  "Retail & e‑commerce",
+                  "Software as a Service",
+                  "Marketplace platforms",
+                  "Travel & hospitality",
+                  "Education"
+                ],
+                "business_types": [
+                  "Startups",
+                  "SMBs",
+                  "Large enterprises"
+                ],
+                "customer_profiles": [
+                  "Founders seeking rapid payment integration",
+                  "Finance teams needing unified billing",
+                  "Developers building embedded finance"
+                ],
+                "geographic_focus": null,
+                "needs_challenges": [
+                  "Reducing checkout abandonment",
+                  "Managing multi‑currency payouts",
+                  "Complying with local regulations",
+                  "Scaling payment volume cost‑effectively"
+                ],
+                "interests": [
+                  "Global payment acceptance",
+                  "Fraud reduction",
+                  "Revenue optimisation",
+                  "API‑first integrations"
+                ],
+                "recommended_marketing_segments": [
+                  "Tech‑savvy founders",
+                  "Growth‑stage SaaS companies",
+                  "International retailers"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "website": "https://www.brooklinen.com",
+          "schema_valid": true,
+          "raw_schema_valid": true,
+          "latency_ms": 12502,
+          "input_tokens": 4321,
+          "output_tokens": 2042,
+          "cost_usd": 0.00187335,
+          "normalizations": [],
+          "output": {
+            "brand": {
+              "name": "Brooklinen",
+              "category": "Premium Bedding and Home Textiles",
+              "summary": "Brooklinen offers luxury sheets, comforters, pillows and bath accessories directly to consumers. The brand emphasizes premium materials, a 365‑day happiness guarantee and free fast shipping."
+            },
+            "analysis": {
+              "competitor_analysis": {
+                "brand_overview": "Brooklinen positions itself as a direct‑to‑consumer provider of hotel‑quality bedding and home textiles at accessible prices.",
+                "category": "Online bedding and home textile retailer",
+                "main_products_services": [
+                  "Sheets",
+                  "Comforters",
+                  "Pillows",
+                  "Bath towels",
+                  "E‑gift cards"
+                ],
+                "competitors": [
+                  {
+                    "name": "Casper",
+                    "website": "https://www.casper.com",
+                    "strengths": [
+                      "Well‑known mattress brand with strong omnichannel presence",
+                      "Extensive content marketing and sleep‑science positioning"
+                    ],
+                    "gaps": [
+                      "Less focus on bedding accessories beyond mattresses",
+                      "Higher price points for comparable sheet sets"
+                    ],
+                    "source": "ai_suggestion",
+                    "source_url": null,
+                    "confidence": "low"
+                  },
+                  {
+                    "name": "Parachute Home",
+                    "website": "https://www.parachutehome.com",
+                    "strengths": [
+                      "Emphasis on sustainable materials",
+                      "Broad home‑goods catalog beyond bedding"
+                    ],
+                    "gaps": [
+                      "Limited discounting and promotional bundles",
+                      "Smaller social following compared with Brooklinen"
+                    ],
+                    "source": "ai_suggestion",
+                    "source_url": null,
+                    "confidence": "low"
+                  },
+                  {
+                    "name": "Boll & Branch",
+                    "website": "https://www.bollandbranch.com",
+                    "strengths": [
+                      "Organic, fair‑trade certified linens",
+                      "Strong brand story around ethical sourcing"
+                    ],
+                    "gaps": [
+                      "Higher price tier limiting price‑sensitive shoppers",
+                      "Narrower product range (focus mainly on sheets and blankets)"
+                    ],
+                    "source": "ai_suggestion",
+                    "source_url": null,
+                    "confidence": "low"
+                  }
+                ],
+                "strengths": [
+                  "Premium materials and exclusive styles",
+                  "365‑day happiness guarantee",
+                  "Fast, free shipping in the U.S.",
+                  "Strong social media presence",
+                  "Large volume of 5‑star reviews"
+                ],
+                "opportunities": [
+                  "Expand into more international markets",
+                  "Introduce sustainable/eco‑friendly product lines",
+                  "Leverage data‑driven personalization for bundles",
+                  "Develop a subscription or refresh program",
+                  "Create more localized landing pages for major U.S. metros"
+                ],
+                "verification_note": "Competitor entries are AI‑suggested hypotheses and should be verified with actual market research."
+              },
+              "top_search_queries": [
+                {
+                  "query": "premium sheets online",
+                  "platform": "Google",
+                  "search_intent": "commercial",
+                  "business_relevance": "high",
+                  "target_audience": "primary"
+                },
+                {
+                  "query": "best comforter for winter",
+                  "platform": "Google",
+                  "search_intent": "informational",
+                  "business_relevance": "high",
+                  "target_audience": "primary"
+                },
+                {
+                  "query": "Brooklinen gift card",
+                  "platform": "Google",
+                  "search_intent": "transactional",
+                  "business_relevance": "high",
+                  "target_audience": "secondary"
+                },
+                {
+                  "query": "luxury bath towels sale",
+                  "platform": "Google",
+                  "search_intent": "commercial",
+                  "business_relevance": "medium",
+                  "target_audience": "primary"
+                },
+                {
+                  "query": "hotel quality bedding reviews",
+                  "platform": "Google",
+                  "search_intent": "informational",
+                  "business_relevance": "medium",
+                  "target_audience": "primary"
+                }
+              ],
+              "search_volume_note": "No keyword data API was consulted; search volumes are not provided.",
+              "seo_improvements": {
+                "primary_keywords": [
+                  "Brooklinen",
+                  "premium sheets",
+                  "luxury bedding"
+                ],
+                "secondary_keywords": [
+                  "comforters",
+                  "pillows",
+                  "bath towels",
+                  "gift card"
+                ],
+                "long_tail_keywords": [
+                  "hotel quality sheets online",
+                  "best down alternative comforter",
+                  "soft breathable pillow for side sleepers",
+                  "eco friendly bath towels",
+                  "instant e‑gift card for bedding"
+                ],
+                "recommended_title": "Brooklinen Premium Sheets – Luxury Bedding Online",
+                "meta_description": "Shop Brooklinen’s premium sheets, comforters and pillows. Free shipping, 365‑day guarantee.",
+                "content_ideas": {
+                  "landing_pages": [
+                    "Premium Sheet Collections",
+                    "Comforter Guide & Buying Tips",
+                    "Pillow Types for Every Sleep Position",
+                    "Bath Towels – Spa Experience at Home",
+                    "E‑Gift Card – Perfect Home Gift"
+                  ],
+                  "faqs": [
+                    "What is the 365‑day happiness guarantee?",
+                    "How do I choose the right pillow firmness?",
+                    "Are Brooklinen products eligible for FSA/HSA?",
+                    "What is the return policy for bedding?",
+                    "How does the e‑gift card work?"
+                  ],
+                  "blog_topics": [
+                    "How to Choose the Perfect Sheet Material for Your Climate",
+                    "The Science Behind a Good Night’s Sleep and Pillow Support",
+                    "Styling Your Bedroom with Brooklinen’s Color Palettes",
+                    "Sustainable Practices in Luxury Bedding",
+                    "Gift Ideas: Why an E‑Gift Card Beats Traditional Gifts"
+                  ],
+                  "location_pages": []
+                }
+              },
+              "top_services": [
+                {
+                  "name": "Premium Sheet Sets",
+                  "description": "Hotel‑quality sheets made from long‑stretch cotton, linen or sateen with a soft‑yet‑supportive feel.",
+                  "target_industry": "Residential bedding",
+                  "target_customer": "Consumers upgrading bedroom linens",
+                  "main_benefit": "Improved sleep comfort with durable, breathable fabrics",
+                  "source": "site_content"
+                },
+                {
+                  "name": "Comforter Collections",
+                  "description": "Lightweight to heavyweight comforters filled with down‑alternative or down, designed for year‑round use.",
+                  "target_industry": "Residential bedding",
+                  "target_customer": "Homeowners seeking versatile warmth",
+                  "main_benefit": "Cozy, breathable warmth without overheating",
+                  "source": "site_content"
+                },
+                {
+                  "name": "Pillow Line",
+                  "description": "Supportive pillows with various fill options (foam, down‑alternative) tailored to different sleep positions.",
+                  "target_industry": "Residential bedding",
+                  "target_customer": "Sleep‑focused consumers",
+                  "main_benefit": "Personalized support for better spinal alignment",
+                  "source": "site_content"
+                },
+                {
+                  "name": "Bath Towels & Accessories",
+                  "description": "Plush, absorbent towels and bathroom accessories crafted from premium cotton.",
+                  "target_industry": "Home textiles",
+                  "target_customer": "Consumers refreshing bathroom décor",
+                  "main_benefit": "Spa‑like experience at home",
+                  "source": "site_content"
+                },
+                {
+                  "name": "E‑Gift Card",
+                  "description": "Digital gift card delivered instantly via email, redeemable site‑wide with no fees or expiration.",
+                  "target_industry": "Retail gifting",
+                  "target_customer": "Gift shoppers and corporate buyers",
+                  "main_benefit": "Convenient, flexible gifting option",
+                  "source": "site_content"
+                }
+              ],
+              "target_audience": {
+                "primary_audience": [
+                  "Young professionals seeking premium home comfort",
+                  "New homeowners furnishing bedrooms and bathrooms"
+                ],
+                "secondary_audience": [
+                  "Gift shoppers looking for high‑quality home gifts",
+                  "Hospitality businesses sourcing bulk bedding"
+                ],
+                "industry_segments": [
+                  "E‑commerce",
+                  "Home furnishings",
+                  "Lifestyle"
+                ],
+                "business_types": [
+                  "Direct‑to‑consumer retail",
+                  "Online marketplace"
+                ],
+                "customer_profiles": [
+                  "Design‑conscious consumers",
+                  "Value‑seeking shoppers who appreciate quality guarantees"
+                ],
+                "geographic_focus": null,
+                "needs_challenges": [
+                  "Desire for high‑quality, durable bedding at fair price",
+                  "Need for easy returns and reliable customer support"
+                ],
+                "interests": [
+                  "Interior design",
+                  "Sleep health",
+                  "Sustainable living"
+                ],
+                "recommended_marketing_segments": [
+                  "Social‑media‑driven lifestyle audiences",
+                  "Email‑list subscribers interested in home upgrades"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "website": "https://www.pimlicoplumbers.com",
+          "schema_valid": true,
+          "raw_schema_valid": true,
+          "latency_ms": 8847,
+          "input_tokens": 4137,
+          "output_tokens": 2358,
+          "cost_usd": 0.00203535,
+          "normalizations": [],
+          "output": {
+            "brand": {
+              "name": "Pimlico Plumbers",
+              "category": "Property Maintenance Services",
+              "summary": "Pimlico Plumbers provides multi‑trade property maintenance across London, offering plumbing, heating, electrical, and building services. The company leverages 45+ years of experience and a 1‑hour emergency response promise."
+            },
+            "analysis": {
+              "competitor_analysis": {
+                "brand_overview": "Pimlico Plumbers positions itself as London’s leading, 24/7, multi‑trade maintenance provider with a focus on rapid response and a broad service catalogue.",
+                "category": "Property Maintenance / Multi‑Trade Services",
+                "main_products_services": [
+                  "Plumbing",
+                  "Heating",
+                  "Electrical",
+                  "Drainage",
+                  "Carpentry",
+                  "Roofing",
+                  "Air Conditioning",
+                  "Building Works",
+                  "Pest Control",
+                  "Handyman"
+                ],
+                "competitors": [
+                  {
+                    "name": "British Gas",
+                    "website": "https://www.britishgas.co.uk",
+                    "strengths": [
+                      "Strong brand recognition",
+                      "Extensive gas and heating network",
+                      "Nationwide service coverage"
+                    ],
+                    "gaps": [
+                      "Limited multi‑trade offering beyond gas/heating",
+                      "Less focus on rapid 1‑hour response"
+                    ],
+                    "source": "ai_suggestion",
+                    "source_url": null,
+                    "confidence": "low"
+                  },
+                  {
+                    "name": "Rogers Plumbing",
+                    "website": "https://www.rogersplumbing.co.uk",
+                    "strengths": [
+                      "Specialised plumbing expertise",
+                      "Positive online reviews"
+                    ],
+                    "gaps": [
+                      "No dedicated electrical or HVAC services",
+                      "Primarily serves South London only"
+                    ],
+                    "source": "ai_suggestion",
+                    "source_url": null,
+                    "confidence": "low"
+                  },
+                  {
+                    "name": "Mitie Facilities Management",
+                    "website": "https://www.mitie.com",
+                    "strengths": [
+                      "Large commercial facilities portfolio",
+                      "Integrated maintenance contracts"
+                    ],
+                    "gaps": [
+                      "Higher price points for small‑scale jobs",
+                      "Less emphasis on residential emergency response"
+                    ],
+                    "source": "ai_suggestion",
+                    "source_url": null,
+                    "confidence": "low"
+                  }
+                ],
+                "strengths": [
+                  "45+ years of market presence",
+                  "24/7 availability with 1‑hour emergency response",
+                  "Wide range of trades under one brand",
+                  "Coverage of all 32 London boroughs",
+                  "High first‑time fix rate (85%) and strong customer recommendation (9/10)"
+                ],
+                "opportunities": [
+                  "Expand digital self‑service booking tools",
+                  "Develop targeted marketing for specific boroughs",
+                  "Introduce subscription maintenance plans for landlords",
+                  "Leverage sustainability messaging for HVAC and building works",
+                  "Create more localized content for commercial sectors"
+                ],
+                "verification_note": "Competitor entries are AI‑suggested hypotheses and should be verified with actual market research."
+              },
+              "top_search_queries": [
+                {
+                  "query": "emergency plumber London 1 hour response",
+                  "platform": "Google",
+                  "search_intent": "transactional",
+                  "business_relevance": "high",
+                  "target_audience": "Homeowners"
+                },
+                {
+                  "query": "commercial maintenance services London",
+                  "platform": "Google",
+                  "search_intent": "informational",
+                  "business_relevance": "high",
+                  "target_audience": "Business owners"
+                },
+                {
+                  "query": "landlord plumbing services London",
+                  "platform": "Google",
+                  "search_intent": "commercial",
+                  "business_relevance": "medium",
+                  "target_audience": "Landlords"
+                },
+                {
+                  "query": "24/7 electrical repairs London",
+                  "platform": "Google",
+                  "search_intent": "transactional",
+                  "business_relevance": "high",
+                  "target_audience": "Homeowners"
+                },
+                {
+                  "query": "air conditioning service London boroughs",
+                  "platform": "Google",
+                  "search_intent": "informational",
+                  "business_relevance": "medium",
+                  "target_audience": "Homeowners"
+                }
+              ],
+              "search_volume_note": "No keyword data API was consulted; therefore search volumes are not reported.",
+              "seo_improvements": {
+                "primary_keywords": [
+                  "London property maintenance",
+                  "24/7 plumbing London",
+                  "emergency heating repair London"
+                ],
+                "secondary_keywords": [
+                  "commercial maintenance London",
+                  "landlord services London",
+                  "air conditioning service London"
+                ],
+                "long_tail_keywords": [
+                  "emergency plumber with 1 hour response London",
+                  "affordable electrical repairs 24/7 London",
+                  "commercial HVAC maintenance contracts London"
+                ],
+                "recommended_title": "Pimlico Plumbers London Property Maintenance",
+                "meta_description": "London’s trusted 24/7 plumbing, heating, electrical & building services with 1‑hour response.",
+                "content_ideas": {
+                  "landing_pages": [
+                    "Home Services – Plumbing, Heating & Electrical",
+                    "Commercial Maintenance Solutions",
+                    "Landlord & Rental Property Services",
+                    "Emergency 24/7 Response",
+                    "Service Area – All 32 London Boroughs"
+                  ],
+                  "faqs": [
+                    "What is Pimlico Plumbers’ 1‑hour emergency response guarantee?",
+                    "Are your electricians NICEIC‑approved?",
+                    "How do I schedule a same‑day service for my business?",
+                    "What maintenance plans are available for landlords?",
+                    "Do you offer sustainable HVAC upgrades?"
+                  ],
+                  "blog_topics": [
+                    "How to Prevent Frozen Pipes in London Winters",
+                    "Choosing the Right Commercial Maintenance Partner",
+                    "Energy‑Saving Tips for London Homes",
+                    "Understanding Building Regulations for Landlords",
+                    "When to Call a Professional for Drain Issues"
+                  ],
+                  "location_pages": [
+                    "Pimlico Plumbers – Services in Camden",
+                    "Pimlico Plumbers – Services in Westminster",
+                    "Pimlico Plumbers – Services in Southwark",
+                    "Pimlico Plumbers – Services in Hackney",
+                    "Pimlico Plumbers – Services in Croydon"
+                  ]
+                }
+              },
+              "top_services": [
+                {
+                  "name": "Plumbing Repairs & Installations",
+                  "description": "Fix leaks, replace pipes, install fixtures and provide emergency plumbing services across London.",
+                  "target_industry": "Residential & Commercial",
+                  "target_customer": "Homeowners, Landlords, Businesses",
+                  "main_benefit": "Prevent water damage and restore functionality quickly.",
+                  "source": "site_content"
+                },
+                {
+                  "name": "Heating Maintenance & Boiler Services",
+                  "description": "Annual servicing, repairs, and emergency boiler support to ensure reliable heating and hot water.",
+                  "target_industry": "Residential & Commercial",
+                  "target_customer": "Homeowners, Landlords, Businesses",
+                  "main_benefit": "Maintain comfort and avoid costly breakdowns.",
+                  "source": "site_content"
+                },
+                {
+                  "name": "Electrical Installations & Repairs",
+                  "description": "NICEIC‑approved electricians deliver safe, compliant electrical work, including wiring, lighting, and emergency fixes.",
+                  "target_industry": "Residential & Commercial",
+                  "target_customer": "Homeowners, Landlords, Businesses",
+                  "main_benefit": "Ensure safety and meet regulatory standards.",
+                  "source": "site_content"
+                },
+                {
+                  "name": "Drain Unblocking & Drainage Solutions",
+                  "description": "Clear blocked drains, resolve toilet overflows, and provide preventative drainage maintenance.",
+                  "target_industry": "Residential & Commercial",
+                  "target_customer": "Homeowners, Landlords, Businesses",
+                  "main_benefit": "Prevent property damage and health hazards.",
+                  "source": "site_content"
+                },
+                {
+                  "name": "Commercial Property Maintenance",
+                  "description": "24/7 multi‑trade support for businesses, covering heating, plumbing, electrical, HVAC, and compliance inspections.",
+                  "target_industry": "Commercial",
+                  "target_customer": "Businesses, Facilities Managers",
+                  "main_benefit": "Minimise downtime and maintain regulatory compliance.",
+                  "source": "site_content"
+                }
+              ],
+              "target_audience": {
+                "primary_audience": [
+                  "Homeowners in London",
+                  "Landlords managing rental properties",
+                  "Small‑to‑medium businesses requiring commercial maintenance"
+                ],
+                "secondary_audience": [
+                  "Property management firms",
+                  "Real estate developers",
+                  "Facilities managers in larger corporations"
+                ],
+                "industry_segments": [
+                  "Residential property",
+                  "Commercial real estate",
+                  "Facilities management"
+                ],
+                "business_types": [
+                  "Residential homeowners",
+                  "Rental agencies",
+                  "Corporate offices"
+                ],
+                "customer_profiles": [
+                  "Busy professionals needing fast emergency repairs",
+                  "Landlords seeking reliable, scheduled maintenance",
+                  "Business owners prioritising compliance and minimal downtime"
+                ],
+                "geographic_focus": [
+                  "London"
+                ],
+                "needs_challenges": [
+                  "Rapid response to emergencies",
+                  "Coordinating multiple trades for renovations",
+                  "Ensuring compliance with building regulations"
+                ],
+                "interests": [
+                  "24/7 emergency services",
+                  "One‑stop multi‑trade solutions",
+                  "Transparent pricing"
+                ],
+                "recommended_marketing_segments": [
+                  "Digital ads targeting London boroughs",
+                  "SEO for emergency plumbing/heating queries",
+                  "Partnerships with letting agencies"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "p50_latency_ms": 8847,
+      "schema_validity_rate": 1.0,
+      "raw_schema_validity_rate": 1.0,
+      "mean_cost_usd": 0.00190895,
+      "end_to_end_success_rate": 1.0
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "pricing_checked": "2026-11-25",
+      "input_usd_per_million": 0.4,
+      "output_usd_per_million": 1.6,
+      "status": "not measured — estimate only",
+      "runs": [],
+      "p50_latency_ms": null,
+      "schema_validity_rate": null,
+      "raw_schema_validity_rate": null,
+      "mean_cost_usd": null
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "pricing_checked": "2026-11-25",
+      "input_usd_per_million": 0.3,
+      "output_usd_per_million": 2.5,
+      "status": "not measured — estimate only",
+      "runs": [],
+      "p50_latency_ms": null,
+      "schema_validity_rate": null,
+      "raw_schema_validity_rate": null,
+      "mean_cost_usd": null
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5",
+      "pricing_checked": "2026-11-25",
+      "input_usd_per_million": 1.0,
+      "output_usd_per_million": 5.0,
+      "status": "not measured — estimate only",
+      "runs": [],
+      "p50_latency_ms": null,
+      "schema_validity_rate": null,
+      "raw_schema_validity_rate": null,
+      "mean_cost_usd": null
+    }
+  ]
+}

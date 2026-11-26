@@ -1,0 +1,4533 @@
+{
+  "website": "https://stripe.com",
+  "pages": [
+    {
+      "url": "https://stripe.com/in",
+      "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
+      "meta_description": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models and manage money movement.",
+      "meta_keywords": "",
+      "open_graph": {
+        "og:title": "Stripe | Financial Infrastructure to Grow Your Revenue",
+        "og:description": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models and manage money movement.",
+        "og:image": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/stripe.37119086.jpg",
+        "og:url": "https://stripe.com/in",
+        "og:type": "website"
+      },
+      "canonical_url": "https://stripe.com/in",
+      "lang": "en-IN",
+      "json_ld": [
+        {
+          "@type": "Organization",
+          "@id": "https://stripe.com/#organization",
+          "url": "https://stripe.com/",
+          "name": "Stripe",
+          "legalName": "Stripe, LLC",
+          "founders": [
+            {
+              "@type": "Person",
+              "name": "Patrick Collison"
+            },
+            {
+              "@type": "Person",
+              "name": "John Collison"
+            }
+          ],
+          "description": "Stripe powers online and in-person payment processing and financial solutions for businesses of all sizes.",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://images.stripeassets.com/fzn2n1nzq965/1hgcBNd12BfT9VLgbId7By/01d91920114b124fb4cf6d448f9f06eb/favicon.svg"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "url": "https://support.stripe.com/",
+            "availableLanguage": [
+              "en",
+              "es",
+              "fr",
+              "ja",
+              "de"
+            ]
+          },
+          "sameAs": [
+            "https://twitter.com/stripe",
+            "https://youtube.com/@stripe",
+            "https://youtube.com/@StripeDev",
+            "https://www.linkedin.com/company/stripe/",
+            "https://www.facebook.com/StripeHQ",
+            "https://en.wikipedia.org/wiki/Stripe,_Inc.",
+            "https://www.crunchbase.com/organization/stripe",
+            "https://github.com/stripe",
+            "https://www.instagram.com/stripehq/",
+            "https://www.bloomberg.com/profile/company/0170016D:US",
+            "https://finance.yahoo.com/quote/STRI.PVT/",
+            "https://www.wikidata.org/wiki/Q7624104"
+          ],
+          "location": [
+            {
+              "@type": "Place",
+              "name": "Stripe Singapore",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "60 Anson Road #05-01",
+                "addressLocality": "Singapore",
+                "postalCode": "079914",
+                "addressCountry": "SG"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe Seattle",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "920 5th Avenue, Suite 1900",
+                "addressLocality": "Seattle",
+                "addressRegion": "WA",
+                "postalCode": "98104",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe London",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "201 Bishopsgate, 5th Floor",
+                "addressLocality": "London",
+                "postalCode": "EC2M 3AB",
+                "addressCountry": "GB"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe Chicago",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "350 N. Orleans, Suite 5000S",
+                "addressLocality": "Chicago",
+                "addressRegion": "IL",
+                "postalCode": "60654",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe New York",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "28 Liberty Street, 48th floor",
+                "addressLocality": "New York",
+                "addressRegion": "NY",
+                "postalCode": "10005",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe South San Francisco",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "354 Oyster Point Blvd",
+                "addressLocality": "South San Francisco",
+                "addressRegion": "CA",
+                "postalCode": "94080",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe Dublin",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "1 Wilton Park, Wilton Place, Grand Canal Street Lower",
+                "addressLocality": "Dublin 2",
+                "postalCode": "D02 FX04",
+                "addressCountry": "IE"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe São Paulo",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Alameda Rio Claro 241, Floor 15",
+                "addressLocality": "São Paulo",
+                "addressRegion": "SP",
+                "postalCode": "01332-010",
+                "addressCountry": "BR"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe Melbourne",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "530 Collins Street, L14 TNCY 1, Podium",
+                "addressLocality": "Melbourne",
+                "addressRegion": "VIC",
+                "postalCode": "3000",
+                "addressCountry": "AU"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe Sydney",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Level 18, 383 Kent Street",
+                "addressLocality": "Sydney",
+                "addressRegion": "NSW",
+                "postalCode": "2000",
+                "addressCountry": "AU"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe Tokyo",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Jingumae Tower Building 22F, 1-5-8 Jingumae",
+                "addressLocality": "Shibuya-ku",
+                "addressRegion": "Tokyo",
+                "postalCode": "150-0001",
+                "addressCountry": "JP"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe Toronto Office",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "1 University Avenue, 10th Floor",
+                "addressLocality": "Toronto",
+                "addressRegion": "ON",
+                "postalCode": "M5J 2P1",
+                "addressCountry": "CA"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe Romania",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Str Sergent Ion Nutu, nr 44, The One Cotroceni, Cladirea C, etaj11",
+                "addressLocality": "Bucuresti",
+                "addressRegion": "B",
+                "postalCode": "050762",
+                "addressCountry": "RO"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe Technology India Private Limited",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Prestige Tech Pacific Park, 10th Floor, Building 2",
+                "addressLocality": "Bangalore",
+                "addressRegion": "Karnataka",
+                "postalCode": "560103",
+                "addressCountry": "IN"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe Deutschland GmbH",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "c/o WeWork, Haus 2, Floor 1, Stresemannstraße 123",
+                "addressLocality": "Berlin",
+                "addressRegion": "Berlin",
+                "postalCode": "10963",
+                "addressCountry": "DE"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe Atlanta",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "505 N Angier Ave NE, Suite 3000",
+                "addressLocality": "Atlanta",
+                "addressRegion": "GA",
+                "postalCode": "30308",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe Mexico",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Reforma 180, Piso 29, Colonia Juárez",
+                "addressLocality": "Ciudad de México",
+                "addressRegion": "CDMX",
+                "postalCode": "06600",
+                "addressCountry": "MX"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe Washington D.C.",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "600 14th Street NW, Convene 5th floor, Worksuite 509",
+                "addressLocality": "Washington",
+                "addressRegion": "D.C.",
+                "postalCode": "20005",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe Amsterdam",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Fred. Roeskestraat 100",
+                "addressLocality": "Amsterdam",
+                "addressRegion": "Noord-Holland",
+                "postalCode": "1076 EE",
+                "addressCountry": "NL"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe Dubai",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Dubai Internet City, Building no. 16, Office 338-341",
+                "addressLocality": "Al Falak street",
+                "addressRegion": "Dubai",
+                "addressCountry": "UAE"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe France SARL",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "10 Boulevard Haussmann, 2nd Floor",
+                "addressLocality": "Paris",
+                "addressRegion": "Île-de-France",
+                "postalCode": "75009",
+                "addressCountry": "FR"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe Madrid",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "P.º de la Castellana, 43",
+                "addressLocality": "Madrid",
+                "addressRegion": "Madrid",
+                "postalCode": "28046",
+                "addressCountry": "ES"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe Thailand",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "88, The Parq Building, Ratchadaphisek Road",
+                "addressLocality": "Klongtoey",
+                "addressRegion": "Bangkok",
+                "postalCode": "10110",
+                "addressCountry": "TH"
+              }
+            },
+            {
+              "@type": "Place",
+              "name": "Stripe Indonesia",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Equity Tower, 49th floor, Suite# 1230, Jl Jenderal Sudirman, Kavling 52-53",
+                "addressLocality": "Jakarta",
+                "addressRegion": "DKI Jakarta",
+                "postalCode": "12190",
+                "addressCountry": "ID"
+              }
+            }
+          ]
+        }
+      ],
+      "headings": [
+        "Financial infrastructure to grow your revenue. Accept payments, offer financial services and implement custom revenue models – from your first transaction to your billionth.",
+        "Flexible solutions for every business model.",
+        "Accept and optimise payments globally – online, in person and through agents",
+        "Enable any billing model",
+        "Stop fraud without stopping growth",
+        "Create a card issuing programme",
+        "Access borderless money movement with stablecoins and crypto",
+        "Embed payments in your platform",
+        "The backbone of global commerce",
+        "Powering businesses of all sizes.",
+        "Transform your enterprise with agile financial infrastructure",
+        "Hertz unifies commerce with Stripe.",
+        "URBN consolidates $5 billion in online and in-store revenue onto Stripe.",
+        "Instacart powers online grocery delivery with Stripe.",
+        "Le Monde improves local and international payments with Stripe.",
+        "Build a foundation for your startup that enables faster growth",
+        "Make your SaaS platform a complete financial operating system",
+        "Reliable, extensible infrastructure for every stack.",
+        "Connect to existing systems.",
+        "Scale with confidence.",
+        "Choose an integration path.",
+        "What's happening",
+        "Businesses on Stripe generated US$1.9tn in 2025.",
+        "150k+ users have their best day ever on Stripe.",
+        "Tidemark's vertical and SMB SaaS benchmark report.",
+        "Shopify's Tobi Lütke sits down with John Collison.",
+        "New tools to process payments outside app stores.",
+        "Crypto.com partners with Stripe to enable better crypto payments.",
+        "Make your products shoppable through AI platforms.",
+        "How leading retailers unify customer experiences and drive growth.",
+        "Book of the week"
+      ],
+      "nav": [
+        "Pricing",
+        "Sign in",
+        "See all products Explore our full product catalogue",
+        "Start now",
+        "Contact sales",
+        "Sign in Sign in"
+      ],
+      "contact_signals": {
+        "addresses": [],
+        "phones": [],
+        "social_profiles": []
+      },
+      "links": [
+        [
+          "https://openrouter.ai/",
+          "Learn more"
+        ],
+        [
+          "https://stripe.com/in",
+          ""
+        ],
+        [
+          "https://stripe.com/in/pricing",
+          "Pricing"
+        ],
+        [
+          "https://dashboard.stripe.com/login",
+          "Sign in"
+        ],
+        [
+          "https://stripe.com/in/products",
+          "See all products Explore our full product catalogue"
+        ],
+        [
+          "https://dashboard.stripe.com/register",
+          "Start now"
+        ],
+        [
+          "https://stripe.com/in/contact/sales",
+          "Contact sales"
+        ],
+        [
+          "https://dashboard.stripe.com/login",
+          "Sign in Sign in"
+        ],
+        [
+          "https://stripe.com/in/contact/sales",
+          "Contact sales"
+        ],
+        [
+          "https://stripe.com/in/contact/sales",
+          "Request an invite"
+        ],
+        [
+          "https://stripe.com/in/newsroom/news/stripe-openai-instant-checkout",
+          ""
+        ],
+        [
+          "https://stripe.com/in/customers/amazon",
+          ""
+        ],
+        [
+          "https://stripe.com/in/newsroom/news/nvidia-collaboration-with-stripe",
+          ""
+        ],
+        [
+          "https://stripe.com/in/newsroom/news/stripe-ford-agreement",
+          ""
+        ],
+        [
+          "https://stripe.com/in/newsroom/news/google-and-stripe",
+          ""
+        ],
+        [
+          "https://stripe.com/in/customers/shopify",
+          ""
+        ],
+        [
+          "https://stripe.com/in/customers/mindbody",
+          ""
+        ],
+        [
+          "https://stripe.com/in/customers/ramp",
+          ""
+        ],
+        [
+          "https://stripe.com/in/customers/figma",
+          ""
+        ],
+        [
+          "https://stripe.com/in/customers/woo",
+          ""
+        ],
+        [
+          "https://stripe.com/in/customers/vercel",
+          ""
+        ],
+        [
+          "https://stripe.com/in/newsroom/news/stripe-and-uber",
+          ""
+        ],
+        [
+          "https://stripe.com/in/customers/anthropic",
+          ""
+        ],
+        [
+          "https://stripe.com/in/customers/brightwheel",
+          ""
+        ],
+        [
+          "https://stripe.com/in/customers/cursor",
+          ""
+        ],
+        [
+          "https://stripe.com/in/newsroom/news/stripe-openai-instant-checkout",
+          ""
+        ],
+        [
+          "https://stripe.com/in/customers/amazon",
+          ""
+        ],
+        [
+          "https://stripe.com/in/newsroom/news/nvidia-collaboration-with-stripe",
+          ""
+        ],
+        [
+          "https://stripe.com/in/newsroom/news/stripe-ford-agreement",
+          ""
+        ],
+        [
+          "https://stripe.com/in/newsroom/news/google-and-stripe",
+          ""
+        ],
+        [
+          "https://stripe.com/in/customers/shopify",
+          ""
+        ],
+        [
+          "https://stripe.com/in/customers/mindbody",
+          ""
+        ],
+        [
+          "https://stripe.com/in/customers/ramp",
+          ""
+        ],
+        [
+          "https://stripe.com/in/customers/figma",
+          ""
+        ],
+        [
+          "https://stripe.com/in/customers/woo",
+          ""
+        ],
+        [
+          "https://stripe.com/in/customers/vercel",
+          ""
+        ],
+        [
+          "https://stripe.com/in/newsroom/news/stripe-and-uber",
+          ""
+        ],
+        [
+          "https://stripe.com/in/customers/anthropic",
+          ""
+        ],
+        [
+          "https://stripe.com/in/customers/brightwheel",
+          ""
+        ],
+        [
+          "https://stripe.com/in/customers/cursor",
+          ""
+        ],
+        [
+          "https://stripesessions.com/?utm_campaign=TCnK5de17i4NOCT41cPDNI9hz",
+          "Register now"
+        ],
+        [
+          "https://status.stripe.com",
+          "historical uptime"
+        ],
+        [
+          "https://stripe.com/in/enterprise",
+          "Stripe for enterprises"
+        ],
+        [
+          "https://stripe.com/in/customers/hertz",
+          "Read the story"
+        ],
+        [
+          "https://stripe.com/in/customers/hertz",
+          "Read the story"
+        ],
+        [
+          "https://stripe.com/in/customers/urbn",
+          "Read the story"
+        ],
+        [
+          "https://stripe.com/in/customers/urbn",
+          "Read the story"
+        ],
+        [
+          "https://stripe.com/in/customers/instacart",
+          "Read the story"
+        ],
+        [
+          "https://stripe.com/in/customers/instacart",
+          "Read the story"
+        ],
+        [
+          "https://stripe.com/in/customers/le-monde",
+          "Read the story"
+        ],
+        [
+          "https://stripe.com/in/customers/le-monde",
+          "Read the story"
+        ],
+        [
+          "https://stripe.com/in/professional-services",
+          "View services"
+        ],
+        [
+          "https://stripe.com/in/partners",
+          "View partners"
+        ],
+        [
+          "https://stripe.com/in/support-plans",
+          "View plans"
+        ],
+        [
+          "https://stripe.com/in/startups",
+          "Stripe for startups"
+        ],
+        [
+          "https://stripe.com/in/customers/lovable",
+          "Lovable grows into a vibe-coding juggernaut with Stripe. Read Lovable's story"
+        ],
+        [
+          "https://stripe.com/in/customers/gamma",
+          "Gamma expands to US$100m ARR and 70 million users with Stripe. Read Gamma's story"
+        ],
+        [
+          "https://stripe.com/in/customers/runway",
+          "Runway protects developer time with no-code solutions from Stripe. Read Runway's story"
+        ],
+        [
+          "https://stripe.com/in/customers/supabase",
+          "Supabase delivers its backend-as-a-service to 150 countries with Stripe. Read Supabase's story"
+        ],
+        [
+          "https://stripe.com/in/customers/linear",
+          "Linear partners with Stripe to handle billing and payments. Read Linear's story"
+        ],
+        [
+          "https://stripe.com/in/customers/elevenlabs",
+          "ElevenLabs grows into a US$3bn AI audio leader with Stripe. Watch the video"
+        ],
+        [
+          "https://stripe.com/in/customers/browserbase",
+          "Browserbase offers usage-based billing for an AI agent browser with Stripe. Read Browserbase's story"
+        ],
+        [
+          "https://stripe.com/in/customers/decagon",
+          "Decagon decreases support costs by 65% with Stripe-integrated agents. Read Decagon's story"
+        ],
+        [
+          "https://stripe.com/in/startups#application",
+          "Stripe Startups programme. Access financial benefits, a focused community, and expert resources to help you grow your business. Apply now"
+        ],
+        [
+          "https://stripe.com/in/atlas",
+          "Stripe Atlas. Incorporate and get everything you need to fundraise, bank, and accept payments in two business days. Start your company"
+        ],
+        [
+          "https://stripe.com/in/use-cases/platforms",
+          "Stripe for platforms"
+        ],
+        [
+          "https://stripe.com/in/guides/best-practices-for-launching-and-scaling-platform-payments",
+          "Read the guide"
+        ],
+        [
+          "https://stripe.com/in/guides/introduction-to-monetizing-payments",
+          "Read the guide"
+        ],
+        [
+          "https://stripe.com/in/guides/introduction-to-risk-management",
+          "Read the guide"
+        ],
+        [
+          "https://stripe.com/in/customers/mindbody",
+          "Read the story"
+        ],
+        [
+          "https://stripe.com/in/customers/jobber",
+          "Read the story"
+        ],
+        [
+          "https://stripe.com/in/customers/substack",
+          "Read the story"
+        ],
+        [
+          "https://stripe.com/in/customers/lightspeed-terminal",
+          "Read the story"
+        ],
+        [
+          "https://docs.stripe.com/development",
+          "View developer docs"
+        ],
+        [
+          "https://github.com/stripe",
+          "View Stripe's GitHub"
+        ],
+        [
+          "https://docs.stripe.com/no-code",
+          "Explore no-code"
+        ],
+        [
+          "https://marketplace.stripe.com/",
+          "See directory"
+        ],
+        [
+          "https://docs.stripe.com/development",
+          "Get started"
+        ],
+        [
+          "https://stripe.com/in/annual-updates/2025",
+          "Read the letter"
+        ],
+        [
+          "https://stripe.com/in/newsroom/news/bfcm2025",
+          "See the numbers"
+        ],
+        [
+          "https://stripe.com/in/lp/vertical-saas-benchmark-2025?utm_medium=owned-surfaces&utm_source=33d6&utm_campaign=GLOBAL_4250&utm_content=819a&utm_term=a6a6d7b23e01",
+          "Get the data"
+        ],
+        [
+          "https://www.youtube.com/watch?v=eMSqlQMk480",
+          "Watch video"
+        ],
+        [
+          "https://stripe.com/in/use-cases/in-app-payments",
+          "Learn how"
+        ],
+        [
+          "https://stripe.com/in/customers/crypto-com-spotlight",
+          "View announcement"
+        ],
+        [
+          "https://stripe.com/in/blog/introducing-our-agentic-commerce-solutions",
+          "Read more"
+        ],
+        [
+          "https://stripe.com/in/lp/how-retailers-drive-growth",
+          "Get the report"
+        ],
+        [
+          "https://stripe.com/in/annual-updates/2025",
+          "Read the letter"
+        ],
+        [
+          "https://stripe.com/in/newsroom/news/bfcm2025",
+          "See the numbers"
+        ],
+        [
+          "https://stripe.com/in/lp/vertical-saas-benchmark-2025?utm_medium=owned-surfaces&utm_source=33d6&utm_campaign=GLOBAL_4250&utm_content=819a&utm_term=a6a6d7b23e01",
+          "Get the data"
+        ],
+        [
+          "https://www.youtube.com/watch?v=eMSqlQMk480",
+          "Watch video"
+        ],
+        [
+          "https://stripe.com/in/use-cases/in-app-payments",
+          "Learn how"
+        ],
+        [
+          "https://stripe.com/in/customers/crypto-com-spotlight",
+          "View announcement"
+        ],
+        [
+          "https://stripe.com/in/blog/introducing-our-agentic-commerce-solutions",
+          "Read more"
+        ],
+        [
+          "https://stripe.com/in/lp/how-retailers-drive-growth",
+          "Get the report"
+        ],
+        [
+          "https://press.stripe.com/",
+          "Stripe Press"
+        ],
+        [
+          "https://worksinprogress.co/",
+          "Works in Progress"
+        ],
+        [
+          "https://stripe.com/in/contact/sales",
+          "Contact sales"
+        ],
+        [
+          "https://stripe.com/in/pricing",
+          "Pricing details"
+        ],
+        [
+          "https://docs.stripe.com/get-started",
+          "Integration options"
+        ],
+        [
+          "https://stripe.com/in/pricing",
+          "Pricing"
+        ],
+        [
+          "https://stripe.com/in/atlas",
+          "Atlas"
+        ],
+        [
+          "https://stripe.com/in/authorization-boost",
+          "Authorization Boost"
+        ],
+        [
+          "https://stripe.com/in/billing",
+          "Billing"
+        ],
+        [
+          "https://stripe.com/in/capital",
+          "Capital"
+        ],
+        [
+          "https://stripe.com/in/capital/platforms",
+          "Capital for platforms"
+        ],
+        [
+          "https://stripe.com/in/checkout",
+          "Checkout"
+        ],
+        [
+          "https://stripe.com/in/climate",
+          "Climate"
+        ],
+        [
+          "https://stripe.com/in/connect",
+          "Connect"
+        ],
+        [
+          "https://stripe.com/in/use-cases/crypto",
+          "Crypto"
+        ],
+        [
+          "https://stripe.com/in/crypto-onramp",
+          "Crypto Onramp"
+        ],
+        [
+          "https://stripe.com/in/data-pipeline",
+          "Data Pipeline"
+        ],
+        [
+          "https://stripe.com/in/financial-connections",
+          "Financial Connections"
+        ],
+        [
+          "https://stripe.com/in/payouts",
+          "Global Payouts"
+        ],
+        [
+          "https://stripe.com/in/identity",
+          "Identity"
+        ],
+        [
+          "https://stripe.com/in/invoicing",
+          "Invoicing"
+        ],
+        [
+          "https://stripe.com/in/issuing",
+          "Issuing"
+        ],
+        [
+          "https://stripe.com/in/payments/link",
+          "Link"
+        ],
+        [
+          "https://stripe.com/in/managed-payments",
+          "Managed Payments"
+        ],
+        [
+          "https://stripe.com/in/checkout/payment-links",
+          "Payment links"
+        ],
+        [
+          "https://stripe.com/in/payments/payment-methods",
+          "Payment methods"
+        ],
+        [
+          "https://stripe.com/in/payments",
+          "Payments"
+        ],
+        [
+          "https://stripe.com/in/radar",
+          "Radar"
+        ],
+        [
+          "https://stripe.com/in/revenue-recognition",
+          "Revenue Recognition"
+        ],
+        [
+          "https://stripe.com/in/sigma",
+          "Stripe Sigma"
+        ],
+        [
+          "https://stripe.com/in/billing/subscriptions",
+          "Subscriptions"
+        ],
+        [
+          "https://stripe.com/in/tax",
+          "Tax"
+        ],
+        [
+          "https://stripe.com/in/terminal",
+          "Terminal"
+        ],
+        [
+          "https://stripe.com/in/treasury",
+          "Treasury"
+        ],
+        [
+          "https://stripe.com/in/treasury/platforms",
+          "Treasury for platforms"
+        ],
+        [
+          "https://stripe.com/in/billing/usage-based-billing",
+          "Usage-based billing"
+        ],
+        [
+          "https://stripe.com/in/enterprise",
+          "Enterprises"
+        ],
+        [
+          "https://stripe.com/in/startups",
+          "Startups"
+        ],
+        [
+          "https://stripe.com/in/use-cases/agentic-commerce",
+          "Agentic commerce"
+        ],
+        [
+          "https://stripe.com/in/use-cases/crypto",
+          "Cryptocurrency"
+        ],
+        [
+          "https://stripe.com/in/use-cases/ecommerce",
+          "E-commerce"
+        ],
+        [
+          "https://stripe.com/in/use-cases/embedded-finance",
+          "Embedded finance"
+        ],
+        [
+          "https://stripe.com/in/use-cases/finance-automation",
+          "Finance automation"
+        ],
+        [
+          "https://stripe.com/in/use-cases/global-businesses",
+          "Global businesses"
+        ],
+        [
+          "https://stripe.com/in/use-cases/in-app-payments",
+          "In-app payments"
+        ],
+        [
+          "https://stripe.com/in/use-cases/marketplaces",
+          "Marketplaces"
+        ],
+        [
+          "https://stripe.com/in/money-management/availability",
+          "Money management"
+        ],
+        [
+          "https://stripe.com/in/use-cases/platforms",
+          "Platforms"
+        ],
+        [
+          "https://stripe.com/in/use-cases/saas",
+          "SaaS"
+        ],
+        [
+          "https://stripe.com/in/use-cases/ai",
+          "AI companies"
+        ],
+        [
+          "https://stripe.com/in/use-cases/creator-economy",
+          "Creator economy"
+        ],
+        [
+          "https://stripe.com/in/industries/fintech",
+          "Fintech"
+        ],
+        [
+          "https://stripe.com/in/industries/gaming",
+          "Gaming"
+        ],
+        [
+          "https://stripe.com/in/industries/travel",
+          "Hospitality, travel and leisure"
+        ],
+        [
+          "https://stripe.com/in/industries/insurance",
+          "Insurance"
+        ],
+        [
+          "https://stripe.com/in/industries/media-entertainment",
+          "Media and entertainment"
+        ],
+        [
+          "https://stripe.com/in/industries/nonprofits",
+          "Non-profits"
+        ],
+        [
+          "https://stripe.com/in/industries/professional-services",
+          "Professional services"
+        ],
+        [
+          "https://stripe.com/in/industries/public-sector",
+          "Public sector"
+        ],
+        [
+          "https://stripe.com/in/industries/retail",
+          "Retail"
+        ],
+        [
+          "https://docs.stripe.com/",
+          "Documentation"
+        ],
+        [
+          "https://docs.stripe.com/api",
+          "API reference"
+        ],
+        [
+          "https://status.stripe.com/",
+          "API status"
+        ],
+        [
+          "https://docs.stripe.com/changelog",
+          "API changelog"
+        ],
+        [
+          "https://docs.stripe.com/development",
+          "Libraries and SDKs"
+        ],
+        [
+          "https://docs.stripe.com/projects",
+          "Stripe Projects"
+        ],
+        [
+          "https://stripe.dev/",
+          "Developer blog"
+        ],
+        [
+          "https://marketplace.stripe.com/",
+          "Stripe App Marketplace"
+        ],
+        [
+          "https://stripe.com/in/partners",
+          "Stripe Partner ecosystem"
+        ],
+        [
+          "https://stripe.com/in/professional-services",
+          "Professional services"
+        ],
+        [
+          "https://stripe.com/in/roadmap",
+          "Product roadmap"
+        ],
+        [
+          "https://stripe.com/in/guides",
+          "Guides"
+        ],
+        [
+          "https://stripe.com/in/customers",
+          "Customer stories"
+        ],
+        [
+          "https://stripe.com/in/blog",
+          "Blog"
+        ],
+        [
+          "https://stripecommunity.com/",
+          "Community"
+        ],
+        [
+          "https://stripe.com/in/sessions",
+          "Sessions annual conference"
+        ],
+        [
+          "https://stripe.com/in/privacy",
+          "Privacy and terms"
+        ],
+        [
+          "https://stripe.com/in/legal/restricted-businesses",
+          "Prohibited and restricted businesses"
+        ],
+        [
+          "https://stripe.com/in/spc/licenses",
+          "Licences"
+        ],
+        [
+          "https://stripe.com/in/sitemap",
+          "Sitemap"
+        ],
+        [
+          "https://stripe.com/in/cookie-settings",
+          "Cookie settings"
+        ],
+        [
+          "https://stripe.com/in/resources/more",
+          "More resources"
+        ],
+        [
+          "https://stripe.com/in/about",
+          "About"
+        ],
+        [
+          "https://stripe.com/in/careers",
+          "Careers"
+        ],
+        [
+          "https://stripe.com/in/newsroom",
+          "Newsroom"
+        ],
+        [
+          "https://press.stripe.com/",
+          "Stripe Press"
+        ],
+        [
+          "https://stripe.com/in/contact/sales",
+          "Contact sales"
+        ],
+        [
+          "https://support.stripe.com/",
+          "Get support"
+        ],
+        [
+          "https://stripe.com/in/support-plans",
+          "Managed support plans"
+        ],
+        [
+          "https://dashboard.stripe.com/login",
+          "Sign in"
+        ],
+        [
+          "https://go.stripe.global/subscribe",
+          "unsubscribe"
+        ],
+        [
+          "https://stripe.com/in/privacy",
+          "Privacy Policy"
+        ]
+      ],
+      "body": [
+        "Global GDP running on Stripe:",
+        "Financial infrastructure to grow your revenue.",
+        "Accept payments, offer financial services and implement custom revenue models – from your first transaction to your billionth.",
+        "Request an invite",
+        "Flexible solutions for every business model.",
+        "Grow your business with a comprehensive set of payments and financial tools⁠ – designed to work individually or together.",
+        "Grow your business with the most comprehensive set of payments and financial tools.",
+        "Accept and optimise payments globally – online, in person and through agents",
+        "Enable any billing model",
+        "Pro Plan",
+        "Billed monthly",
+        "Tokens",
+        "₹0.95",
+        "per",
+        "1,000",
+        "units",
+        "Usage meter",
+        "Tokens used in the last",
+        "30",
+        "days",
+        "Stop fraud without stopping growth",
+        "Cardholder information",
+        "Jane Smith",
+        "Card number",
+        "4242 4242 4242 4242",
+        "Date",
+        "03/28",
+        "CVC",
+        "760",
+        "Payment analysis",
+        "Card testing...",
+        "Transaction fraud...",
+        "Bot abuse...",
+        "Risk profile complete",
+        "100%",
+        "Fraudulent dispute",
+        "High risk",
+        "-",
+        "98",
+        "Bot abuse",
+        "Low risk",
+        "24",
+        "Create a card issuing programme",
+        "Access borderless money movement with stablecoins and crypto",
+        "Embed payments in your platform",
+        "Building the economic infrastructure for AI",
+        "See what's next for global commerce at Sessions 2027.",
+        "Register now",
+        "The backbone of global commerce",
+        "135+",
+        "currencies and payment methods supported",
+        "US$1.9tn",
+        "in payments volume processed in 2025",
+        "99.999%",
+        "historical uptime for Stripe services",
+        "200m+",
+        "active subscriptions managed on Stripe Billing",
+        "historical uptime",
+        "for Stripe services",
+        "Powering businesses of all sizes.",
+        "Run your business on a reliable platform that adapts to your needs.",
+        "Hertz unifies commerce with Stripe.",
+        "Read the story",
+        "160",
+        "countries",
+        "11k+",
+        "locations globally",
+        "Products used",
+        "Payments, Terminal, Connect, Radar and Stripe Sigma",
+        "URBN consolidates $5 billion in online and in-store revenue onto Stripe.",
+        "5+",
+        "consumer brands in retailer portfolio",
+        "700+",
+        "store locations",
+        "Payments, Terminal, Connect, Stripe Sigma, Radar and Link",
+        "Instacart powers online grocery delivery with Stripe.",
+        "600k+",
+        "shoppers",
+        "1.8k",
+        "retail partners across nearly 100k stores",
+        "Payments, Connect, Data Pipeline and Issuing",
+        "Le Monde improves local and international payments with Stripe.",
+        "of digital and print payments powered by Stripe",
+        "Less than 3 months",
+        "to implement and go live",
+        "Payments, Stripe Sigma and Radar",
+        "Realise value faster with dedicated experts",
+        "Professional services.",
+        "Get tailored guidance from Stripe on implementation, complex integrations, or major migrations.",
+        "View services",
+        "Stripe-certified experts.",
+        "Work with a Stripe consulting partner that can integrate and deploy Stripe solutions on your behalf.",
+        "View partners",
+        "Support plans.",
+        "Receive ongoing assistance and day-to-day support for technical questions with tiered plans based on your needs.",
+        "View plans",
+        "Lovable grows into a vibe-coding juggernaut with Stripe.",
+        "Read Lovable's story",
+        "Gamma expands to US$100m ARR and 70 million users with Stripe.",
+        "Read Gamma's story",
+        "Runway protects developer time with no-code solutions from Stripe.",
+        "Read Runway's story",
+        "Supabase delivers its backend-as-a-service to 150 countries with Stripe.",
+        "Read Supabase's story",
+        "Linear partners with Stripe to handle billing and payments.",
+        "Read Linear's story",
+        "ElevenLabs grows into a US$3bn AI audio leader with Stripe.",
+        "Watch the video",
+        "Browserbase offers usage-based billing for an AI agent browser with Stripe.",
+        "Read Browserbase's story",
+        "Decagon decreases support costs by 65% with Stripe-integrated agents.",
+        "Read Decagon's story",
+        "Stripe Startups programme.",
+        "Access financial benefits, a focused community, and expert resources to help you grow your business.",
+        "Apply now",
+        "Stripe Atlas.",
+        "Incorporate and get everything you need to fundraise, bank, and accept payments in two business days.",
+        "Start your company",
+        "Get to market faster.",
+        "Launch and scale payments products with lower operational overhead using embedded components and no-code tools.",
+        "Read the guide",
+        "Grow new lines of revenue.",
+        "Monetise platform transactions – including payments, card interchange and financing fees.",
+        "Manage platform risk.",
+        "Stay ahead of global regulations with tools for compliance, credit risk, fraud prevention and account security.",
+        "With Stripe, we have a global technology partner to help our customers – from Canadian yoga studios to British boxing classes – keep growing and evolving in a new wellness world.",
+        "Kurtis Moyer,",
+        "Lead Product Manager of Payments, Mindbody",
+        "Without Stripe, it would have taken significant time and engineering effort to offer these resources to our customers. The financial infrastructure Stripe offers is incredibly valuable to Jobber, and we look forward to seeing what comes next.",
+        "Laura Collinson,",
+        "Director of Fintech, Jobber",
+        "Stripe makes the subscriptions and payment piece really easy for everyone involved. And that helps us make it easy for writers and other creators to do the work they want to do on Substack and get paid for it.",
+        "Seth McMillan,",
+        "Engineering Manager, Substack",
+        "Stripe offers an enterprise-grade infrastructure that puts our customers on the cutting edge of modern payments technology. The combination of Terminal and Connect is a powerful integrated solution.",
+        "Dax Dasilva,",
+        "Founder and CEO, Lightspeed",
+        "Reliable, extensible infrastructure for every stack.",
+        "Adapt Stripe to your business needs with flexible integration options.",
+        "View developer docs",
+        "View Stripe's GitHub",
+        "Connect to existing systems.",
+        "Orchestrate payments across multiple processors, build custom workflows, and connect to third parties using APIs, partner apps or pre-built integrations.",
+        "Scale with confidence.",
+        "Handle thousands of transactions per second with consistent speed and reliability, even during peak traffic periods.",
+        "500m+",
+        "API requests per day",
+        "10k+",
+        "API requests per second",
+        "150k+",
+        "transactions per minute",
+        "Choose an integration path.",
+        "With AI-powered support, rich documentation, and built-in debugging tools, you can quickly get started with the best option for your business.",
+        "Don't code?",
+        "Set up billing, take in-person payments, or share a payment link – right from the Stripe Dashboard, no code required.",
+        "Explore no-code",
+        "Use a pre-integrated platform.",
+        "Browse our directory of platforms that integrate Stripe with website-building tools.",
+        "See directory",
+        "Build your own integration.",
+        "Use our SDKs, APIs, MCP server and AI developer tools to build and maintain your own integration with Stripe.",
+        "Get started",
+        "Businesses on Stripe generated US$1.9tn in 2025.",
+        "Our annual letter explores the trends defining the internet economy – including steeper growth for newer businesses, faster international expansion, stablecoin progress, agentic commerce, and more.",
+        "Read the letter",
+        "150k+ users have their best day ever on Stripe.",
+        "From Black Friday through Cyber Monday 2025, Stripe processed more than US$40bn for businesses while maintaining a 99.9999% uptime.",
+        "See the numbers",
+        "Tidemark's vertical and SMB SaaS benchmark report.",
+        "Learn what's driving growth in vertical SaaS in 2025 – going multiproduct, embedding fintech and integrating AI into the core of their products.",
+        "Get the data",
+        "Shopify's Tobi Lütke sits down with John Collison.",
+        "Hear them discuss the choices that shaped Shopify and Stripe, the future of commerce, and their advice for founders.",
+        "Watch video",
+        "New tools to process payments outside app stores.",
+        "New regulations mean new opportunities. Read how Stripe can help you process payments outside of the iOS and Android app stores, giving you more control and helping grow your revenue.",
+        "Learn how",
+        "Crypto.com partners with Stripe to enable better crypto payments.",
+        "Learn how the partnership can help you tap into a new global customer base by letting customers pay with their crypto balance directly at checkout.",
+        "View announcement",
+        "Make your products shoppable through AI platforms.",
+        "Find out how the Agentic Commerce Protocol (ACP) allows any business to accept purchases from AI platforms without requiring any major technical changes.",
+        "Read more",
+        "How leading retailers unify customer experiences and drive growth.",
+        "Get insights into how other brands have unified their online and in-store experiences and optimised their checkouts for a seamless shopping experience.",
+        "Get the report",
+        "Item 1 of 8: Businesses on Stripe generated US$1.9tn in 2025.",
+        "Book of the week",
+        "Entrepreneurship starts with ideas.",
+        "For more ideas on economic progress and technological advancement, see our in-house publications:",
+        "Stripe Press",
+        "Works in Progress",
+        "Ready to get started?",
+        "Create an account instantly, or contact us to design a custom package for your business.",
+        "Contact sales",
+        "See what you'll pay",
+        "Integrated per-transaction pricing with no hidden fees.",
+        "Pricing details",
+        "Start building",
+        "Get up and running with Stripe in as little as 10 minutes.",
+        "Integration options"
+      ]
+    },
+    {
+      "url": "https://stripe.com/in/about",
+      "title": "About Us | Stripe",
+      "meta_description": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models and manage money movement.",
+      "meta_keywords": "",
+      "open_graph": {
+        "og:title": "About Us | Stripe",
+        "og:description": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models and manage money movement.",
+        "og:image": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/stripe.37119086.jpg",
+        "og:url": "https://stripe.com/in/about",
+        "og:type": "website"
+      },
+      "canonical_url": "https://stripe.com/in/about",
+      "lang": "en-IN",
+      "json_ld": [],
+      "headings": [],
+      "nav": [
+        "Pricing",
+        "Sign in",
+        "See all products Explore our full product catalogue",
+        "Start now",
+        "Contact sales"
+      ],
+      "contact_signals": {
+        "addresses": [],
+        "phones": [],
+        "social_profiles": []
+      },
+      "links": [
+        [
+          "https://stripe.com/in",
+          ""
+        ],
+        [
+          "https://stripe.com/in/pricing",
+          "Pricing"
+        ],
+        [
+          "https://dashboard.stripe.com/login",
+          "Sign in"
+        ],
+        [
+          "https://stripe.com/in/products",
+          "See all products Explore our full product catalogue"
+        ],
+        [
+          "https://dashboard.stripe.com/register",
+          "Start now"
+        ],
+        [
+          "https://stripe.com/in/contact/sales",
+          "Contact sales"
+        ],
+        [
+          "https://dashboard.stripe.com/login",
+          "Sign in"
+        ],
+        [
+          "https://stripe.com/in/contact/sales",
+          "Contact sales"
+        ],
+        [
+          "https://stripe.com/in/customers",
+          "businesses"
+        ],
+        [
+          "https://stripe.com/in/roadmap",
+          "upgrades to our products"
+        ],
+        [
+          "https://status.stripe.com/",
+          "reliable APIs"
+        ],
+        [
+          "https://tempo.xyz/",
+          "pieces"
+        ],
+        [
+          "https://mpp.dev/",
+          "financial"
+        ],
+        [
+          "https://joinopenstandard.com/",
+          "infrastructure"
+        ],
+        [
+          "https://stripe.com/in/radar",
+          "risk and fraud"
+        ],
+        [
+          "https://press.stripe.com/",
+          "publish"
+        ],
+        [
+          "https://worksinprogress.co/",
+          "ideas"
+        ],
+        [
+          "https://frontierclimate.com/",
+          "unconventional"
+        ],
+        [
+          "https://www.interceptfund.com/",
+          "bets"
+        ],
+        [
+          "https://stripe.com/in/contact/sales",
+          "Get in touch"
+        ],
+        [
+          "https://docs.stripe.com/",
+          "Explore our Docs"
+        ],
+        [
+          "https://stripe.com/in/careers",
+          "View open roles"
+        ],
+        [
+          "https://stripe.com/in/customers",
+          "stripe.com/customers"
+        ],
+        [
+          "https://stripe.com/in/customers",
+          "stripe.com/customers"
+        ]
+      ],
+      "body": [
+        "Stripe is a technology company focused on improving the conditions for economic growth and prosperity.",
+        "We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and cheaper for any business to start and scale.",
+        "More than 5 million",
+        "businesses",
+        "build on Stripe, spanning the economic frontier – from solo founders to established enterprises – united by a practical focus on growth. The most ambitious companies in the world use Stripe as core infrastructure to grow faster. They process trillions of dollars a year on Stripe, equivalent to around 1.8% of global GDP.",
+        "While economic growth makes everyone better off, open markets also enable greater variety. When any business can easily serve a global customer base, the quality and diversity of products in the world increase and craft and creativity are unleashed into the smallest niches.",
+        "Our own growth is wholly contingent on the success of the businesses building on Stripe. We therefore invest back into our technology at an unusual rate. We make",
+        "upgrades to our products",
+        "every single day to deliver compounding gains to our customers. We maintain some of the most",
+        "reliable APIs",
+        "on the internet. We build entirely new",
+        "pieces",
+        "of",
+        "financial",
+        "infrastructure",
+        "to enable new ideas. And our significant advances in",
+        "risk and fraud",
+        "infrastructure over many years are making the internet economy safer and more accessible.",
+        "We recognise that markets work best when they are embedded in hospitable cultures. In addition to building tools for businesses, we also",
+        "publish",
+        "ideas",
+        "that we think are conducive to economic and technological advancement, and make",
+        "unconventional",
+        "bets",
+        "that we think will have a long-term impact on growth. In the words of Deirdre McCloskey, economic growth ensues when people possess the freedom to \"have a go,\" and we think that free exchange and free societies go hand in hand.",
+        "Have a question?",
+        "Get in touch",
+        "Building with Stripe?",
+        "Explore our Docs",
+        "Want to work at Stripe?",
+        "View open roles",
+        "stripe.com/customers"
+      ]
+    },
+    {
+      "url": "https://stripe.com/in/products",
+      "title": "Stripe Products and Features | Stripe",
+      "meta_description": "Browse Stripe's full product catalogue to find the products you need, from accepting payments and preventing fraud to automating billing and moving money.",
+      "meta_keywords": "",
+      "open_graph": {
+        "og:title": "Stripe Products and Features | Stripe",
+        "og:description": "Browse Stripe's full product catalogue to find the products you need, from accepting payments and preventing fraud to automating billing and moving money.",
+        "og:image": "https://images.stripeassets.com/fzn2n1nzq965/dgXzCDcLdc2FHDi7GvzWP/0bef3b7d86697ca81fce46a167b31730/All-products_en-GB_1x.png",
+        "og:url": "https://stripe.com/in/products",
+        "og:type": "website"
+      },
+      "canonical_url": "https://stripe.com/in/products",
+      "lang": "en-IN",
+      "json_ld": [],
+      "headings": [
+        "See everything Stripe can do. Explore products for payments, risk, revenue, banking, data and more.",
+        "Product areas",
+        "Accept and optimise payments globally",
+        "Safeguard your business without slowing growth",
+        "Automate revenue, from billing to reconciliation",
+        "Access, analyse and act on your Stripe data",
+        "Receive, store, send and finance from one place.",
+        "Monetise embedded payments and financial products",
+        "Launch borderless financial services with crypto",
+        "Build, operate and extend your Stripe integration",
+        "Build with OpenRouter",
+        "Frequently asked questions"
+      ],
+      "nav": [
+        "Pricing",
+        "Sign in",
+        "See all products Explore our full product catalogue",
+        "Start now",
+        "Contact sales"
+      ],
+      "contact_signals": {
+        "addresses": [],
+        "phones": [],
+        "social_profiles": []
+      },
+      "links": [
+        [
+          "https://stripe.com/in/products#product-search",
+          "Skip to search and filters"
+        ],
+        [
+          "https://stripe.com/in",
+          ""
+        ],
+        [
+          "https://stripe.com/in/pricing",
+          "Pricing"
+        ],
+        [
+          "https://dashboard.stripe.com/login",
+          "Sign in"
+        ],
+        [
+          "https://stripe.com/in/products",
+          "See all products Explore our full product catalogue"
+        ],
+        [
+          "https://dashboard.stripe.com/register",
+          "Start now"
+        ],
+        [
+          "https://stripe.com/in/contact/sales",
+          "Contact sales"
+        ],
+        [
+          "https://dashboard.stripe.com/login",
+          "Sign in"
+        ],
+        [
+          "https://stripe.com/in/contact/sales",
+          "Contact sales"
+        ],
+        [
+          "https://stripe.com/in/payments/checkout",
+          "Contact information Payment method Checkout Launch a secure, customisable, conversion-optimised checkout. Businesses see 2x growth in payment volume on average."
+        ],
+        [
+          "https://stripe.com/in/payments/link",
+          "•••• 4242 Link Autofill customer details for faster human and agentic checkouts, with higher conversion and lower costs."
+        ],
+        [
+          "https://stripe.com/in/authorization-boost",
+          "Optimisation impact summary Cost savings Feature Cost savings Adaptive Acceptance Authorization Boost Increase acceptance rates by 3.8% on average and reduce costs by up to 3.3% with AI-powered optimisations trained on billions of transactions."
+        ],
+        [
+          "https://stripe.com/in/payments",
+          "Pay with Card Payments Accept payments online, in person and around the world with access to 125+ payment methods and a 99.999% historical uptime."
+        ],
+        [
+          "https://docs.stripe.com/payments/orchestration",
+          "When this happens: If these conditions are met: Take this action: Orchestration Manage and optimise multiple payment processors directly in Stripe."
+        ],
+        [
+          "https://stripe.com/in/climate",
+          "Remove carbon with every payment 0.5% 1% of revenue 1.5% Climate Direct a portion of revenue to vetted carbon removal projects – not offsets – with one line of code or a toggle in the Dashboard."
+        ],
+        [
+          "https://stripe.com/in/use-cases/agentic-commerce",
+          "I need a large black t-shirt Here's what I found: 1 Agentic commerce Get discovered and sell across AI platforms while protecting your business from fraud. Not available in your country"
+        ],
+        [
+          "https://stripe.com/in/managed-payments",
+          "Optimised payments globally Fraud and risk protection Managed Payments Focus on growth while Stripe Managed Payments handles tax, fraud, disputes and more as your merchant of record. Not available in your country"
+        ],
+        [
+          "https://stripe.com/in/terminal",
+          "₹56.88 Terminal Accept in-person payments with precertified devices and unified reporting across online and in-person sales. Not available in your country"
+        ],
+        [
+          "https://stripe.com/in/financial-connections",
+          "Queried Routing number Account number Financial Connections Instantly verify bank accounts and get real-time financial data to power faster payments, reduce fraud and enable new product experiences. Not available in your country"
+        ],
+        [
+          "https://stripe.com/in/radar",
+          "Rule performance Radar Block transaction fraud, account fraud and customer abuse with AI, powered by hundreds of billions of data points across the Stripe network."
+        ],
+        [
+          "https://stripe.com/in/identity",
+          "Driving Licence 083187 Identity Verify IDs and selfies in seconds – with programmatic checks for age and document validity – to reduce fraud and streamline compliance."
+        ],
+        [
+          "https://docs.stripe.com/connect/risk-management/managed-risk",
+          "Risk Managed Risk Reduce operational overhead and financial risk with end-to-end risk management across your entire platform."
+        ],
+        [
+          "https://stripe.com/in/billing",
+          "Pay as you go ₹0.01 Monthly subscription ₹149 Billing Sell, bill, collect and report from one place, with 15+ prebuilt pricing models, including usage-based and hybrid."
+        ],
+        [
+          "https://stripe.com/in/billing/usage-based-billing",
+          "LLM token usage 478.5m ₹2,392.49 Metronome Meter, bill and track usage-based revenue in one place – with flexible infrastructure for iterations, real-time data and billing transparency."
+        ],
+        [
+          "https://stripe.com/in/invoicing",
+          "₹249.00 Due 8 June Invoice PDF To From Memo Invoicing Automate invoice creation, collections and reconciliation to get paid faster – with support for 100+ payment methods and 135+ currencies."
+        ],
+        [
+          "https://stripe.com/in/billing/subscriptions",
+          "Create a subscription Jane Smith jane.smith@example.com Pro plan Subscriptions Grow subscription revenue with 15+ pricing models, 100+ payment methods and tools that recover 55% of failed payments."
+        ],
+        [
+          "https://stripe.com/in/tax",
+          "Kavholm ₹275.27 Postcode Sales tax Tax Automate sales tax, VAT and GST collection in 100+ countries, from calculations to registrations and filing. Not available in your country"
+        ],
+        [
+          "https://stripe.com/in/revenue-recognition",
+          "Recognised revenue ₹5,839,417.15 Revenue Recognition Automate support for revenue recognition, in line with IFRS 15 standards – including upgrades, downgrades, refunds and prorations – with no manual work required. Not available in your country"
+        ],
+        [
+          "https://docs.stripe.com/signals",
+          "98 Risk insights 98 0 65 75 99 Signals Access insights derived from Stripe's network to identify fraud, account abuse and delinquency risk."
+        ],
+        [
+          "https://docs.stripe.com/stripe-reports",
+          "Balance summary Export Explore Description Amount Starting balance Ending balance Reports Access pre-built reports that help you reconcile account activity, including balance, payout and fees reports."
+        ],
+        [
+          "https://stripe.com/in/data-pipeline",
+          "Select your data storage destination Amazon Redshift Data Pipeline Sync your complete Stripe dataset to Snowflake, Databricks, BigQuery, Redshift and more – no code required. Not available in your country"
+        ],
+        [
+          "https://stripe.com/in/sigma",
+          "select I see 783 in Sigma: https://dashboard.stripe.com/quer... How many customers do we have in France? Stripe Sigma Query your Stripe data and create custom reports from the Dashboard or with an agent. Analyse revenue, churn and more. Not available in your country"
+        ],
+        [
+          "https://stripe.com/in/atlas",
+          "Start your company Business name Available Atlas Form a US C corporation or LLC from anywhere in the world and start fundraising using SAFEs."
+        ],
+        [
+          "https://stripe.com/in/treasury",
+          "Financial account US$22,460.19 USD GBP EUR USDC Treasury Store, earn, spend and send money from a global, multicurrency business account. Not available in your country"
+        ],
+        [
+          "https://stripe.com/in/payouts",
+          "To Method Instant with debit card Standard to bank account Global Payouts Send money to recipients globally and quickly go live through no code, hosted or API options. Not available in your country"
+        ],
+        [
+          "https://docs.stripe.com/treasury/cards",
+          "Virtual Use virtual cards instantly Physical Cards Create virtual and physical cards with 2% cash back on eligible transactions, flexible spend controls and real-time reporting. Not available in your country"
+        ],
+        [
+          "https://stripe.com/in/capital",
+          "Choose custom financing amount Offer amount ₹22,500 Capital Access fast, flexible financing to invest in your business's growth. Not available in your country"
+        ],
+        [
+          "https://stripe.com/in/connect",
+          "Connected accounts Account Account status Payment balance Gleason Group Enabled Connect Embed payments and financial services in weeks, not quarters, with 40+ embedded components. Used by 16,000+ platforms."
+        ],
+        [
+          "https://stripe.com/in/treasury/platforms",
+          "Stripe Payments Rocket Rides Transfer funds Available to transfer Treasury for platforms Embed financial accounts into your product. Businesses can store funds, get spend cards, move money and earn cash back. Not available in your country"
+        ],
+        [
+          "https://stripe.com/in/issuing",
+          "Issuing Launch your own card program for businesses, customers or agents with support across 75+ markets. Not available in your country"
+        ],
+        [
+          "https://stripe.com/in/capital/platforms",
+          "Financing offers Account Offer amount Offer accepted Gleason Group ₹40,000 ₹20,000 Capital for platforms Offer financing to businesses on your platform. Stripe handles the rest. Not available in your country"
+        ],
+        [
+          "https://stripe.com/in/use-cases/crypto",
+          "Buy cryptocurrency ₹150.00 Cryptocurrency Accept, store, move and spend stablecoins and crypto – with built-in compliance, fraud prevention and KYC."
+        ],
+        [
+          "https://stripe.com/in/crypto-onramp",
+          "Buy crypto POL ETH SOL BTC Crypto Onramp Let customers seamlessly buy crypto on your app or site. Stripe handles identity verification, compliance and fraud prevention, end to end."
+        ],
+        [
+          "https://bridge.xyz/product/orchestration",
+          "\"source\" : { \"currency\" : \"usdb\", \"destination\" : { \"currency\" : \"usdc\", Orchestration by Bridge Move money globally with stablecoins. Onramp, convert and offramp across borders instantly and integrate into your existing funds flow."
+        ],
+        [
+          "https://bridge.xyz/product/issuance",
+          "USDC base MXN EUR USDC stellar Open Issuance by Bridge Launch and manage your own stablecoin. Create new financial experiences, maximize rewards and build liquidity faster."
+        ],
+        [
+          "https://privy.io/",
+          "Wallets Total wallets 19.8M Transition count 134.2M Active policy Embedded wallets by Privy Launch secure wallet and account experiences for global payments, trading and programmable financial applications."
+        ],
+        [
+          "https://docs.stripe.com/issuing/stablecoin-cards",
+          "OUSD Stablecoin card issuing Launch a compliant stablecoin card programme with a single integration and earn interchange on every transaction."
+        ],
+        [
+          "https://stripe.com/in/treasury",
+          "Bank transfer Crypto transfer Pay with stablecoins Treasury with stablecoin balance Use Stripe Treasury to receive, store, send and spend with stablecoins. Not available in your country"
+        ],
+        [
+          "https://docs.stripe.com/payments/stablecoin-payments",
+          "Phantom USDC Pay 85.00 USDC Stablecoin payments Reach untapped customers and grow your base by offering crypto and stablecoin payments worldwide. Not available in your country"
+        ],
+        [
+          "https://docs.stripe.com/connect/stablecoin-payouts",
+          "Bank of America USD USDC Stablecoin payouts Send instant stablecoin payouts to 160+ countries for less than traditional cross-border transfers. Not available in your country"
+        ],
+        [
+          "https://docs.stripe.com/billing/subscriptions/stablecoins",
+          "Payment method Crypto Pay with stablecoins Stablecoin subscriptions Take recurring stablecoin payments from customers around the world. Not available in your country"
+        ],
+        [
+          "https://stripe.com/in/apps",
+          "Recommended apps QuickBooks Online Install Xero Install Apps Build and distribute custom apps directly in the Dashboard to extend Stripe functionality."
+        ],
+        [
+          "https://docs.stripe.com/projects",
+          "stripe projects add supabase/db Provisioning service... Projects Provision and manage third-party services from the Stripe CLI. Connect providers, sync credentials and pay for services. Public preview"
+        ],
+        [
+          "https://docs.stripe.com/workflows",
+          "When this happens Do this Workflows Automate multistep business processes across Stripe products and third-party applications without writing code."
+        ],
+        [
+          "https://docs.stripe.com/get-started/account/orgs",
+          "Rocket, Inc. Rocket Deliveries Rocket Repairs Organizations Build an organisation to maintain separate business entities while centralising reporting, operations and team management."
+        ],
+        [
+          "https://docs.stripe.com/dashboard/mobile",
+          "Wednesday 7 September 12:57 50 % WH-1000XM5 23 15 26 Stripe 15m ago You received a payment of ₹12 from Jenny Rosen. Personal Dashboard mobile app View business metrics, track and manage payments and customers, accept in-person payments, create invoices and initiate payouts."
+        ],
+        [
+          "https://docs.stripe.com/building-with-ai",
+          "Start an agent Ask anything... AI developer tools Enable agents to handle Stripe end to end, from writing payment logic to managing integrations."
+        ],
+        [
+          "https://docs.stripe.com/custom-objects",
+          "Custom Objects Object Note Records Insurance quote Policy holders Custom objects Extend Stripe's data model to define domain entities, attach business logic and store structured data. Private preview"
+        ],
+        [
+          "https://docs.stripe.com/sandboxes",
+          "You're testing in a sandbox My sandbox Jane’s Business Sandboxes Provision isolated test environments for your integration. Build, test and go live without touching production data."
+        ],
+        [
+          "https://docs.stripe.com/stripe-cli",
+          "Resource commands: get charges customers payment_intents CLI Use the Stripe CLI to build, test and manage your integration right from the terminal."
+        ],
+        [
+          "https://docs.stripe.com/workbench",
+          "\"id\": \"address\": null , \"balance\": 1000 , \"created\": Workbench Track API traffic and rate limits, manage event destinations and get health alerts and insights – all in one place."
+        ],
+        [
+          "https://docs.stripe.com/dashboard/console",
+          "Failed payments in the last month Find last month's failed payments over ₹500 Task Console Query your Stripe account in plain language and act on the results directly from the Dashboard. Not available in your country"
+        ],
+        [
+          "https://stripe.com/in/products#product-search",
+          "Back to search and filters"
+        ],
+        [
+          "https://openrouter.ai/",
+          "Explore OpenRouter"
+        ],
+        [
+          "https://stripe.com/in/contact/sales",
+          "Contact sales"
+        ],
+        [
+          "https://stripe.com/in/pricing",
+          "Pricing details"
+        ],
+        [
+          "https://docs.stripe.com/get-started",
+          "Integration options"
+        ],
+        [
+          "https://stripe.com/in/pricing",
+          "Pricing"
+        ],
+        [
+          "https://stripe.com/in/atlas",
+          "Atlas"
+        ],
+        [
+          "https://stripe.com/in/authorization-boost",
+          "Authorization Boost"
+        ],
+        [
+          "https://stripe.com/in/billing",
+          "Billing"
+        ],
+        [
+          "https://stripe.com/in/capital",
+          "Capital"
+        ],
+        [
+          "https://stripe.com/in/capital/platforms",
+          "Capital for platforms"
+        ],
+        [
+          "https://stripe.com/in/checkout",
+          "Checkout"
+        ],
+        [
+          "https://stripe.com/in/climate",
+          "Climate"
+        ],
+        [
+          "https://stripe.com/in/connect",
+          "Connect"
+        ],
+        [
+          "https://stripe.com/in/use-cases/crypto",
+          "Crypto"
+        ],
+        [
+          "https://stripe.com/in/crypto-onramp",
+          "Crypto Onramp"
+        ],
+        [
+          "https://stripe.com/in/data-pipeline",
+          "Data Pipeline"
+        ],
+        [
+          "https://stripe.com/in/financial-connections",
+          "Financial Connections"
+        ],
+        [
+          "https://stripe.com/in/payouts",
+          "Global Payouts"
+        ],
+        [
+          "https://stripe.com/in/identity",
+          "Identity"
+        ],
+        [
+          "https://stripe.com/in/invoicing",
+          "Invoicing"
+        ],
+        [
+          "https://stripe.com/in/issuing",
+          "Issuing"
+        ],
+        [
+          "https://stripe.com/in/payments/link",
+          "Link"
+        ],
+        [
+          "https://stripe.com/in/managed-payments",
+          "Managed Payments"
+        ],
+        [
+          "https://stripe.com/in/checkout/payment-links",
+          "Payment links"
+        ],
+        [
+          "https://stripe.com/in/payments/payment-methods",
+          "Payment methods"
+        ],
+        [
+          "https://stripe.com/in/payments",
+          "Payments"
+        ],
+        [
+          "https://stripe.com/in/radar",
+          "Radar"
+        ],
+        [
+          "https://stripe.com/in/revenue-recognition",
+          "Revenue Recognition"
+        ],
+        [
+          "https://stripe.com/in/sigma",
+          "Stripe Sigma"
+        ],
+        [
+          "https://stripe.com/in/billing/subscriptions",
+          "Subscriptions"
+        ],
+        [
+          "https://stripe.com/in/tax",
+          "Tax"
+        ],
+        [
+          "https://stripe.com/in/terminal",
+          "Terminal"
+        ],
+        [
+          "https://stripe.com/in/treasury",
+          "Treasury"
+        ],
+        [
+          "https://stripe.com/in/treasury/platforms",
+          "Treasury for platforms"
+        ],
+        [
+          "https://stripe.com/in/billing/usage-based-billing",
+          "Usage-based billing"
+        ],
+        [
+          "https://stripe.com/in/enterprise",
+          "Enterprises"
+        ],
+        [
+          "https://stripe.com/in/startups",
+          "Startups"
+        ],
+        [
+          "https://stripe.com/in/use-cases/agentic-commerce",
+          "Agentic commerce"
+        ],
+        [
+          "https://stripe.com/in/use-cases/crypto",
+          "Cryptocurrency"
+        ],
+        [
+          "https://stripe.com/in/use-cases/ecommerce",
+          "E-commerce"
+        ],
+        [
+          "https://stripe.com/in/use-cases/embedded-finance",
+          "Embedded finance"
+        ],
+        [
+          "https://stripe.com/in/use-cases/finance-automation",
+          "Finance automation"
+        ],
+        [
+          "https://stripe.com/in/use-cases/global-businesses",
+          "Global businesses"
+        ],
+        [
+          "https://stripe.com/in/use-cases/in-app-payments",
+          "In-app payments"
+        ],
+        [
+          "https://stripe.com/in/use-cases/marketplaces",
+          "Marketplaces"
+        ],
+        [
+          "https://stripe.com/in/money-management/availability",
+          "Money management"
+        ],
+        [
+          "https://stripe.com/in/use-cases/platforms",
+          "Platforms"
+        ],
+        [
+          "https://stripe.com/in/use-cases/saas",
+          "SaaS"
+        ],
+        [
+          "https://stripe.com/in/use-cases/ai",
+          "AI companies"
+        ],
+        [
+          "https://stripe.com/in/use-cases/creator-economy",
+          "Creator economy"
+        ],
+        [
+          "https://stripe.com/in/industries/fintech",
+          "Fintech"
+        ],
+        [
+          "https://stripe.com/in/industries/gaming",
+          "Gaming"
+        ],
+        [
+          "https://stripe.com/in/industries/travel",
+          "Hospitality, travel and leisure"
+        ],
+        [
+          "https://stripe.com/in/industries/insurance",
+          "Insurance"
+        ],
+        [
+          "https://stripe.com/in/industries/media-entertainment",
+          "Media and entertainment"
+        ],
+        [
+          "https://stripe.com/in/industries/nonprofits",
+          "Non-profits"
+        ],
+        [
+          "https://stripe.com/in/industries/professional-services",
+          "Professional services"
+        ],
+        [
+          "https://stripe.com/in/industries/public-sector",
+          "Public sector"
+        ],
+        [
+          "https://stripe.com/in/industries/retail",
+          "Retail"
+        ],
+        [
+          "https://docs.stripe.com/",
+          "Documentation"
+        ],
+        [
+          "https://docs.stripe.com/api",
+          "API reference"
+        ],
+        [
+          "https://status.stripe.com/",
+          "API status"
+        ],
+        [
+          "https://docs.stripe.com/changelog",
+          "API changelog"
+        ],
+        [
+          "https://docs.stripe.com/development",
+          "Libraries and SDKs"
+        ],
+        [
+          "https://docs.stripe.com/projects",
+          "Stripe Projects"
+        ],
+        [
+          "https://stripe.dev/",
+          "Developer blog"
+        ],
+        [
+          "https://marketplace.stripe.com/",
+          "Stripe App Marketplace"
+        ],
+        [
+          "https://stripe.com/in/partners",
+          "Stripe Partner ecosystem"
+        ],
+        [
+          "https://stripe.com/in/professional-services",
+          "Professional services"
+        ],
+        [
+          "https://stripe.com/in/roadmap",
+          "Product roadmap"
+        ],
+        [
+          "https://stripe.com/in/guides",
+          "Guides"
+        ],
+        [
+          "https://stripe.com/in/customers",
+          "Customer stories"
+        ],
+        [
+          "https://stripe.com/in/blog",
+          "Blog"
+        ],
+        [
+          "https://stripecommunity.com/",
+          "Community"
+        ],
+        [
+          "https://stripe.com/in/sessions",
+          "Sessions annual conference"
+        ],
+        [
+          "https://stripe.com/in/privacy",
+          "Privacy and terms"
+        ],
+        [
+          "https://stripe.com/in/legal/restricted-businesses",
+          "Prohibited and restricted businesses"
+        ],
+        [
+          "https://stripe.com/in/spc/licenses",
+          "Licences"
+        ],
+        [
+          "https://stripe.com/in/sitemap",
+          "Sitemap"
+        ],
+        [
+          "https://stripe.com/in/cookie-settings",
+          "Cookie settings"
+        ],
+        [
+          "https://stripe.com/in/resources/more",
+          "More resources"
+        ],
+        [
+          "https://stripe.com/in/about",
+          "About"
+        ],
+        [
+          "https://stripe.com/in/careers",
+          "Careers"
+        ],
+        [
+          "https://stripe.com/in/newsroom",
+          "Newsroom"
+        ],
+        [
+          "https://press.stripe.com/",
+          "Stripe Press"
+        ],
+        [
+          "https://stripe.com/in/contact/sales",
+          "Contact sales"
+        ],
+        [
+          "https://support.stripe.com/",
+          "Get support"
+        ],
+        [
+          "https://stripe.com/in/support-plans",
+          "Managed support plans"
+        ],
+        [
+          "https://dashboard.stripe.com/login",
+          "Sign in"
+        ],
+        [
+          "https://go.stripe.global/subscribe",
+          "unsubscribe"
+        ],
+        [
+          "https://stripe.com/in/privacy",
+          "Privacy Policy"
+        ]
+      ],
+      "body": [
+        "See everything Stripe can do.",
+        "Explore products for payments, risk, revenue, banking, data and more.",
+        "Use case",
+        "Product area",
+        "Showing",
+        "53 products",
+        ".",
+        "Accept and optimise payments globally",
+        "Take payments anywhere – online, in person and through agents. Access 125+ payment methods and 135+ currencies.",
+        "Contact information",
+        "Payment method",
+        "Checkout",
+        "Launch a secure, customisable, conversion-optimised checkout. Businesses see 2x growth in payment volume on average.",
+        "•••• 4242",
+        "Link",
+        "Autofill customer details for faster human and agentic checkouts, with higher conversion and lower costs.",
+        "Optimisation impact summary",
+        "Cost savings",
+        "Feature",
+        "Adaptive Acceptance",
+        "Authorization Boost",
+        "Increase acceptance rates by 3.8% on average and reduce costs by up to 3.3% with AI-powered optimisations trained on billions of transactions.",
+        "Pay with",
+        "Card",
+        "Payments",
+        "Accept payments online, in person and around the world with access to 125+ payment methods and a 99.999% historical uptime.",
+        "When this happens:",
+        "If these conditions are met:",
+        "Take this action:",
+        "Orchestration",
+        "Manage and optimise multiple payment processors directly in Stripe.",
+        "Remove carbon with every payment",
+        "0.5%",
+        "1%",
+        "of revenue",
+        "1.5%",
+        "Climate",
+        "Direct a portion of revenue to vetted carbon removal projects – not offsets – with one line of code or a toggle in the Dashboard.",
+        "I need a large black t-shirt",
+        "Here's what I found:",
+        "1",
+        "Agentic commerce",
+        "Get discovered and sell across AI platforms while protecting your business from fraud.",
+        "Not available in your country",
+        "Optimised payments globally",
+        "Fraud and risk protection",
+        "Managed Payments",
+        "Focus on growth while Stripe Managed Payments handles tax, fraud, disputes and more as your merchant of record.",
+        "₹56.88",
+        "Terminal",
+        "Accept in-person payments with precertified devices and unified reporting across online and in-person sales.",
+        "Queried",
+        "Routing number",
+        "Account number",
+        "Financial Connections",
+        "Instantly verify bank accounts and get real-time financial data to power faster payments, reduce fraud and enable new product experiences.",
+        "Safeguard your business without slowing growth",
+        "Protect revenue and minimise losses with fraud prevention, identify verification and financial risk management.",
+        "Rule performance",
+        "Radar",
+        "Block transaction fraud, account fraud and customer abuse with AI, powered by hundreds of billions of data points across the Stripe network.",
+        "Driving Licence",
+        "083187",
+        "Identity",
+        "Verify IDs and selfies in seconds – with programmatic checks for age and document validity – to reduce fraud and streamline compliance.",
+        "Risk",
+        "Managed Risk",
+        "Reduce operational overhead and financial risk with end-to-end risk management across your entire platform.",
+        "Automate revenue, from billing to reconciliation",
+        "Move fast and free up resources with flexible billing models, including subscription management and one-time invoicing, tax and automated reconciliation.",
+        "Pay as you go",
+        "₹0.01",
+        "Monthly subscription",
+        "₹149",
+        "Billing",
+        "Sell, bill, collect and report from one place, with 15+ prebuilt pricing models, including usage-based and hybrid.",
+        "LLM token usage",
+        "478.5m",
+        "₹2,392.49",
+        "Metronome",
+        "Meter, bill and track usage-based revenue in one place – with flexible infrastructure for iterations, real-time data and billing transparency.",
+        "₹249.00",
+        "Due 8 June",
+        "Invoice PDF",
+        "To",
+        "From",
+        "Memo",
+        "Invoicing",
+        "Automate invoice creation, collections and reconciliation to get paid faster – with support for 100+ payment methods and 135+ currencies.",
+        "Create a subscription",
+        "jane.smith@example.com",
+        "Pro plan",
+        "Subscriptions",
+        "Grow subscription revenue with 15+ pricing models, 100+ payment methods and tools that recover 55% of failed payments.",
+        "Kavholm",
+        "₹275.27",
+        "Postcode",
+        "Sales tax",
+        "Tax",
+        "Automate sales tax, VAT and GST collection in 100+ countries, from calculations to registrations and filing.",
+        "Recognised revenue",
+        "₹5,839,417.15",
+        "Revenue Recognition",
+        "Automate support for revenue recognition, in line with IFRS 15 standards – including upgrades, downgrades, refunds and prorations – with no manual work required.",
+        "Access, analyse and act on your Stripe data",
+        "Get insights faster with automated data syncing, custom and prebuilt reports, and intelligence from Stripe's global network.",
+        "Risk insights",
+        "0",
+        "65",
+        "75",
+        "99",
+        "Signals",
+        "Access insights derived from Stripe's network to identify fraud, account abuse and delinquency risk.",
+        "Balance summary",
+        "Export",
+        "Explore",
+        "Description",
+        "Amount",
+        "Starting balance",
+        "Ending balance",
+        "Reports",
+        "Access pre-built reports that help you reconcile account activity, including balance, payout and fees reports.",
+        "Select your data storage destination",
+        "Amazon Redshift",
+        "Data Pipeline",
+        "Sync your complete Stripe dataset to Snowflake, Databricks, BigQuery, Redshift and more – no code required.",
+        "select",
+        "I see 783 in Sigma:",
+        "https://dashboard.stripe.com/quer...",
+        "How many customers do we have in France?",
+        "Stripe Sigma",
+        "Query your Stripe data and create custom reports from the Dashboard or with an agent. Analyse revenue, churn and more.",
+        "Receive, store, send and finance from one place.",
+        "Process payments, store multiple currencies and stablecoins and send and spend money globally.",
+        "Business name",
+        "Available",
+        "Atlas",
+        "Form a US C corporation or LLC from anywhere in the world and start fundraising using SAFEs.",
+        "Financial account",
+        "US$22,460.19",
+        "USD",
+        "GBP",
+        "EUR",
+        "USDC",
+        "Treasury",
+        "Store, earn, spend and send money from a global, multicurrency business account.",
+        "Method",
+        "Instant with debit card",
+        "Standard to bank account",
+        "Global Payouts",
+        "Send money to recipients globally and quickly go live through no code, hosted or API options.",
+        "Virtual",
+        "Use virtual cards instantly",
+        "Physical",
+        "Cards",
+        "Create virtual and physical cards with 2% cash back on eligible transactions, flexible spend controls and real-time reporting.",
+        "Choose custom financing amount",
+        "Offer amount",
+        "₹22,500",
+        "Capital",
+        "Access fast, flexible financing to invest in your business's growth.",
+        "Monetise embedded payments and financial products",
+        "Onboard businesses and offer them payments, financing, card issuing, financial accounts and more.",
+        "Connected accounts",
+        "Account",
+        "Account status",
+        "Payment balance",
+        "Gleason Group",
+        "Enabled",
+        "Connect",
+        "Embed payments and financial services in weeks, not quarters, with 40+ embedded components. Used by 16,000+ platforms.",
+        "Stripe Payments",
+        "Rocket Rides",
+        "Transfer funds",
+        "Available to transfer",
+        "Treasury for platforms",
+        "Embed financial accounts into your product. Businesses can store funds, get spend cards, move money and earn cash back.",
+        "Issuing",
+        "Launch your own card program for businesses, customers or agents with support across 75+ markets.",
+        "Financing offers",
+        "Offer accepted",
+        "₹40,000",
+        "₹20,000",
+        "Capital for platforms",
+        "Offer financing to businesses on your platform. Stripe handles the rest.",
+        "Launch borderless financial services with crypto",
+        "Reach untapped customers, pay out instantly across borders, build global financial services and generate agentic revenue with crypto and stablecoin infrastructure.",
+        "Buy cryptocurrency",
+        "₹150.00",
+        "Cryptocurrency",
+        "Accept, store, move and spend stablecoins and crypto – with built-in compliance, fraud prevention and KYC.",
+        "Buy crypto",
+        "POL",
+        "ETH",
+        "SOL",
+        "BTC",
+        "Crypto Onramp",
+        "Let customers seamlessly buy crypto on your app or site. Stripe handles identity verification, compliance and fraud prevention, end to end.",
+        "\"source\"",
+        ": {",
+        "\"currency\"",
+        ": \"usdb\",",
+        "\"destination\"",
+        ": \"usdc\",",
+        "Orchestration by Bridge",
+        "Move money globally with stablecoins. Onramp, convert and offramp across borders instantly and integrate into your existing funds flow.",
+        "base",
+        "MXN",
+        "stellar",
+        "Open Issuance by Bridge",
+        "Launch and manage your own stablecoin. Create new financial experiences, maximize rewards and build liquidity faster.",
+        "Wallets",
+        "Total wallets",
+        "19.8M",
+        "Transition count",
+        "134.2M",
+        "Active policy",
+        "Embedded wallets by Privy",
+        "Launch secure wallet and account experiences for global payments, trading and programmable financial applications.",
+        "OUSD",
+        "Stablecoin card issuing",
+        "Launch a compliant stablecoin card programme with a single integration and earn interchange on every transaction.",
+        "Bank transfer",
+        "Crypto transfer",
+        "Pay with stablecoins",
+        "Treasury with stablecoin balance",
+        "Use Stripe Treasury to receive, store, send and spend with stablecoins.",
+        "Phantom",
+        "Pay 85.00 USDC",
+        "Stablecoin payments",
+        "Reach untapped customers and grow your base by offering crypto and stablecoin payments worldwide.",
+        "Bank of America",
+        "Stablecoin payouts",
+        "Send instant stablecoin payouts to 160+ countries for less than traditional cross-border transfers.",
+        "Crypto",
+        "Stablecoin subscriptions",
+        "Take recurring stablecoin payments from customers around the world.",
+        "Build, operate and extend your Stripe integration",
+        "Access everything you need to build and grow – from developer tools and sandboxes to reporting, compliance and support.",
+        "Recommended apps",
+        "QuickBooks Online",
+        "Install",
+        "Xero",
+        "Apps",
+        "Build and distribute custom apps directly in the Dashboard to extend Stripe functionality.",
+        "stripe projects add supabase/db",
+        "Provisioning service...",
+        "Projects",
+        "Provision and manage third-party services from the Stripe CLI. Connect providers, sync credentials and pay for services.",
+        "Public preview",
+        "When this happens",
+        "Do this",
+        "Workflows",
+        "Automate multistep business processes across Stripe products and third-party applications without writing code.",
+        "Rocket, Inc.",
+        "Rocket Deliveries",
+        "Rocket Repairs",
+        "Organizations",
+        "Build an organisation to maintain separate business entities while centralising reporting, operations and team management.",
+        "Wednesday 7 September",
+        "12:57",
+        "50 %",
+        "WH-1000XM5",
+        "23",
+        "15",
+        "26",
+        "Stripe",
+        "15m ago",
+        "You received a payment of ₹12 from Jenny Rosen.",
+        "Personal",
+        "Dashboard mobile app",
+        "View business metrics, track and manage payments and customers, accept in-person payments, create invoices and initiate payouts.",
+        "Start an agent",
+        "Ask anything...",
+        "AI developer tools",
+        "Enable agents to handle Stripe end to end, from writing payment logic to managing integrations.",
+        "Custom Objects",
+        "Object",
+        "Note",
+        "Records",
+        "Insurance quote",
+        "Policy holders",
+        "Custom objects",
+        "Extend Stripe's data model to define domain entities, attach business logic and store structured data.",
+        "Private preview",
+        "You're testing in a sandbox",
+        "My sandbox",
+        "Jane’s Business",
+        "Sandboxes",
+        "Provision isolated test environments for your integration. Build, test and go live without touching production data.",
+        "Resource commands:",
+        "get",
+        "charges",
+        "customers",
+        "payment_intents",
+        "CLI",
+        "Use the Stripe CLI to build, test and manage your integration right from the terminal.",
+        "\"id\":",
+        "\"address\":",
+        "null",
+        ",",
+        "\"balance\":",
+        "1000",
+        "\"created\":",
+        "Workbench",
+        "Track API traffic and rate limits, manage event destinations and get health alerts and insights – all in one place.",
+        "Failed payments in the last month",
+        "Find last month's failed payments over ₹500",
+        "Task",
+        "Console",
+        "Query your Stripe account in plain language and act on the results directly from the Dashboard.",
+        "Back to search and filters",
+        "Build with OpenRouter",
+        "One API for 600+ models, plus a control plane for security, cost and governance",
+        "Explore OpenRouter",
+        "Frequently asked questions",
+        "Learn more about Stripe's products.",
+        "What is Stripe?",
+        "Stripe is a programmable financial infrastructure that helps you build and run a global business. You can use Stripe to accept payments, manage revenue, prevent fraud, move money across borders and access a suite of developer tools and APIs. Stripe processes trillions of dollars annually for companies ranging from early-stage startups to large enterprises.",
+        "What does Stripe do?",
+        "Stripe helps businesses of all kinds accept payments globally, prevent fraud, automate revenue management, move and manage money, monetise payments and financial services and operate across borders.",
+        "What types of businesses use Stripe?",
+        "Businesses of every size and model use Stripe—from early-stage startups to global enterprises, across retail, travel, AI, insurance, SaaS, nonprofits, online marketplaces, and more.",
+        "How does Stripe support AI businesses and agentic commerce?",
+        "Stripe is the economic infrastructure for AI. Whether you're monetising an AI product, making your catalogue discoverable to AI agents or building agents that can transact on your behalf, Stripe can support it – from flexible billing models to agentic checkout and developer tools built specifically for how agents work.",
+        "How much does Stripe cost?",
+        "Stripe's pricing depends on which payment methods and products you use. For card payments, you pay a per-transaction rate that varies by card type, country and any additional features you enable.",
+        "Where can developers learn more about Stripe API and technical documentation?",
+        "Stripe's documentation covers everything from API references and SDK guides to quickstarts and code samples. Developers can explore interactive tutorials, test integrations in a sandbox environment and manage live implementations – all from docs.stripe.com."
+      ]
+    },
+    {
+      "url": "https://stripe.com/in/pricing",
+      "title": "Pricing & Fees",
+      "meta_description": "Find Stripe fees and pricing information. Find our processing fees for credit cards, pricing models and pay-as-you-go fees for businesses.",
+      "meta_keywords": "",
+      "open_graph": {
+        "og:title": "Pricing & Fees",
+        "og:description": "Find Stripe fees and pricing information. Find our processing fees for credit cards, pricing models and pay-as-you-go fees for businesses.",
+        "og:image": "https://images.stripeassets.com/fzn2n1nzq965/7ITBvIUjBudsnymEYtOddj/3f4e576e49ed82d6442ff9b8a3e07784/pricing-stripe-default-social-card.jpg?q=80",
+        "og:url": "https://stripe.com/in/pricing"
+      },
+      "canonical_url": "https://stripe.com/in/pricing",
+      "lang": "en-IN",
+      "json_ld": [],
+      "headings": [
+        "Pricing built for businesses of all sizes",
+        "Standard",
+        "2%",
+        "3%",
+        "Custom",
+        "Features available out of the box:",
+        "Global access",
+        "Built-in fraud prevention",
+        "Tools to optimise your checkout",
+        "Payments optimisations to boost revenue",
+        "Embedded payments for platforms & marketplaces",
+        "Fast, predictable payouts to your bank accounts",
+        "Phone, chat, and email support",
+        "Security, reliability and compliance",
+        "Standard pricing for all products",
+        "Explore pricing for the full Stripe platform",
+        "Global payments",
+        "Payments",
+        "Domestic cards",
+        "International cards",
+        "Disputes",
+        "Smart Disputes",
+        "Dispute prevention",
+        "Authorisation Boost",
+        "Adaptive Pricing",
+        "Money management",
+        "Connect",
+        "Stripe handles pricing for your users",
+        "Revenue and finance automation",
+        "Billing",
+        "Access to Billing",
+        "Metronome",
+        "Startup",
+        "Invoicing",
+        "Starter",
+        "More",
+        "Radar",
+        "Pay as you go",
+        "Atlas",
+        "Incorporate your company",
+        "Workflows",
+        "Navigate to:",
+        "Custom pricing",
+        "Join leading enterprises on Stripe",
+        "Build your custom package",
+        "Get the support you need",
+        "Flexible structures",
+        "Volume-based discounts",
+        "Global single rates",
+        "Cost transparency",
+        "Integrating Stripe provides a 326% return on investment",
+        "Report",
+        "The Total Economic Impact™ Of Stripe",
+        "100+ category leaders each process more than $1 billion per year on Stripe.",
+        "Millions",
+        "350+",
+        "Products used",
+        "5+",
+        "50+",
+        "130",
+        "$10B+",
+        "+5.5%",
+        "+1%",
+        "Learn why BMW chose Stripe to power e-commerce and payments",
+        "See how Amazon simplified cross-border payments with Stripe",
+        "See how Maersk tapped into new technology to make it easier to ship around the world",
+        "See how Twilio increased authorisation rates by 10% with Stripe",
+        "FAQs",
+        "How are payment fees calculated?",
+        "Will I be charged tax?",
+        "Are there additional fees for refunds?",
+        "Do you have setup fees or monthly fees?",
+        "Do you offer any discounts?",
+        "Ready to get started? Get in touch or create an account.",
+        "See our customers",
+        "Explore the docs"
+      ],
+      "nav": [
+        "Pricing",
+        "Contact sales",
+        "See all products Explore our full product catalogue",
+        "Standard pricing",
+        "Custom pricing",
+        "FAQs",
+        "Global payments",
+        "Payments",
+        "Money management",
+        "Connect",
+        "Revenue and finance automation",
+        "Billing",
+        "Metronome",
+        "Invoicing",
+        "More",
+        "Radar",
+        "Atlas",
+        "Workflows",
+        "Stripe logo",
+        "English",
+        "Deutsch",
+        "Nederlands",
+        "Français",
+        "Português",
+        "Italiano",
+        "Svenska",
+        "简体中文",
+        "日本語",
+        "Español",
+        "ไทย",
+        "Authorization Boost",
+        "Capital",
+        "Checkout",
+        "Climate",
+        "Crypto",
+        "Data Pipeline",
+        "Financial Connections",
+        "Identity",
+        "Issuing",
+        "Link",
+        "Managed Payments",
+        "Payment links",
+        "Payouts",
+        "Revenue Recognition",
+        "Stripe Sigma",
+        "Tax",
+        "Terminal",
+        "Treasury",
+        "Enterprises",
+        "Startups",
+        "Agentic commerce",
+        "E-Commerce",
+        "Embedded finance",
+        "Finance automation",
+        "Global businesses",
+        "In-app payments",
+        "Marketplaces",
+        "Platforms",
+        "SaaS",
+        "AI companies",
+        "Creator economy",
+        "Fintech",
+        "Gaming",
+        "Hospitality, travel and leisure",
+        "Insurance",
+        "Media and entertainment",
+        "Non-profits",
+        "Professional services",
+        "Public sector",
+        "Retail",
+        "Stripe App Marketplace",
+        "Stripe Partner ecosystem",
+        "Documentation",
+        "API reference",
+        "API status",
+        "API changelog",
+        "Libraries and SDKs",
+        "Stripe Projects",
+        "Developer blog",
+        "Guides",
+        "Customer stories",
+        "Blog",
+        "Community",
+        "Sessions annual conference",
+        "Privacy & terms",
+        "Prohibited & restricted businesses",
+        "Licences",
+        "Sitemap",
+        "Cookie settings",
+        "More resources",
+        "About",
+        "Product roadmap",
+        "Careers",
+        "Newsroom",
+        "Stripe Press",
+        "Get support",
+        "Managed support plans",
+        "Sign in",
+        "unsubscribe",
+        "Privacy Policy",
+        "sales@stripe.com"
+      ],
+      "contact_signals": {
+        "addresses": [],
+        "phones": [],
+        "social_profiles": []
+      },
+      "links": [
+        [
+          "https://stripe.com/_operator/edge-routing/route-inspector/743",
+          ""
+        ],
+        [
+          "https://stripe.com/in",
+          "Stripe logo"
+        ],
+        [
+          "https://stripe.com/in/pricing",
+          "Pricing"
+        ],
+        [
+          "https://stripe.com/in/contact/sales",
+          "Contact sales"
+        ],
+        [
+          "https://stripe.com/in",
+          "Stripe logo"
+        ],
+        [
+          "https://stripe.com/in/pricing",
+          "Pricing"
+        ],
+        [
+          "https://stripe.com/in/products",
+          "See all products Explore our full product catalogue"
+        ],
+        [
+          "https://stripe.com/in/payments",
+          "Payments Online payments"
+        ],
+        [
+          "https://stripe.com/in/use-cases/agentic-commerce",
+          "Agentic commerce Buy, sell or build with agents"
+        ],
+        [
+          "https://stripe.com/in/checkout",
+          "Checkout Optimised payment experiences"
+        ],
+        [
+          "https://stripe.com/in/checkout/payment-links",
+          "Payment links No-code payments"
+        ],
+        [
+          "https://stripe.com/in/payments/link",
+          "Link Accelerated checkout"
+        ],
+        [
+          "https://stripe.com/in/payments/payment-methods",
+          "Payment methods Access to 125+"
+        ],
+        [
+          "https://stripe.com/in/authorization-boost",
+          "Authorization Boost Acceptance optimisations"
+        ],
+        [
+          "https://stripe.com/in/billing",
+          "Billing Recurring revenue"
+        ],
+        [
+          "https://stripe.com/in/billing/usage-based-billing",
+          "Metronome Usage-based billing"
+        ],
+        [
+          "https://stripe.com/in/billing/subscriptions",
+          "Subscriptions Subscription management"
+        ],
+        [
+          "https://stripe.com/in/invoicing",
+          "Invoicing One-time or recurring"
+        ],
+        [
+          "https://stripe.com/in/tax",
+          "Tax Sales tax & VAT automation"
+        ],
+        [
+          "https://stripe.com/in/revenue-recognition",
+          "Revenue Recognition Accounting automation"
+        ],
+        [
+          "https://stripe.com/in/sigma",
+          "Stripe Sigma Custom reports"
+        ],
+        [
+          "https://stripe.com/in/data-pipeline",
+          "Data Pipeline Data sync"
+        ],
+        [
+          "https://stripe.com/in/payouts",
+          "Global Payouts Payouts to third parties"
+        ],
+        [
+          "https://stripe.com/in/use-cases/crypto",
+          "Crypto Wallet, stablecoin issuing and card infrastructure"
+        ],
+        [
+          "https://stripe.com/in/connect",
+          "Connect Payments for platforms"
+        ],
+        [
+          "https://stripe.com/in/roadmap",
+          "Product roadmap See what's ahead"
+        ],
+        [
+          "https://stripe.com/in/radar",
+          "Radar Fraud prevention"
+        ],
+        [
+          "https://stripe.com/in/atlas",
+          "Atlas Start-up incorporation"
+        ],
+        [
+          "https://stripe.com/in/climate",
+          "Climate Carbon removal"
+        ],
+        [
+          "https://stripesessions.com/?utm_campaign=T9e690n7vg4fHCYL3dxEp5Dj3",
+          "Register now"
+        ],
+        [
+          "https://stripe.com/in/enterprise",
+          "Enterprises"
+        ],
+        [
+          "https://stripe.com/in/startups",
+          "Startups"
+        ],
+        [
+          "https://stripe.com/in/use-cases/agentic-commerce",
+          "Agentic commerce"
+        ],
+        [
+          "https://stripe.com/in/use-cases/crypto",
+          "Crypto"
+        ],
+        [
+          "https://stripe.com/in/use-cases/ecommerce",
+          "E-commerce"
+        ],
+        [
+          "https://stripe.com/in/use-cases/embedded-finance",
+          "Embedded finance"
+        ],
+        [
+          "https://stripe.com/in/use-cases/finance-automation",
+          "Finance automation"
+        ],
+        [
+          "https://stripe.com/in/use-cases/global-businesses",
+          "Global businesses"
+        ],
+        [
+          "https://stripe.com/in/use-cases/in-app-payments",
+          "In-app payments"
+        ],
+        [
+          "https://stripe.com/in/use-cases/marketplaces",
+          "Marketplaces"
+        ],
+        [
+          "https://stripe.com/in/money-management/availability",
+          "Money management"
+        ],
+        [
+          "https://stripe.com/in/use-cases/platforms",
+          "Platforms"
+        ],
+        [
+          "https://stripe.com/in/use-cases/saas",
+          "SaaS"
+        ],
+        [
+          "https://stripe.com/in/use-cases/ai",
+          "AI companies"
+        ],
+        [
+          "https://stripe.com/in/use-cases/creator-economy",
+          "Creator economy"
+        ],
+        [
+          "https://stripe.com/in/industries/fintech",
+          "Fintech"
+        ],
+        [
+          "https://stripe.com/in/industries/gaming",
+          "Gaming"
+        ],
+        [
+          "https://stripe.com/in/industries/travel",
+          "Hospitality, travel and leisure"
+        ],
+        [
+          "https://stripe.com/in/industries/insurance",
+          "Insurance"
+        ],
+        [
+          "https://stripe.com/in/industries/media-entertainment",
+          "Media and entertainment"
+        ],
+        [
+          "https://stripe.com/in/industries/nonprofits",
+          "Non-profits"
+        ],
+        [
+          "https://stripe.com/in/industries/professional-services",
+          "Professional services"
+        ],
+        [
+          "https://stripe.com/in/industries/retail",
+          "Retail"
+        ],
+        [
+          "https://stripe.com/in/partners",
+          "Partners"
+        ],
+        [
+          "https://marketplace.stripe.com/",
+          "Stripe App Marketplace"
+        ],
+        [
+          "https://docs.stripe.com",
+          "Stripe docs"
+        ],
+        [
+          "https://docs.stripe.com/api",
+          "API reference"
+        ],
+        [
+          "https://docs.stripe.com/development",
+          "Libraries and SDKs"
+        ],
+        [
+          "https://docs.stripe.com/stripe-apps",
+          "Stripe Apps"
+        ],
+        [
+          "https://docs.stripe.com/payments",
+          "Accept online payments"
+        ],
+        [
+          "https://docs.stripe.com/payments/checkout",
+          "Implement a prebuilt checkout"
+        ],
+        [
+          "https://docs.stripe.com/connect",
+          "Build a platform or marketplace"
+        ],
+        [
+          "https://docs.stripe.com/billing",
+          "Manage subscriptions"
+        ],
+        [
+          "https://docs.stripe.com/billing/subscriptions/usage-based",
+          "Offer usage-based billing"
+        ],
+        [
+          "https://docs.stripe.com/treasury/stablecoins",
+          "Issue stablecoin-backed cards"
+        ],
+        [
+          "https://docs.stripe.com/projects",
+          "Provision and manage services with agents"
+        ],
+        [
+          "https://stripe.com/in/apps",
+          "App integrations"
+        ],
+        [
+          "https://github.com/stripe-samples",
+          "Code samples"
+        ],
+        [
+          "https://stripe.dev/",
+          "Developers blog"
+        ],
+        [
+          "https://status.stripe.com/",
+          "API status"
+        ],
+        [
+          "https://stripe.com/blog",
+          "Blog"
+        ],
+        [
+          "https://stripe.com/in/customers",
+          "Customer stories"
+        ],
+        [
+          "https://stripe.com/in/guides",
+          "Guides"
+        ],
+        [
+          "https://support.stripe.com/?referrerLocale=en-gb-in",
+          "Get support"
+        ],
+        [
+          "https://stripe.com/in/support-plans",
+          "Managed support plans"
+        ],
+        [
+          "https://stripe.com/in/professional-services",
+          "Professional services"
+        ],
+        [
+          "https://stripe.com/in/roadmap",
+          "Product roadmap"
+        ],
+        [
+          "https://stripe.com/in/sessions",
+          "Sessions annual conference"
+        ],
+        [
+          "https://stripe.com/in/careers",
+          "Careers"
+        ],
+        [
+          "https://stripe.com/in/newsroom",
+          "Newsroom"
+        ],
+        [
+          "https://press.stripe.com/",
+          "Stripe Press"
+        ],
+        [
+          "https://stripe.com/in/about",
+          "About"
+        ],
+        [
+          "https://stripe.com/in/contact/sales",
+          "Contact sales"
+        ],
+        [
+          "https://stripe.com/in/partners/become-a-partner",
+          "Become a partner"
+        ],
+        [
+          "https://dashboard.stripe.com/register",
+          "Start now"
+        ],
+        [
+          "https://stripe.com/in/contact/sales",
+          "Contact sales"
+        ],
+        [
+          "https://stripe.com/in/payments",
+          "Payments Online payments"
+        ],
+        [
+          "https://stripe.com/in/use-cases/agentic-commerce",
+          "Agentic commerce Buy, sell or build with agents"
+        ],
+        [
+          "https://stripe.com/in/checkout",
+          "Checkout Optimised payment experiences"
+        ],
+        [
+          "https://stripe.com/in/checkout/payment-links",
+          "Payment links No-code payments"
+        ],
+        [
+          "https://stripe.com/in/payments/link",
+          "Link Accelerated checkout"
+        ],
+        [
+          "https://stripe.com/in/payments/payment-methods",
+          "Payment methods Access to 125+"
+        ],
+        [
+          "https://stripe.com/in/authorization-boost",
+          "Authorization Boost Acceptance optimisations"
+        ],
+        [
+          "https://stripe.com/in/billing",
+          "Billing Recurring revenue"
+        ],
+        [
+          "https://stripe.com/in/billing/usage-based-billing",
+          "Metronome Usage-based billing"
+        ],
+        [
+          "https://stripe.com/in/billing/subscriptions",
+          "Subscriptions Subscription management"
+        ],
+        [
+          "https://stripe.com/in/invoicing",
+          "Invoicing One-time or recurring"
+        ],
+        [
+          "https://stripe.com/in/tax",
+          "Tax Sales tax & VAT automation"
+        ],
+        [
+          "https://stripe.com/in/revenue-recognition",
+          "Revenue Recognition Accounting automation"
+        ],
+        [
+          "https://stripe.com/in/sigma",
+          "Stripe Sigma Custom reports"
+        ],
+        [
+          "https://stripe.com/in/data-pipeline",
+          "Data Pipeline Data sync"
+        ],
+        [
+          "https://stripe.com/in/payouts",
+          "Global Payouts Payouts to third parties"
+        ],
+        [
+          "https://stripe.com/in/use-cases/crypto",
+          "Crypto Wallet, stablecoin issuing and card infrastructure"
+        ],
+        [
+          "https://stripe.com/in/connect",
+          "Connect Payments for platforms"
+        ],
+        [
+          "https://stripe.com/in/products",
+          "See all products"
+        ],
+        [
+          "https://stripe.com/in/roadmap",
+          "Product roadmap See what's ahead"
+        ],
+        [
+          "https://stripe.com/in/radar",
+          "Radar Fraud prevention"
+        ],
+        [
+          "https://stripe.com/in/atlas",
+          "Atlas Start-up incorporation"
+        ],
+        [
+          "https://stripe.com/in/climate",
+          "Climate Carbon removal"
+        ],
+        [
+          "https://stripesessions.com/?utm_campaign=T9e690n7vg4fHCYL3dxEp5Dj3",
+          "Register now"
+        ],
+        [
+          "https://stripe.com/in/enterprise",
+          "Enterprises"
+        ],
+        [
+          "https://stripe.com/in/startups",
+          "Startups"
+        ],
+        [
+          "https://stripe.com/in/use-cases/agentic-commerce",
+          "Agentic commerce"
+        ],
+        [
+          "https://stripe.com/in/use-cases/crypto",
+          "Crypto"
+        ],
+        [
+          "https://stripe.com/in/use-cases/ecommerce",
+          "E-commerce"
+        ],
+        [
+          "https://stripe.com/in/use-cases/embedded-finance",
+          "Embedded finance"
+        ],
+        [
+          "https://stripe.com/in/use-cases/finance-automation",
+          "Finance automation"
+        ],
+        [
+          "https://stripe.com/in/use-cases/global-businesses",
+          "Global businesses"
+        ],
+        [
+          "https://stripe.com/in/use-cases/in-app-payments",
+          "In-app payments"
+        ],
+        [
+          "https://stripe.com/in/use-cases/marketplaces",
+          "Marketplaces"
+        ],
+        [
+          "https://stripe.com/in/money-management/availability",
+          "Money management"
+        ],
+        [
+          "https://stripe.com/in/use-cases/platforms",
+          "Platforms"
+        ],
+        [
+          "https://stripe.com/in/use-cases/saas",
+          "SaaS"
+        ],
+        [
+          "https://stripe.com/in/use-cases/ai",
+          "AI companies"
+        ],
+        [
+          "https://stripe.com/in/use-cases/creator-economy",
+          "Creator economy"
+        ],
+        [
+          "https://stripe.com/in/industries/fintech",
+          "Fintech"
+        ],
+        [
+          "https://stripe.com/in/industries/gaming",
+          "Gaming"
+        ],
+        [
+          "https://stripe.com/in/industries/travel",
+          "Hospitality, travel and leisure"
+        ],
+        [
+          "https://stripe.com/in/industries/insurance",
+          "Insurance"
+        ],
+        [
+          "https://stripe.com/in/industries/media-entertainment",
+          "Media and entertainment"
+        ],
+        [
+          "https://stripe.com/in/industries/nonprofits",
+          "Non-profits"
+        ],
+        [
+          "https://stripe.com/in/industries/professional-services",
+          "Professional services"
+        ],
+        [
+          "https://stripe.com/in/industries/public-sector",
+          "Public sector"
+        ],
+        [
+          "https://stripe.com/in/industries/retail",
+          "Retail"
+        ],
+        [
+          "https://stripe.com/in/partners",
+          "Partners"
+        ],
+        [
+          "https://marketplace.stripe.com/",
+          "Stripe App Marketplace"
+        ],
+        [
+          "https://docs.stripe.com",
+          "Stripe docs"
+        ],
+        [
+          "https://docs.stripe.com/api",
+          "API reference"
+        ],
+        [
+          "https://docs.stripe.com/development",
+          "Libraries and SDKs"
+        ],
+        [
+          "https://docs.stripe.com/stripe-apps",
+          "Stripe Apps"
+        ],
+        [
+          "https://docs.stripe.com/payments",
+          "Accept online payments"
+        ],
+        [
+          "https://docs.stripe.com/payments/checkout",
+          "Implement a prebuilt checkout"
+        ],
+        [
+          "https://docs.stripe.com/connect",
+          "Build a platform or marketplace"
+        ],
+        [
+          "https://docs.stripe.com/billing",
+          "Manage subscriptions"
+        ],
+        [
+          "https://docs.stripe.com/billing/subscriptions/usage-based",
+          "Offer usage-based billing"
+        ],
+        [
+          "https://docs.stripe.com/treasury/stablecoins",
+          "Issue stablecoin-backed cards"
+        ],
+        [
+          "https://docs.stripe.com/projects",
+          "Provision and manage services with agents"
+        ],
+        [
+          "https://stripe.com/in/apps",
+          "App integrations"
+        ],
+        [
+          "https://github.com/stripe-samples",
+          "Code samples"
+        ],
+        [
+          "https://stripe.dev/",
+          "Developers blog"
+        ],
+        [
+          "https://status.stripe.com/",
+          "API status"
+        ],
+        [
+          "https://stripe.com/blog",
+          "Blog"
+        ],
+        [
+          "https://stripe.com/in/customers",
+          "Customer stories"
+        ],
+        [
+          "https://stripe.com/in/guides",
+          "Guides"
+        ],
+        [
+          "https://support.stripe.com/?referrerLocale=en-gb-in",
+          "Get support"
+        ],
+        [
+          "https://stripe.com/in/support-plans",
+          "Managed support plans"
+        ],
+        [
+          "https://stripe.com/in/professional-services",
+          "Professional services"
+        ],
+        [
+          "https://stripe.com/in/roadmap",
+          "Product roadmap"
+        ],
+        [
+          "https://stripe.com/in/sessions",
+          "Sessions annual conference"
+        ],
+        [
+          "https://stripe.com/in/careers",
+          "Careers"
+        ],
+        [
+          "https://stripe.com/in/newsroom",
+          "Newsroom"
+        ],
+        [
+          "https://press.stripe.com/",
+          "Stripe Press"
+        ],
+        [
+          "https://stripe.com/in/about",
+          "About"
+        ],
+        [
+          "https://stripe.com/in/contact/sales",
+          "Contact sales"
+        ],
+        [
+          "https://stripe.com/in/partners/become-a-partner",
+          "Become a partner"
+        ],
+        [
+          "https://stripe.com/in/contact/sales",
+          "Request an invite"
+        ],
+        [
+          "https://stripe.com/in/contact/sales",
+          "Contact sales"
+        ],
+        [
+          "https://stripe.com/in/pricing#standard-pricing",
+          "Standard pricing"
+        ],
+        [
+          "https://stripe.com/in/pricing#custom-pricing",
+          "Custom pricing"
+        ],
+        [
+          "https://stripe.com/in/pricing#faqs",
+          "FAQs"
+        ],
+        [
+          "https://stripe.com/in/pricing#standard-pricing",
+          "Standard pricing"
+        ],
+        [
+          "https://stripe.com/in/pricing#custom-pricing",
+          "Custom pricing"
+        ],
+        [
+          "https://stripe.com/in/pricing#faqs",
+          "FAQs"
+        ],
+        [
+          "https://stripe.com/in/contact/sales",
+          "Contact sales"
+        ],
+        [
+          "https://stripe.com/in/pricing#global-payments",
+          "Global payments"
+        ],
+        [
+          "https://stripe.com/in/pricing#payments",
+          "Payments"
+        ],
+        [
+          "https://stripe.com/in/pricing#money-management",
+          "Money management"
+        ],
+        [
+          "https://stripe.com/in/pricing#connect",
+          "Connect"
+        ],
+        [
+          "https://stripe.com/in/pricing#revenue-and-finance-automation",
+          "Revenue and finance automation"
+        ],
+        [
+          "https://stripe.com/in/pricing#billing",
+          "Billing"
+        ],
+        [
+          "https://stripe.com/in/pricing#metronome",
+          "Metronome"
+        ],
+        [
+          "https://stripe.com/in/pricing#invoicing",
+          "Invoicing"
+        ],
+        [
+          "https://stripe.com/in/pricing#more",
+          "More"
+        ],
+        [
+          "https://stripe.com/in/pricing#radar",
+          "Radar"
+        ],
+        [
+          "https://stripe.com/in/pricing#atlas",
+          "Atlas"
+        ],
+        [
+          "https://stripe.com/in/pricing#workflows",
+          "Workflows"
+        ],
+        [
+          "https://stripe.com/in/pricing#custom-pricing",
+          "Custom pricing"
+        ],
+        [
+          "https://dashboard.stripe.com/register",
+          "Start now"
+        ],
+        [
+          "https://support.stripe.com/questions/what-s-the-difference-between-standard-and-premium-cards",
+          "Learn more"
+        ],
+        [
+          "https://support.stripe.com/questions/additional-pricing-information-for-indian-cross-border-sellers",
+          "Learn more"
+        ],
+        [
+          "https://docs.stripe.com/disputes",
+          "Learn more"
+        ],
+        [
+          "https://docs.stripe.com/disputes",
+          "Learn more"
+        ],
+        [
+          "https://docs.stripe.com/disputes/arbitration#network-fees",
+          "Learn more"
+        ],
+        [
+          "https://docs.stripe.com/disputes/smart-disputes",
+          "Learn more"
+        ],
+        [
+          "https://docs.stripe.com/disputes/prevention-preview#deflection",
+          "Dispute deflection lookups"
+        ],
+        [
+          "https://docs.stripe.com/disputes/get-started/prevention#rapid-dispute-resolution",
+          "Visa resolution"
+        ],
+        [
+          "https://docs.stripe.com/disputes/get-started/prevention#compelling-evidence-3.0-with-oi",
+          "Visa Compelling Evidence 3.0 block"
+        ],
+        [
+          "https://docs.stripe.com/disputes/get-started/prevention#ethoca-alerts",
+          "Mastercard resolution"
+        ],
+        [
+          "https://stripe.com/in/authorization-boost/#pricing",
+          "Individual pricing"
+        ],
+        [
+          "https://stripe.com/in/authorization-boost",
+          "Learn more"
+        ],
+        [
+          "https://docs.stripe.com/payments/checkout/adaptive-pricing",
+          "Learn more"
+        ],
+        [
+          "https://dashboard.stripe.com/register/connect",
+          "Start now"
+        ],
+        [
+          "https://support.stripe.com/questions/monetizing-payments-with-stripe-connect",
+          "revenue share"
+        ],
+        [
+          "https://stripe.com/in/connect/pricing",
+          "See pricing details"
+        ],
+        [
+          "https://dashboard.stripe.com/register/billing",
+          "Start now"
+        ],
+        [
+          "https://stripe.com/in/billing/pricing",
+          "See pricing details"
+        ],
+        [
+          "https://signup.metronome.com/",
+          "Sign up with Metronome"
+        ],
+        [
+          "https://metronome.com/pricing",
+          "Learn more"
+        ],
+        [
+          "https://docs.metronome.com/guides/platform-configuration/metronome-pricing-model#data-export",
+          "Data export"
+        ],
+        [
+          "https://metronome.com/contact-sales",
+          "Contact Metronome"
+        ],
+        [
+          "https://dashboard.stripe.com/register/invoicing",
+          "Start now"
+        ],
+        [
+          "https://stripe.com/in/invoicing/pricing",
+          "See pricing details"
+        ],
+        [
+          "https://dashboard.stripe.com/register",
+          "Start now"
+        ],
+        [
+          "https://stripe.com/in/radar/pricing",
+          "See pricing details"
+        ],
+        [
+          "https://dashboard.stripe.com/register/atlas",
+          "Start now"
+        ],
+        [
+          "https://stripe.com/in/atlas",
+          "See pricing details"
+        ],
+        [
+          "https://dashboard.stripe.com/register?redirect=%2Fworkflows",
+          "Start now"
+        ],
+        [
+          "https://docs.stripe.com/workflows",
+          "Learn more"
+        ],
+        [
+          "https://stripe.com/in/pricing#global-payments",
+          "Global payments"
+        ],
+        [
+          "https://stripe.com/in/pricing#payments",
+          "Payments"
+        ],
+        [
+          "https://stripe.com/in/pricing#money-management",
+          "Money management"
+        ],
+        [
+          "https://stripe.com/in/pricing#connect",
+          "Connect"
+        ],
+        [
+          "https://stripe.com/in/pricing#revenue-and-finance-automation",
+          "Revenue and finance automation"
+        ],
+        [
+          "https://stripe.com/in/pricing#billing",
+          "Billing"
+        ],
+        [
+          "https://stripe.com/in/pricing#metronome",
+          "Metronome"
+        ],
+        [
+          "https://stripe.com/in/pricing#invoicing",
+          "Invoicing"
+        ],
+        [
+          "https://stripe.com/in/pricing#more",
+          "More"
+        ],
+        [
+          "https://stripe.com/in/pricing#radar",
+          "Radar"
+        ],
+        [
+          "https://stripe.com/in/pricing#atlas",
+          "Atlas"
+        ],
+        [
+          "https://stripe.com/in/pricing#workflows",
+          "Workflows"
+        ],
+        [
+          "https://stripe.com/in/enterprise",
+          "more"
+        ],
+        [
+          "https://stripe.com/in/contact/sales",
+          "Contact sales"
+        ],
+        [
+          "https://stripe.com/in/support-plans",
+          "Technical account management"
+        ],
+        [
+          "https://stripe.com/in/professional-services",
+          "Professional Services"
+        ],
+        [
+          "https://stripe.com/in/partners",
+          "Certified implementation partners"
+        ],
+        [
+          "https://go.stripe.global/rs/072-MDK-283/images/TEI-of-Stripe.pdf",
+          "Read the report"
+        ],
+        [
+          "https://stripe.com/in/newsroom/news/bmw-and-stripe",
+          "BMW logo Read story Learn why BMW chose Stripe to power e-commerce and payments"
+        ],
+        [
+          "https://stripe.com/in/customers/amazon",
+          "Amazon logo Read story See how Amazon simplified cross-border payments with Stripe"
+        ],
+        [
+          "https://stripe.com/in/newsroom/stories/maersk-and-stripe",
+          "Maersk logo Read story See how Maersk tapped into new technology to make it easier to ship around the world"
+        ],
+        [
+          "https://stripe.com/in/customers/twilio",
+          "Twilio logo Read story See how Twilio increased authorisation rates by 10% with Stripe"
+        ],
+        [
+          "https://stripe.com/in/pricing/local-payment-methods",
+          "More details on fees by payment method"
+        ],
+        [
+          "https://support.stripe.com/questions/global-taxation-of-stripe-fees",
+          "Read more"
+        ],
+        [
+          "https://stripe.com/in/pricing/local-payment-methods",
+          "fees for refunds when bank transfers are used"
+        ],
+        [
+          "https://dashboard.stripe.com/register",
+          "Start now"
+        ],
+        [
+          "https://stripe.com/in/contact/sales",
+          "Contact sales"
+        ],
+        [
+          "https://stripe.com/in/customers",
+          "Learn more"
+        ],
+        [
+          "https://docs.stripe.com/",
+          "Read the docs"
+        ],
+        [
+          "https://docs.stripe.com/billing/subscriptions/usage-based/compare-metronome",
+          "Basic usage-based billing"
+        ],
+        [
+          "https://stripe.com/in",
+          "Stripe logo"
+        ],
+        [
+          "https://stripe.com/au/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/at/pricing",
+          "Deutsch"
+        ],
+        [
+          "https://stripe.com/en-at/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/nl-be/pricing",
+          "Nederlands"
+        ],
+        [
+          "https://stripe.com/fr-be/pricing",
+          "Français"
+        ],
+        [
+          "https://stripe.com/de-be/pricing",
+          "Deutsch"
+        ],
+        [
+          "https://stripe.com/en-be/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/br/pricing",
+          "Português"
+        ],
+        [
+          "https://stripe.com/en-br/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/en-bg/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/en-ca/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/fr-ca/pricing",
+          "Français"
+        ],
+        [
+          "https://stripe.com/en-hr/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/it-hr/pricing",
+          "Italiano"
+        ],
+        [
+          "https://stripe.com/en-cy/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/en-cz/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/en-dk/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/en-ee/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/en-fi/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/sv-fi/pricing",
+          "Svenska"
+        ],
+        [
+          "https://stripe.com/fr/pricing",
+          "Français"
+        ],
+        [
+          "https://stripe.com/en-fr/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/de/pricing",
+          "Deutsch"
+        ],
+        [
+          "https://stripe.com/en-de/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/en-gi/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/en-gr/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/en-hk/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/zh-hk/pricing",
+          "简体中文"
+        ],
+        [
+          "https://stripe.com/en-hu/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/in/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/ie/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/it/pricing",
+          "Italiano"
+        ],
+        [
+          "https://stripe.com/en-it/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/jp/pricing",
+          "日本語"
+        ],
+        [
+          "https://stripe.com/en-jp/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/en-lv/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/de-li/pricing",
+          "Deutsch"
+        ],
+        [
+          "https://stripe.com/en-li/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/en-lt/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/fr-lu/pricing",
+          "Français"
+        ],
+        [
+          "https://stripe.com/de-lu/pricing",
+          "Deutsch"
+        ],
+        [
+          "https://stripe.com/en-lu/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/cn/pricing",
+          "简体中文"
+        ],
+        [
+          "https://stripe.com/en-cn/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/en-my/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/zh-my/pricing",
+          "简体中文"
+        ],
+        [
+          "https://stripe.com/en-mt/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/mx/pricing",
+          "Español"
+        ],
+        [
+          "https://stripe.com/en-mx/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/nl/pricing",
+          "Nederlands"
+        ],
+        [
+          "https://stripe.com/en-nl/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/nz/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/en-no/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/en-pl/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/pt-pt/pricing",
+          "Português"
+        ],
+        [
+          "https://stripe.com/en-pt/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/en-ro/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/en-sg/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/zh-sg/pricing",
+          "简体中文"
+        ],
+        [
+          "https://stripe.com/en-sk/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/en-si/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/it-si/pricing",
+          "Italiano"
+        ],
+        [
+          "https://stripe.com/es/pricing",
+          "Español"
+        ],
+        [
+          "https://stripe.com/en-es/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/se/pricing",
+          "Svenska"
+        ],
+        [
+          "https://stripe.com/en-se/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/de-ch/pricing",
+          "Deutsch"
+        ],
+        [
+          "https://stripe.com/fr-ch/pricing",
+          "Français"
+        ],
+        [
+          "https://stripe.com/it-ch/pricing",
+          "Italiano"
+        ],
+        [
+          "https://stripe.com/en-ch/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/th/pricing",
+          "ไทย"
+        ],
+        [
+          "https://stripe.com/en-th/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/ae/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/gb/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/us/pricing",
+          "English"
+        ],
+        [
+          "https://stripe.com/es-us/pricing",
+          "Español"
+        ],
+        [
+          "https://stripe.com/zh-us/pricing",
+          "简体中文"
+        ],
+        [
+          "https://stripe.com/in/pricing",
+          "Pricing"
+        ],
+        [
+          "https://stripe.com/in/atlas",
+          "Atlas"
+        ],
+        [
+          "https://stripe.com/in/authorization-boost",
+          "Authorization Boost"
+        ],
+        [
+          "https://stripe.com/in/billing",
+          "Billing"
+        ],
+        [
+          "https://stripe.com/in/capital/platforms",
+          "Capital"
+        ],
+        [
+          "https://stripe.com/in/checkout",
+          "Checkout"
+        ],
+        [
+          "https://stripe.com/in/climate",
+          "Climate"
+        ],
+        [
+          "https://stripe.com/in/connect",
+          "Connect"
+        ],
+        [
+          "https://stripe.com/in/use-cases/crypto",
+          "Crypto"
+        ],
+        [
+          "https://stripe.com/in/data-pipeline",
+          "Data Pipeline"
+        ],
+        [
+          "https://stripe.com/in/financial-connections",
+          "Financial Connections"
+        ],
+        [
+          "https://stripe.com/in/identity",
+          "Identity"
+        ],
+        [
+          "https://stripe.com/in/invoicing",
+          "Invoicing"
+        ],
+        [
+          "https://stripe.com/in/issuing",
+          "Issuing"
+        ],
+        [
+          "https://stripe.com/in/payments/link",
+          "Link"
+        ],
+        [
+          "https://stripe.com/in/managed-payments",
+          "Managed Payments"
+        ],
+        [
+          "https://stripe.com/in/checkout/payment-links",
+          "Payment links"
+        ],
+        [
+          "https://stripe.com/in/payments",
+          "Payments"
+        ],
+        [
+          "https://stripe.com/in/connect/payouts",
+          "Payouts"
+        ],
+        [
+          "https://stripe.com/in/radar",
+          "Radar"
+        ],
+        [
+          "https://stripe.com/in/revenue-recognition",
+          "Revenue Recognition"
+        ],
+        [
+          "https://stripe.com/in/sigma",
+          "Stripe Sigma"
+        ],
+        [
+          "https://stripe.com/in/tax",
+          "Tax"
+        ],
+        [
+          "https://stripe.com/in/terminal",
+          "Terminal"
+        ],
+        [
+          "https://stripe.com/in/treasury",
+          "Treasury"
+        ],
+        [
+          "https://stripe.com/in/enterprise",
+          "Enterprises"
+        ],
+        [
+          "https://stripe.com/in/startups",
+          "Startups"
+        ],
+        [
+          "https://stripe.com/in/use-cases/agentic-commerce",
+          "Agentic commerce"
+        ],
+        [
+          "https://stripe.com/in/use-cases/crypto",
+          "Crypto"
+        ],
+        [
+          "https://stripe.com/in/use-cases/ecommerce",
+          "E-Commerce"
+        ],
+        [
+          "https://stripe.com/in/use-cases/embedded-finance",
+          "Embedded finance"
+        ],
+        [
+          "https://stripe.com/in/use-cases/finance-automation",
+          "Finance automation"
+        ],
+        [
+          "https://stripe.com/in/use-cases/global-businesses",
+          "Global businesses"
+        ],
+        [
+          "https://stripe.com/in/use-cases/in-app-payments",
+          "In-app payments"
+        ],
+        [
+          "https://stripe.com/in/use-cases/marketplaces",
+          "Marketplaces"
+        ],
+        [
+          "https://stripe.com/in/money-management/availability",
+          "Money management"
+        ],
+        [
+          "https://stripe.com/in/use-cases/platforms",
+          "Platforms"
+        ],
+        [
+          "https://stripe.com/in/use-cases/saas",
+          "SaaS"
+        ],
+        [
+          "https://stripe.com/in/use-cases/ai",
+          "AI companies"
+        ],
+        [
+          "https://stripe.com/in/use-cases/creator-economy",
+          "Creator economy"
+        ],
+        [
+          "https://stripe.com/in/industries/fintech",
+          "Fintech"
+        ],
+        [
+          "https://stripe.com/in/industries/gaming",
+          "Gaming"
+        ],
+        [
+          "https://stripe.com/in/industries/travel",
+          "Hospitality, travel and leisure"
+        ],
+        [
+          "https://stripe.com/in/industries/insurance",
+          "Insurance"
+        ],
+        [
+          "https://stripe.com/in/industries/media-entertainment",
+          "Media and entertainment"
+        ],
+        [
+          "https://stripe.com/in/industries/nonprofits",
+          "Non-profits"
+        ],
+        [
+          "https://stripe.com/in/industries/professional-services",
+          "Professional services"
+        ],
+        [
+          "https://stripe.com/in/industries/public-sector",
+          "Public sector"
+        ],
+        [
+          "https://stripe.com/in/industries/retail",
+          "Retail"
+        ],
+        [
+          "https://marketplace.stripe.com/",
+          "Stripe App Marketplace"
+        ],
+        [
+          "https://stripe.com/in/partners",
+          "Stripe Partner ecosystem"
+        ],
+        [
+          "https://stripe.com/in/professional-services",
+          "Professional services"
+        ],
+        [
+          "https://docs.stripe.com/",
+          "Documentation"
+        ],
+        [
+          "https://docs.stripe.com/api",
+          "API reference"
+        ],
+        [
+          "https://status.stripe.com/",
+          "API status"
+        ],
+        [
+          "https://docs.stripe.com/changelog",
+          "API changelog"
+        ],
+        [
+          "https://docs.stripe.com/development",
+          "Libraries and SDKs"
+        ],
+        [
+          "https://docs.stripe.com/projects",
+          "Stripe Projects"
+        ],
+        [
+          "https://stripe.dev/",
+          "Developer blog"
+        ],
+        [
+          "https://stripe.com/in/guides",
+          "Guides"
+        ],
+        [
+          "https://stripe.com/in/customers",
+          "Customer stories"
+        ],
+        [
+          "https://stripe.com/blog",
+          "Blog"
+        ],
+        [
+          "https://stripecommunity.com/",
+          "Community"
+        ],
+        [
+          "https://stripe.com/in/sessions",
+          "Sessions annual conference"
+        ],
+        [
+          "https://stripe.com/in/privacy",
+          "Privacy & terms"
+        ],
+        [
+          "https://stripe.com/in/legal/restricted-businesses",
+          "Prohibited & restricted businesses"
+        ],
+        [
+          "https://stripe.com/in/spc/licenses",
+          "Licences"
+        ],
+        [
+          "https://stripe.com/in/sitemap",
+          "Sitemap"
+        ],
+        [
+          "https://stripe.com/in/cookie-settings",
+          "Cookie settings"
+        ],
+        [
+          "https://stripe.com/in/resources/more",
+          "More resources"
+        ],
+        [
+          "https://stripe.com/in/about",
+          "About"
+        ],
+        [
+          "https://stripe.com/in/roadmap",
+          "Product roadmap"
+        ],
+        [
+          "https://stripe.com/in/careers",
+          "Careers"
+        ],
+        [
+          "https://stripe.com/in/newsroom",
+          "Newsroom"
+        ],
+        [
+          "https://press.stripe.com/",
+          "Stripe Press"
+        ],
+        [
+          "https://stripe.com/in/contact/sales",
+          "Contact sales"
+        ],
+        [
+          "https://support.stripe.com/?referrerLocale=en-gb-in",
+          "Get support"
+        ],
+        [
+          "https://stripe.com/in/support-plans",
+          "Managed support plans"
+        ],
+        [
+          "https://dashboard.stripe.com/login",
+          "Sign in"
+        ],
+        [
+          "https://go.stripe.global/subscribe",
+          "unsubscribe"
+        ],
+        [
+          "https://stripe.com/in/privacy",
+          "Privacy Policy"
+        ],
+        [
+          "mailto:sales@stripe.com",
+          "sales@stripe.com"
+        ]
+      ],
+      "body": [
+        "Standard",
+        "Access a complete payments platform with simple, pay-as-you-go pricing. No setup fees, monthly fees, or hidden fees.",
+        "2%",
+        "for cards issued in India",
+        "3%",
+        "for cards issued outside India",
+        "Custom",
+        "Design a custom package – available for businesses with large payments volume or unique business models.",
+        "Volume discounts",
+        "Multi-product discounts",
+        "Country-specific rates",
+        "Online and in-person payments, recurring billing, embedded payments, and much more.",
+        "Custom pricing",
+        "Optimise checkout conversion, accept local payment methods, and increase acceptance rates.",
+        "An online payments platform engineered for growth.",
+        "Start now",
+        "Increase customer acquisition with 100+ payment methods.",
+        "Improve conversion with Link, Stripe's accelerated checkout.",
+        "Get AI-powered fraud protection for card payments with Radar Lite.",
+        "Save engineering time with pre-built UIs.",
+        "Accept widely used credit and debit cards, prepaid cards, and digital wallets for cards issued domestically.",
+        "Learn more",
+        "about our different card types.",
+        "for Mastercard and Visa cards issued in India*",
+        "Domestic debit card transactions have the Merchant Discount Rate (MDR) of 0.4% capped to ₹200.",
+        "Accept widely used credit and debit cards, prepaid cards, and digital wallets for cards issued internationally.",
+        "for Mastercard and Visa cards issued outside India",
+        "+",
+        "if currency conversion is required",
+        "3.5%",
+        "for American Express cards issued outside India",
+        "4.3%",
+        "for international cards with USD or other currency presentment",
+        "Respond to card payment disputes, also known as chargebacks.",
+        "Dispute received fee",
+        "₹1,000.00",
+        "for each dispute you receive.",
+        "In rare cases, network fees also apply.",
+        "Dispute countered fee",
+        "for each dispute you respond to manually.",
+        "You get this fee back for won disputes. You don't get this fee back for lost disputes.",
+        "Dispute appealed fee",
+        "for each dispute you appeal.",
+        "You don't get this fee back, even if you win. Additional network fees apply.",
+        "Respond to disputes with evidence that Stripe's AI prepares for you. You can also add your own evidence.",
+        "Smart Disputes fee",
+        "30%",
+        "of the disputed amount for each dispute you win.",
+        "There's no Smart Disputes fee for lost disputes. The dispute received fee still applies.",
+        "Help reduce dispute rates with dispute prevention tools powered by Verifi from Visa and Ethoca from Mastercard.",
+        "Included",
+        "Dispute deflection lookups",
+        "Visa resolution",
+        "Visa Compelling Evidence 3.0 block",
+        "₹2,000.00",
+        "Mastercard resolution",
+        "Payment optimisations",
+        "Included with Payments",
+        "Included at no additional charge for businesses on standard payments pricing",
+        "Increase acceptance rates and reduce card processing costs with AI-powered payment optimisations, inclusive of Adaptive Acceptance, card account updater and network tokens.",
+        "Individual pricing",
+        "available for Adaptive Acceptance, card account updater and network tokens.",
+        "with Payments",
+        "0.2%",
+        "per successful online card transaction for accounts with custom payments pricing",
+        "More features",
+        "Present prices in local currencies to your customers, tailoring customer experience and increasing revenue.",
+        "Customers will be presented a conversion fee starting at",
+        "Manage your money by holding funds, sending money globally, spending on cards, and accessing financing or enhance your platform by embedding financial services.",
+        "Embedded payments for platforms and marketplaces.",
+        "Launch faster with Stripe-hosted or pre-built embedded components.",
+        "Save time by using tooling from Stripe for onboarding, risk, tax forms and more.",
+        "Grow revenue by monetising payments.",
+        "Stripe sets and collects processing fees from your users, so you don’t have to. Learn more about how to qualify for a",
+        "revenue share",
+        "from Stripe.",
+        "0.25%",
+        "starting fee for platforms that deploy their own payments pricing to earn revenue on each transaction.",
+        "See pricing details",
+        "Streamline critical business processes with modular billing, tax, revenue reporting, and data analysis tools that work seamlessly together.",
+        "Subscription management software for recurring revenue models² and one-time billing.",
+        "Respond to user demand faster with flexible pricing models.",
+        "Increase revenue and reduce churn with Smart Retries and recovery workflow automations.",
+        "Save engineering time with no-code tools or our composable APIs.",
+        "Start billing for recurring subscriptions & usage based billing.",
+        "0.7%",
+        "of Billing volume",
+        "Includes Billing transactions processed on and off Stripe. Excludes one-off invoices.",
+        "Real-time metering, pricing and analytics for usage-based billing.",
+        "Sign up with Metronome",
+        "Launch quickly with any usage-based or hybrid pricing models.",
+        "Iterate on pricing without engineering overhead.",
+        "Gain real-time visibility into usage and revenue.",
+        "Choose a plan",
+        "For teams launching usage-based products. Pay as your business grows.",
+        "US$0.04",
+        "per 1K ingest events",
+        "0.8%",
+        "of billing volume",
+        "For companies scaling revenue or transforming pricing. Tailored pricing for your needs.",
+        "Data export",
+        "available only on custom plans:",
+        "US$0.03",
+        "per 1K standard data export",
+        "US$0.05",
+        "per 1K premium data export",
+        "Contact Metronome",
+        "Global invoicing software.",
+        "Create, customise, and send an invoice in minutes – no code required.",
+        "Save time with automated accounts receivable and invoicing workflows.",
+        "Configure invoices for any use case.",
+        "Invoicing features to get started quickly.",
+        "0.4%",
+        "per paid invoice",
+        "AI-powered fraud and abuse protection.",
+        "Reduce fraud across payment methods with AI powered by the Stripe network.",
+        "Flag and prevent suspicious accounts from joining your platform.",
+        "Stay ahead of emerging fraud and stop abuse across the entire customer lifecycle.",
+        "Get started with zero integration, or access Radar’s intelligence via API.",
+        "Pay for what you use. No recurring fees. Best for low or unpredictable volumes.",
+        "For accounts with all payment methods on standard pricing",
+        "Software to quickly incorporate your startup.",
+        "File your incorporation paperwork in minutes.",
+        "Use documents trusted by law firms, tax attorneys, and venture capital investors.",
+        "Get over $50K in discounts and perks.",
+        "Incorporate your company, get your EIN, issue equity, and file your 83(b) tax election.",
+        "US$500.00",
+        "one-off setup fee (includes government fees and your first year of registered agent services)",
+        "Automate tasks and create custom flows, without writing code.",
+        "Automate business processes with 600+ event triggers.",
+        "Eliminate boilerplate code with visual workflow builder.",
+        "Extend Stripe capabilities by connecting third-party applications.",
+        "Monitor and debug with built-in logging and versioning.",
+        "No commitment, no recurring fees. Start building workflows today.",
+        "10,000 steps per month",
+        "₹1.64",
+        "per additional step",
+        "Navigate to:",
+        "Global payments",
+        "Money management",
+        "Revenue and finance automation",
+        "More",
+        "Create tailored solutions to help you expand into new markets, optimise payments performance, automate revenue and finance workflows, monetise financial services, and",
+        "more",
+        "Build your custom package",
+        "Work with our sales team to design a solution that meets your needs:",
+        "and more",
+        "Get the support you need",
+        "Technical account management",
+        "Professional Services",
+        "Certified implementation partners",
+        "Discounted flat rates, subscriptions, and buy-rates for platforms.",
+        "Discounts based on volume tiers, commitments, and product usage.",
+        "Optional aggregated pricing for all markets, allowing you to go global with ease.",
+        "Dashboards, tools, and APIs that give you transparency into your costs.",
+        "Forrester’s Total Economic Impact study suggests a more than 3x return on investment among businesses that deployed Stripe.",
+        "Report",
+        "The Total Economic Impact™ Of Stripe",
+        "BMW owners using ConnectedDrive Store",
+        "US dealerships",
+        "Amazon businesses on Stripe including Prime, Audible, and Amazon Pay.",
+        "Payment methods available on Stripe",
+        "Countries in logistics network",
+        "Worth of goods moved around the world each year",
+        "Uplift from Stripe's Global Payments Infrastructure",
+        "Uplift from Adaptive Acceptance",
+        "Read story",
+        "Learn why BMW chose Stripe to power e-commerce and payments",
+        "See how Amazon simplified cross-border payments with Stripe",
+        "See how Maersk tapped into new technology to make it easier to ship around the world",
+        "See how Twilio increased authorisation rates by 10% with Stripe",
+        "How are payment fees calculated?",
+        "Stripe charges a per-transaction fee depending on the payment method used by the end customer.",
+        "More details on fees by payment method",
+        "Will I be charged tax?",
+        "Stripe is required to charge tax on certain products and services. Tax is charged based on your location and/ or your business/tax status, which determines whether a product or service is subject to taxes, and the applicable tax rates.",
+        "Are there additional fees for refunds?",
+        "For businesses on standard pricing: There may be",
+        "fees for refunds when bank transfers are used",
+        ". For all other payment methods, there are no fees for issuing refunds. The payment processing, Connect and currency conversion fees from the original transaction are not returned.",
+        "For businesses on custom pricing: There may be fees for issuing refunds depending on your fee schedule with Stripe.",
+        "Do you have setup fees or monthly fees?",
+        "Stripe does not charge setup fees, monthly fees, or any other hidden fees like closure fees. All fees for businesses on standard pricing are listed on our website.",
+        "Do you offer any discounts?",
+        "Stripe offers custom pricing for businesses with large processing volumes. Eligibility varies by market.",
+        "Access a complete payments platform with simple, pay-as-you-go pricing, or contact us to design a custom package specifically for your business.",
+        "From startups to Fortune 500s, explore how millions of businesses use Stripe to start and scale their companies.",
+        "Start building your integration and accept your first payment in minutes. Stripe libraries are available in every language from Ruby to Go.",
+        "¹ Stripe Radar for Fraud teams and Stripe Connect with platform-controlled pricing are priced separately.",
+        "²",
+        "Basic usage-based billing",
+        "features will continue to be available via Stripe's Meters API as part of Billing pricing, with up to 100M events per month included."
+      ]
+    }
+  ],
+  "cleaned_content": "https://stripe.com/in json_ld: [{\"@type\": \"Organization\", \"url\": \"https://stripe.com/\", \"name\": \"Stripe\", \"legalName\": \"Stripe, LLC\", \"description\": \"Stripe powers online and in-person payment processing and financial solutions for businesses of all sizes.\"}]\nhttps://stripe.com/in title: \"Stripe | Financial Infrastructure to Grow Your Revenue\"\nhttps://stripe.com/in/about title: \"About Us | Stripe\"\nhttps://stripe.com/in/products title: \"Stripe Products and Features | Stripe\"\nhttps://stripe.com/in/pricing title: \"Pricing & Fees\"\nhttps://stripe.com/in meta_description: \"Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models and manage money movement.\"\nhttps://stripe.com/in/about meta_description: \"Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models and manage money movement.\"\nhttps://stripe.com/in/products meta_description: \"Browse Stripe's full product catalogue to find the products you need, from accepting payments and preventing fraud to automating billing and moving money.\"\nhttps://stripe.com/in/pricing meta_description: \"Find Stripe fees and pricing information. Find our processing fees for credit cards, pricing models and pay-as-you-go fees for businesses.\"\nhttps://stripe.com/in open_graph: {\"og:title\": \"Stripe | Financial Infrastructure to Grow Your Revenue\", \"og:description\": \"Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models and manage money movement.\", \"og:image\": \"https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/stripe.37119086.jpg\", \"og:url\": \"https://stripe.com/in\", \"og:type\": \"website\"}\nhttps://stripe.com/in/about open_graph: {\"og:title\": \"About Us | Stripe\", \"og:description\": \"Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models and manage money movement.\", \"og:image\": \"https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/stripe.37119086.jpg\", \"og:url\": \"https://stripe.com/in/about\", \"og:type\": \"website\"}\nhttps://stripe.com/in/products open_graph: {\"og:title\": \"Stripe Products and Features | Stripe\", \"og:description\": \"Browse Stripe's full product catalogue to find the products you need, from accepting payments and preventing fraud to automating billing and moving money.\", \"og:image\": \"https://images.stripeassets.com/fzn2n1nzq965/dgXzCDcLdc2FHDi7GvzWP/0bef3b7d86697ca81fce46a167b31730/All-products_en-GB_1x.png\", \"og:url\": \"https://stripe.com/in/products\", \"og:type\": \"website\"}\nhttps://stripe.com/in/pricing open_graph: {\"og:title\": \"Pricing & Fees\", \"og:description\": \"Find Stripe fees and pricing information. Find our processing fees for credit cards, pricing models and pay-as-you-go fees for businesses.\", \"og:image\": \"https://images.stripeassets.com/fzn2n1nzq965/7ITBvIUjBudsnymEYtOddj/3f4e576e49ed82d6442ff9b8a3e07784/pricing-stripe-default-social-card.jpg?q=80\", \"og:url\": \"https://stripe.com/in/pricing\"}\nhttps://stripe.com/in headings: [\"Financial infrastructure to grow your revenue. Accept payments, offer financial services and implement custom revenue models – from your first transaction to your billionth.\", \"Flexible solutions for every business model.\", \"Accept and optimise payments globally – online, in person and through agents\", \"Enable any billing model\", \"Stop fraud without stopping growth\", \"Create a card issuing programme\", \"Access borderless money movement with stablecoins and crypto\", \"Embed payments in your platform\", \"The backbone of global commerce\", \"Powering businesses of all sizes.\", \"Transform your enterprise with agile financial infrastructure\", \"Hertz unifies commerce with Stripe.\", \"URBN consolidates $5 billion in online and in-store revenue onto Stripe.\", \"Instacart powers online grocery delivery with Stripe.\", \"Le Monde improves local and international payments with Stripe.\", \"Build a foundation for your startup that enables faster growth\", \"Make your SaaS platform a complete financial operating system\", \"Reliable, extensible infrastructure for every stack.\", \"Connect to existing systems.\", \"Scale with confidence.\", \"Choose an integration path.\", \"What's happening\", \"Businesses on Stripe generated US$1.9tn in 2025.\", \"150k+ users have their best day ever on Stripe.\", \"Tidemark's vertical and SMB SaaS benchmark report.\", \"Shopify's Tobi Lütke sits down with John Collison.\", \"New tools to process payments outside app stores.\", \"Crypto.com partners with Stripe to enable better crypto payments.\", \"Make your products shoppable through AI platforms.\", \"How leading retailers unify customer experiences and drive growth.\", \"Book of the week\"]\nhttps://stripe.com/in/products headings: [\"See everything Stripe can do. Explore products for payments, risk, revenue, banking, data and more.\", \"Product areas\", \"Accept and optimise payments globally\", \"Safeguard your business without slowing growth\", \"Automate revenue, from billing to reconciliation\", \"Access, analyse and act on your Stripe data\", \"Receive, store, send and finance from one place.\", \"Monetise embedded payments and financial products\", \"Launch borderless financial services with crypto\", \"Build, operate and extend your Stripe integration\", \"Build with OpenRouter\", \"Frequently asked questions\"]\nhttps://stripe.com/in/pricing headings: [\"Pricing built for businesses of all sizes\", \"Standard\", \"2%\", \"3%\", \"Custom\", \"Features available out of the box:\", \"Global access\", \"Built-in fraud prevention\", \"Tools to optimise your checkout\", \"Payments optimisations to boost revenue\", \"Embedded payments for platforms & marketplaces\", \"Fast, predictable payouts to your bank accounts\", \"Phone, chat, and email support\", \"Security, reliability and compliance\", \"Standard pricing for all products\", \"Explore pricing for the full Stripe platform\", \"Global payments\", \"Payments\", \"Domestic cards\", \"International cards\", \"Disputes\nhttps://stripe.com/in body: Global GDP running on Stripe: Financial infrastructure to grow your revenue. Accept payments, offer financial services and implement custom revenue models – from your first transaction to your billionth. Request an invite Flexible solutions for every business model. Grow your business with a comprehensive set of payments and financial tools⁠ – designed to work individually or together. Grow your business with the most comprehensive set of payments and financial tools. Accept and optimise payments globally – online, in person and through agents Enable any billing model Pro Plan Billed monthly Tokens ₹0.95 per 1,000 units Usage meter Tokens used in the last 30 days Stop fraud without stopping growth Cardholder information Jane Smith Card number 4242 4242 4242 4242 Date 03/28 CVC 760 Payment analysis Card testing... Transaction fraud... Bot abuse... Risk profile complete 100% Fraudulent dispute High risk - 98 Bot abuse Low risk 24 Create a card issuing programm\nhttps://stripe.com/in/about body: Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and cheaper for any business to start and scale. More than 5 million businesses build on Stripe, spanning the economic frontier – from solo founders to established enterprises – united by a practical focus on growth. The most ambitious companies in the world use Stripe as core infrastructure to grow faster. They process trillions of dollars a year on Stripe, equivalent to around 1.8% of global GDP. While economic growth makes everyone better off, open markets also enable greater variety. When any business can easily serve a global customer base, the quality and diversity of products in the world increase and craft and creativity are unleashed into the smallest niches. Our own growth is wholly contingent on the success \nhttps://stripe.com/in/products body: See everything Stripe can do. Explore products for payments, risk, revenue, banking, data and more. Use case Product area Showing 53 products . Accept and optimise payments globally Take payments anywhere – online, in person and through agents. Access 125+ payment methods and 135+ currencies. Contact information Payment method Checkout Launch a secure, customisable, conversion-optimised checkout. Businesses see 2x growth in payment volume on average. •••• 4242 Link Autofill customer details for faster human and agentic checkouts, with higher conversion and lower costs. Optimisation impact summary Cost savings Feature Adaptive Acceptance Authorization Boost Increase acceptance rates by 3.8% on average and reduce costs by up to 3.3% with AI-powered optimisations trained on billions of transactions. Pay with Card Payments Accept payments online, in person and around the world with access to 125+ payment methods and a 99.999% historical uptime. When thi\nhttps://stripe.com/in/pricing body: Standard Access a complete payments platform with simple, pay-as-you-go pricing. No setup fees, monthly fees, or hidden fees. 2% for cards issued in India 3% for cards issued outside India Custom Design a custom package – available for businesses with large payments volume or unique business models. Volume discounts Multi-product discounts Country-specific rates Online and in-person payments, recurring billing, embedded payments, and much more. Custom pricing Optimise checkout conversion, accept local payment methods, and increase acceptance rates. An online payments platform engineered for growth. Start now Increase customer acquisition with 100+ payment methods. Improve conversion with Link, Stripe's accelerated checkout. Get AI-powered fraud protection for card payments with Radar Lite. Save engineering time with pre-built UIs. Accept widely used credit and debit cards, prepaid cards, and digital wallets for cards issued domestically. Learn mo"
+}

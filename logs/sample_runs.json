@@ -1,0 +1,51 @@
+[
+  {
+    "date": "2026-11-26T18:15:39.176056+00:00",
+    "website": "https://stripe.com",
+    "status": 200,
+    "success": true,
+    "file": "sample_1.json"
+  },
+  {
+    "date": "2026-11-26T18:16:48.953778+00:00",
+    "website": "https://www.brooklinen.com",
+    "status": 200,
+    "success": true,
+    "file": "sample_2.json"
+  },
+  {
+    "date": "2026-11-26T18:14:18.329287+00:00",
+    "website": "https://www.pimlicoplumbers.com",
+    "status": 200,
+    "success": true,
+    "file": "sample_3.json"
+  },
+  {
+    "date": "2026-11-26T15:27:34.071282+00:00",
+    "website": "not-a-url",
+    "status": 400,
+    "success": false,
+    "file": "sample_4.json"
+  },
+  {
+    "date": "2026-11-26T15:27:34.071282+00:00",
+    "website": "http://localhost",
+    "status": 400,
+    "success": false,
+    "file": "sample_5.json"
+  },
+  {
+    "date": "2026-11-26T15:27:34.087739+00:00",
+    "website": "http://169.254.169.254",
+    "status": 400,
+    "success": false,
+    "file": "sample_6.json"
+  },
+  {
+    "date": "2026-11-26T15:27:34.120903+00:00",
+    "website": "https://does-not-exist.invalid",
+    "status": 502,
+    "success": false,
+    "file": "sample_7.json"
+  }
+]
